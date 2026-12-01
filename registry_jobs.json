@@ -1,312 +1,2237 @@
 {
-  "scraped_at": "2026-11-30 10:54 UTC",
-  "total": 28,
-  "new_count": 28,
+  "scraped_at": "2026-12-01 04:14 UTC",
+  "total": 203,
+  "new_count": 203,
   "jobs": [
     {
-      "company": "MUFG",
-      "title": "AI-Powered UI/UX Software Engineer , AVP",
-      "location": "Jersey City, NJ",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/AI-Powered-UI-UX---Digital-Experience--AVP_10080020-WD",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Partnerships",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4755192005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "MUFG",
-      "title": "Full Stack Software Engineer, AVP",
-      "location": "Jersey City, NJ; Tampa, FL",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/Full-Stack-Software-Engineer--AVP_10080310-WD",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Triage",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747365005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Nasdaq",
-      "title": "AI / DevOps Engineer \u2013 Agentic Systems & Automation",
-      "location": "USA - New York City - New York",
-      "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/AI---DevOps-Engineer---Agentic-Systems---Automation_R0026612",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Triage",
+      "location": "San Francisco ",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747340005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "NVIDIA",
-      "title": "Machine Learning Engineer, GeForce G-Assist",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Machine-Learning-Engineer--GeForce-G-Assist_JR2027676-1",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Research Scientist, Fundamental Generative AI - New College Grad 2026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "PhD Research Scientist, Fundamental Generative AI - New College Grad\u00a02026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Applied Research Engineer, Chip Design",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Engineer--Chip-Design_JR2021814",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "AI Infrastructure Engineer - NVIS",
-      "location": "US, TX, Remote",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/AI-Infrastructure-Engineer---NVIS_JR2030522",
-      "date_posted": "2026-11-26",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Owens & Minor",
-      "title": "SCP, Solution Architect, SAP (IBP)",
-      "location": "Remote - US",
-      "url": "https://owensminor.wd1.myworkdayjobs.com/OMCareers/job/Remote---US/Solution-Architect---SCP-IT_REQ_26_33303",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parsons",
-      "title": "Frontend Engineer - Secret",
-      "location": "US - Remote (Any Location)",
-      "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Frontend-Engineer---Top-Secret_R187072",
-      "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pfizer",
-      "title": "Medical Analytics, Care Gaps & Customer Segmentation Team, Data Scientist",
-      "location": "United States - New York - New York City",
-      "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Medical-Analytics--Care-Gaps---Customer-Segmentation-Team--Data-Scientist_4968423",
+      "company": "Astranis",
+      "title": "Hardware/Production Test Software Engineer ",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4731856006",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "PTC",
-      "title": "Technical Solution Engineer",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Technical-Solution-Engineer_JR112424",
+      "company": "Authentic",
+      "title": "Software Engineer - Platform",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/authenticinsurance/jobs/4114312009",
       "date_posted": "2026-11-17",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Genentech",
-      "title": "Bioinformatics - Scientist",
-      "location": "South San Francisco",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Bioinformatics---Scientist_202611-129252",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
-      "location": "South San Francisco",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Postdoctoral-Fellow-Computational-Biology-and-Machine-Learning--Jhunjhunwala-Lab_202611-130067-1",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Machine Learning Engineer - MTS",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
-      "date_posted": "2026-11-29",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368557",
-      "date_posted": "2026-11-27",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SHI International",
-      "title": "Presales Solutions Architect - Dell",
-      "location": "US - Remote",
-      "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Presales-Solutions-Architect---Dell_JR4000",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SitusAMC",
-      "title": "AI Platform Administrator  - Gravitee - Remote US",
+      "company": "Axle",
+      "title": "Bioinformatics / Data Scientist",
       "location": "Remote",
-      "url": "https://situsamc.wd1.myworkdayjobs.com/SitusAMC/job/Remote/Associate--AI-Operations-Administrator_JR03323",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
+      "url": "https://job-boards.greenhouse.io/axle/jobs/5274568007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Hottinger Br\u00fcel & Kjaer (HBK)",
-      "title": "Software Engineer II",
-      "location": "United States - Remote",
-      "url": "https://spectris.wd3.myworkdayjobs.com/HBK_Careers/job/United-States---Remote/Software-Engineer-II_19569",
+      "company": "Axle",
+      "title": "Bioinformatics Scientist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/axle/jobs/5294604007",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axon",
+      "title": "Deployment Engineer II, Fusus",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6592813003",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "backblaze",
+      "title": "Solutions Engineer",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/backblaze/jobs/5482299008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "backblaze",
+      "title": "Solutions Engineer",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/backblaze/jobs/5456407008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BillionToOne",
+      "title": "Bioinformatics Associate, Prenatal",
+      "location": "Menlo Park, CA",
+      "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4757632005",
       "date_posted": "2026-11-20",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Hyve Solutions",
-      "title": "Software Engineer",
-      "location": "Fremont, CA",
-      "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Software-Engineer_R57088",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hyve Solutions",
-      "title": "Site Reliability Engineer- EDI",
-      "location": "Fremont, CA",
-      "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Site-Reliability-Engineer--EDI_R55727",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jonas Software",
-      "title": "Jr. DevOps Engineer",
-      "location": "Remote - USA",
-      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595",
+      "company": "BillionToOne",
+      "title": "Clinical Genomics Scientist, Prenatal (Part-Time Contractor)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4758147005",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TD Bank",
-      "title": "Software Engineer \u2013 Compliance Technology",
-      "location": "New York, New York",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Software-Engineer---Compliance-Technology_R_1511685",
+      "company": "Braze",
+      "title": "Platform Infrastructure Engineer II",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8399184",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Braze",
+      "title": "Software Engineer II, User Targeting",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8262294",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "c3iot",
+      "title": "Software Engineer, Full Stack - Applications ",
+      "location": "Redwood City, California, United States",
+      "url": "https://c3.ai/job-description/8861934002?gh_jid=8861934002",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chicago Trading Company",
+      "title": "Quant Developer - Research Engineering",
+      "location": "Chicago, Illinois, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/chicagotrading/jobs/4624603005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "AI/ML Engineer",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Financial Platform",
+      "location": "New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Growth",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Infrastructure",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Infrastructure Platform ",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Jade Awareness - AI Financial Partner",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Jade Foundation - AI Financial Partner",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Lending",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Membership Experience",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8614188002?gh_jid=8614188002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CLEAR",
+      "title": "Solutions Engineer II, Healthcare (C1 - B2B)",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8421576",
+      "date_posted": "2026-11-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cresta",
+      "title": "Applied Data Scientist ",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crunchyroll",
+      "title": "Data Scientist II",
+      "location": "Los Angeles, California, United States; San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8168309?gh_jid=8168309",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crunchyroll",
+      "title": "Software Engineer II, Android",
+      "location": "San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8221413?gh_jid=8221413",
       "date_posted": "2026-11-25",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, SMB",
-      "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/alumni/job/Parsippany-New-Jersey/Solutions-Engineer--SMB_REQ369973",
+      "company": "Crunchyroll",
+      "title": "Software Engineer III, Apple",
+      "location": "San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8221470?gh_jid=8221470",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Back-End Engineer - Fleet Management",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8899480002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Frontend Engineer",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8583309002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Full Stack Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8727038002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Full-Stack Engineer - Fleet Management",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8899478002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Member of Technical Staff - AI Research",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8951969002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Member of Technical Staff - Applied AI",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950506002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Customer Lifecycle",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8767297002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Money Engineering",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8457896002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Networking",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8767251002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Defense Unicorns",
+      "title": "Software Engineer (FedD105)",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/defenseunicorns/jobs/5101183007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Autonomy Platform Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225722",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Software Engineer - Developer Experience, Android",
+      "location": "San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8197854",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DRW",
+      "title": "Research Engineer",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/6973885",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DRW",
+      "title": "Software Engineer, Cumberland/Options Tools Engineering",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7392396",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, SMB",
-      "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Parsippany-New-Jersey/Solutions-Engineer--SMB_REQ369973-1",
+      "company": "DRW",
+      "title": "Software Engineer, Research \u2013 Cumberland Systematic",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7743648",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, Wireless - NJ, Remote",
-      "location": "Remote, New Jersey; Parsippany, New Jersey",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Remote-New-Jersey/Solutions-Engineer--Wireless_REQ376562-1",
+      "company": "Eudia",
+      "title": "Forward Deployed Lawyer ",
+      "location": "Palo Alto, CA",
+      "url": "https://job-boards.greenhouse.io/eudia/jobs/4234525009",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "faire",
+      "title": "Solutions Engineer",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8872787002?gh_jid=8872787002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Faraday Future",
+      "title": "Robotics Solutions Engineer",
+      "location": "El Segundo, California, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819907003",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Farther",
+      "title": "AI-Native Data Platform Engineer",
+      "location": "Hybrid - New York, NY",
+      "url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4684572005",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Figma",
+      "title": "Data Scientist, Marketing",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Figma",
+      "title": "Software Engineer - Developer Experience",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Backend Engineer, GitLab Orbit",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - Federal",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940485002",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - SLED (East) ",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8941364002",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - SLED (West)",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Enterprise Solutions Engineer, East",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Enterprise Solutions Engineer, Texas",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": " Enterprise Solutions Engineer, West",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755916005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Assistant Quality",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Enterprise Brain",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Search Quality",
+      "location": "Mountain View, CA; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006735005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Partner Solutions Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729343005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Software Engineer, Cloud Infrastructure & Automation",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4709327005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Solutions Architect ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4508312005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Strategic Solutions Engineer, West",
+      "location": "Mountain View, CA; San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gradial",
+      "title": "Forward Deployed Product Analyst",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/gradial/jobs/4465296009",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Herald",
+      "title": "Deployment Strategist",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/heraldapi/jobs/5483351008",
       "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "T-Ads Software Engineer, React",
+      "company": "HiddenLayer",
+      "title": "Platform Engineer",
+      "location": "Remote- US",
+      "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/4953694007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "AI Solutions Architect",
+      "location": "Atlanta, GA, New York, NY, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5432801008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "Product Solutions Architect",
+      "location": "Atlanta, GA, New York, NY, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5397007008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Innodata",
+      "title": "Generative AI Associate - Masters/PHD - Flexible Hours",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4478076009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Forward Deployed Engineer",
       "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/T-Ads-Software-Engineer--React_REQ380561",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
       "date_posted": "2026-11-25",
-      "ats": "Workday",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "GTM Data Scientist",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8374568",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Solutions Architect -Spanish Speaking",
+      "location": "NYC, Remote; San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8123007",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Front End Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/6184529002?gh_jid=6184529002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Research Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/6485460002?gh_jid=6485460002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8384490002?gh_jid=8384490002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/4274288002?gh_jid=4274288002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer ",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8594541002?gh_jid=8594541002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer / Writer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/7604415002?gh_jid=7604415002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KnowBe4",
+      "title": "Snr. Site Reliability Engineer (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8856989002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KoBold Metals",
+      "title": "Data Scientist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4305917005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KoBold Metals",
+      "title": "Data Scientist, United Kingdom",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4677631005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Data Scientist",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4511215009",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Software Engineer, Controls (C++) ",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4312761009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Latitude AI",
+      "title": "Embedded Software Engineer II - High Level OS",
+      "location": "Pittsburgh, PA, Palo Alto, CA, Detroit, MI",
+      "url": "https://job-boards.greenhouse.io/latitude/jobs/8114552",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "LeoLabs",
+      "title": "Full Stack Software Engineer ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/leolabsinc/jobs/4479465009",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Research Scientist, Open-Endedness",
+      "location": "San Francisco, CA USA",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4215959009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
+      "location": "Cambridge, MA USA; San Francisco, CA USA",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mercury",
+      "title": "Software Engineer - AI Experiences",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6233238004",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Embedded Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/6099210004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Flight Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/5692002004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Ground Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/5692000004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MrBeast",
+      "title": "Software Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119092004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Neuralink",
+      "title": "Software Engineer, Implant",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6569010003?gh_jid=6569010003",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OKX",
+      "title": "Software Engineer, Card",
+      "location": "San Jose, California, United States",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "onXmaps",
+      "title": "Site Reliability Engineer III",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4697415006",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Full Stack Engineer ",
+      "location": "Remote-US",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4505540009",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Research Engineer, AI ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436226009",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Research Engineer, AI (Entry-Level)",
+      "location": "Remote - US ",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pallet",
+      "title": "Deployment Strategist (AI/ML Product)",
+      "location": "San Francisco or New York City",
+      "url": "https://job-boards.greenhouse.io/pallet/jobs/5220881007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Peregrine",
+      "title": "Deployment Strategist",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4003570005",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Point72",
+      "title": "Machine Learning Infrastructure Engineer,  Technology ",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Point72",
+      "title": "Software Engineer, PMRA Systems",
+      "location": "Stamford, CT or New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8959723002?gh_jid=8959723002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rackner",
+      "title": "AI/ML Engineer \u2014 Generative AI Mission Systems",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/rackner/jobs/4717776005",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rackner",
+      "title": "Software Automation & Platform Engineer \u2014 Federal Health IT",
+      "location": "Remote \u2014 United States",
+      "url": "https://job-boards.greenhouse.io/rackner/jobs/4752573005",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Recidiviz",
+      "title": "Forward-Deployed Software Engineer",
+      "location": "New York, New York, United States, Oakland, California, United States, Remote",
+      "url": "https://job-boards.greenhouse.io/recidiviz/jobs/4664444006",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Redwood Materials",
+      "title": "Infrastructure Software Engineer, Energy Storage",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5737879004?gh_jid=5737879004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Redwood Materials",
+      "title": "Solutions Engineer, Energy Storage",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Renaissance",
+      "title": "Software Engineer III",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5395964008",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Full Stack Software Engineer, Credit Cards & Banking",
+      "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Backend - Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Full Stack, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Web, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Frontier Agents Engineer (Forward Deployed Engineering)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4694861005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Infrastructure Software Engineer, Enterprise GenAI",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Machine Learning Research Scientist, Evaluations",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4728014005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Machine Learning Research Scientist, Post-Training",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4528009005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "ML Research Engineer, ML Systems",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4534631005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Research Scientist, AI Safety and Alignment",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4675684005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, ARC Team",
+      "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673771005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Enterprise AI",
+      "location": "New York, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4513943005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Frontier AI Infrastructure",
+      "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4363623005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer - New Grad",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Public Sector - New Grad",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Solutions Architect, Enterprise",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4554440005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Shift",
+      "title": "Data Scientist / Engineer (Healthcare Payment Integrity) ",
+      "location": "US - Remote",
+      "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/5843676003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sigma Computing",
+      "title": "Enterprise Solution Engineer  - East",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767726003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sigma Computing",
+      "title": "Enterprise Solution Engineer  - East ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8109440003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Deep Learning Manipulation Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4408092008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Full Stack Developer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4483871008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Machine Learning Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4919028008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Machine Learning Engineer, Reinforcement Learning",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4125333008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Research Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4407015008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Research Engineer, Post-training & Deployment",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Deployment & Testing - San Mateo ",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5162584008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Manipulation",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136372008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Teleoperation",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Software Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": " Software Engineer, AI Training and Infrastructure",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136356008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "location": " -REMOTE, USA-",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service   ",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/5811245004",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Data Scientist II - Decision Science",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6149266004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test - Contractor",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232157004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test Contractor (SDET Contractor)",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6015203004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test II",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test II ",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145091004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6271371004",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II DevEx",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6211665004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II Platform Data Reliability ",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6151876004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Application Software Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Embedded Software Engineer, Laser Mesh Routing (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "Remote, United States",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer - Public Sector",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Engineer, Employee Experience ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Infrastructure Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile Android Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile Android Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile iOS Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile iOS Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, AI Infrastructure (Starshield)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Observability (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Ads Product ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, AI Infrastructure (Starshield)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Beam Planning (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, CDN (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, C++ (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Data Engineering (X)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Evaluation Infrastructure",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, High Performance Computing (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Inference (AI Data Engineering)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8717350002?gh_jid=8717350002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Kernels/CUDA (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Linux Kernel",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Linux Kernel (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Low Latency Computing (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Network (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": " Software Engineer, Network Software & Services",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Platform / Infrastructure (Starlink) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8632322002?gh_jid=8632322002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Platform Team)",
+      "location": "Sunnyvale, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940468002?gh_jid=8940468002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Platform Team)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940469002?gh_jid=8940469002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Starlink Enterprise)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8927257002?gh_jid=8927257002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Starlink Mobile) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8567634002?gh_jid=8567634002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Starlink Network",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Supercomputer Network (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Super Intelligence",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Training/Inference (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Wireless Validation (Starlink Mobile) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Infrastructure Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Wi-Fi Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Wireless Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sphinx Defense",
+      "title": "DevOps Engineer ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sphinxdefense/jobs/5277328008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sustainable Talent",
+      "title": "AI Infrastructure Solutions Architect supporting Nvidia",
+      "location": "Santa Clara, CA",
+      "url": "https://job-boards.greenhouse.io/sustainabletalent/jobs/4759290005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
@@ -314,309 +2239,2234 @@
   ],
   "new_jobs": [
     {
-      "company": "MUFG",
-      "title": "AI-Powered UI/UX Software Engineer , AVP",
-      "location": "Jersey City, NJ",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/AI-Powered-UI-UX---Digital-Experience--AVP_10080020-WD",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Partnerships",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4755192005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "MUFG",
-      "title": "Full Stack Software Engineer, AVP",
-      "location": "Jersey City, NJ; Tampa, FL",
-      "url": "https://mufgub.wd3.myworkdayjobs.com/mufg-careers/job/Jersey-City-NJ/Full-Stack-Software-Engineer--AVP_10080310-WD",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Triage",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747365005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Nasdaq",
-      "title": "AI / DevOps Engineer \u2013 Agentic Systems & Automation",
-      "location": "USA - New York City - New York",
-      "url": "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/USA---New-York-City---New-York/AI---DevOps-Engineer---Agentic-Systems---Automation_R0026612",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
+      "company": "AssemblyAI",
+      "title": "Forward Deployed Engineer, Triage",
+      "location": "San Francisco ",
+      "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4747340005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "NVIDIA",
-      "title": "Machine Learning Engineer, GeForce G-Assist",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Machine-Learning-Engineer--GeForce-G-Assist_JR2027676-1",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Machine-Learning-Engineer--AI-for-VLSI-Design---New-College-Grad-2026_JR2026576",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Research Scientist, Fundamental Generative AI - New College Grad 2026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2012698",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "PhD Research Scientist, Fundamental Generative AI - New College Grad\u00a02026",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Fundamental-Generative-AI---New-College-Grad-2026_JR2026739",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Applied Research Engineer, Chip Design",
-      "location": "US, CA, Santa Clara",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Research-Engineer--Chip-Design_JR2021814",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "AI Infrastructure Engineer - NVIS",
-      "location": "US, TX, Remote",
-      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-TX-Remote/AI-Infrastructure-Engineer---NVIS_JR2030522",
-      "date_posted": "2026-11-26",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Owens & Minor",
-      "title": "SCP, Solution Architect, SAP (IBP)",
-      "location": "Remote - US",
-      "url": "https://owensminor.wd1.myworkdayjobs.com/OMCareers/job/Remote---US/Solution-Architect---SCP-IT_REQ_26_33303",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Parsons",
-      "title": "Frontend Engineer - Secret",
-      "location": "US - Remote (Any Location)",
-      "url": "https://parsons.wd5.myworkdayjobs.com/search/job/US---Remote-Any-Location/Frontend-Engineer---Top-Secret_R187072",
-      "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pfizer",
-      "title": "Medical Analytics, Care Gaps & Customer Segmentation Team, Data Scientist",
-      "location": "United States - New York - New York City",
-      "url": "https://pfizer.wd1.myworkdayjobs.com/internaljobs/job/United-States---New-York---New-York-City/Medical-Analytics--Care-Gaps---Customer-Segmentation-Team--Data-Scientist_4968423",
+      "company": "Astranis",
+      "title": "Hardware/Production Test Software Engineer ",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/astranis/jobs/4731856006",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "PTC",
-      "title": "Technical Solution Engineer",
-      "location": "Remote, USA",
-      "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Remote-USA/Technical-Solution-Engineer_JR112424",
+      "company": "Authentic",
+      "title": "Software Engineer - Platform",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/authenticinsurance/jobs/4114312009",
       "date_posted": "2026-11-17",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Genentech",
-      "title": "Bioinformatics - Scientist",
-      "location": "South San Francisco",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Bioinformatics---Scientist_202611-129252",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
-      "location": "South San Francisco",
-      "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Postdoctoral-Fellow-Computational-Biology-and-Machine-Learning--Jhunjhunwala-Lab_202611-130067-1",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Machine Learning Engineer - MTS",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Machine-Learning-Engineer---MTS_JR368439",
-      "date_posted": "2026-11-29",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Software Engineering PMTS",
-      "location": "California - San Francisco",
-      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-PMTS_JR368557",
-      "date_posted": "2026-11-27",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SHI International",
-      "title": "Presales Solutions Architect - Dell",
-      "location": "US - Remote",
-      "url": "https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Presales-Solutions-Architect---Dell_JR4000",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "SitusAMC",
-      "title": "AI Platform Administrator  - Gravitee - Remote US",
+      "company": "Axle",
+      "title": "Bioinformatics / Data Scientist",
       "location": "Remote",
-      "url": "https://situsamc.wd1.myworkdayjobs.com/SitusAMC/job/Remote/Associate--AI-Operations-Administrator_JR03323",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
+      "url": "https://job-boards.greenhouse.io/axle/jobs/5274568007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Hottinger Br\u00fcel & Kjaer (HBK)",
-      "title": "Software Engineer II",
-      "location": "United States - Remote",
-      "url": "https://spectris.wd3.myworkdayjobs.com/HBK_Careers/job/United-States---Remote/Software-Engineer-II_19569",
+      "company": "Axle",
+      "title": "Bioinformatics Scientist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/axle/jobs/5294604007",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Axon",
+      "title": "Deployment Engineer II, Fusus",
+      "location": "San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/axon/jobs/6592813003",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "backblaze",
+      "title": "Solutions Engineer",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/backblaze/jobs/5482299008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "backblaze",
+      "title": "Solutions Engineer",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/backblaze/jobs/5456407008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "BillionToOne",
+      "title": "Bioinformatics Associate, Prenatal",
+      "location": "Menlo Park, CA",
+      "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4757632005",
       "date_posted": "2026-11-20",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Hyve Solutions",
-      "title": "Software Engineer",
-      "location": "Fremont, CA",
-      "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Software-Engineer_R57088",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hyve Solutions",
-      "title": "Site Reliability Engineer- EDI",
-      "location": "Fremont, CA",
-      "url": "https://synnex.wd5.myworkdayjobs.com/hyvecareers/job/Fremont-CA/Site-Reliability-Engineer--EDI_R55727",
-      "date_posted": "2026-11-17",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jonas Software",
-      "title": "Jr. DevOps Engineer",
-      "location": "Remote - USA",
-      "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/Remote---USA/Jr-DevOps-Engineer_R55595",
+      "company": "BillionToOne",
+      "title": "Clinical Genomics Scientist, Prenatal (Part-Time Contractor)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/billiontoone/jobs/4758147005",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TD Bank",
-      "title": "Software Engineer \u2013 Compliance Technology",
-      "location": "New York, New York",
-      "url": "https://td.wd3.myworkdayjobs.com/TD_Bank_Careers/job/New-York-New-York/Software-Engineer---Compliance-Technology_R_1511685",
+      "company": "Braze",
+      "title": "Platform Infrastructure Engineer II",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8399184",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Braze",
+      "title": "Software Engineer II, User Targeting",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/braze/jobs/8262294",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "c3iot",
+      "title": "Software Engineer, Full Stack - Applications ",
+      "location": "Redwood City, California, United States",
+      "url": "https://c3.ai/job-description/8861934002?gh_jid=8861934002",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chicago Trading Company",
+      "title": "Quant Developer - Research Engineering",
+      "location": "Chicago, Illinois, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/chicagotrading/jobs/4624603005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "AI/ML Engineer",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8569366002?gh_jid=8569366002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Financial Platform",
+      "location": "New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8594959002?gh_jid=8594959002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Growth",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8782503002?gh_jid=8782503002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Infrastructure",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8616359002?gh_jid=8616359002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Infrastructure Platform ",
+      "location": "Chicago, IL, USA; New York, NY, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8859182002?gh_jid=8859182002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Jade Awareness - AI Financial Partner",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8922481002?gh_jid=8922481002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Jade Foundation - AI Financial Partner",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8868948002?gh_jid=8868948002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Lending",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8657011002?gh_jid=8657011002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Membership Experience",
+      "location": "San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8614188002?gh_jid=8614188002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Chime",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Chicago, IL, USA; San Francisco, CA, USA",
+      "url": "https://boards.greenhouse.io/chime/jobs/8875663002?gh_jid=8875663002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CLEAR",
+      "title": "Solutions Engineer II, Healthcare (C1 - B2B)",
+      "location": "New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/clear/jobs/8421576",
+      "date_posted": "2026-11-27",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cresta",
+      "title": "Applied Data Scientist ",
+      "location": "United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/cresta/jobs/5486727008",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crunchyroll",
+      "title": "Data Scientist II",
+      "location": "Los Angeles, California, United States; San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8168309?gh_jid=8168309",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Crunchyroll",
+      "title": "Software Engineer II, Android",
+      "location": "San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8221413?gh_jid=8221413",
       "date_posted": "2026-11-25",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, SMB",
-      "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/alumni/job/Parsippany-New-Jersey/Solutions-Engineer--SMB_REQ369973",
+      "company": "Crunchyroll",
+      "title": "Software Engineer III, Apple",
+      "location": "San Francisco, CA, United States",
+      "url": "https://boards.greenhouse.io/crunchyroll/jobs/8221470?gh_jid=8221470",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Back-End Engineer - Fleet Management",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8899480002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Frontend Engineer",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8583309002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Full Stack Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8727038002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Full-Stack Engineer - Fleet Management",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8899478002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Member of Technical Staff - AI Research",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8951969002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Member of Technical Staff - Applied AI",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8950506002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Customer Lifecycle",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8767297002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Money Engineering",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8457896002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Atoms",
+      "title": "Software Engineer - Networking",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/cssmerge/jobs/8767251002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Defense Unicorns",
+      "title": "Software Engineer (FedD105)",
+      "location": "United States - Remote",
+      "url": "https://job-boards.greenhouse.io/defenseunicorns/jobs/5101183007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Autonomy Platform Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8225722",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DoorDash",
+      "title": "Software Engineer - Developer Experience, Android",
+      "location": "San Francisco, CA; Sunnyvale, CA; Los Angeles, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8197854",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DRW",
+      "title": "Research Engineer",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/6973885",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "DRW",
+      "title": "Software Engineer, Cumberland/Options Tools Engineering",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7392396",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, SMB",
-      "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Parsippany-New-Jersey/Solutions-Engineer--SMB_REQ369973-1",
+      "company": "DRW",
+      "title": "Software Engineer, Research \u2013 Cumberland Systematic",
+      "location": "New York City",
+      "url": "https://job-boards.greenhouse.io/drweng/jobs/7743648",
       "date_posted": "2026-11-23",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "Solutions Engineer, Wireless - NJ, Remote",
-      "location": "Remote, New Jersey; Parsippany, New Jersey",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Remote-New-Jersey/Solutions-Engineer--Wireless_REQ376562-1",
+      "company": "Eudia",
+      "title": "Forward Deployed Lawyer ",
+      "location": "Palo Alto, CA",
+      "url": "https://job-boards.greenhouse.io/eudia/jobs/4234525009",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "faire",
+      "title": "Solutions Engineer",
+      "location": "New York City, NY; San Francisco, CA",
+      "url": "https://boards.greenhouse.io/faire/jobs/8872787002?gh_jid=8872787002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Faraday Future",
+      "title": "Robotics Solutions Engineer",
+      "location": "El Segundo, California, United States; New York, New York, United States",
+      "url": "https://job-boards.greenhouse.io/faradayfuture/jobs/7819907003",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Farther",
+      "title": "AI-Native Data Platform Engineer",
+      "location": "Hybrid - New York, NY",
+      "url": "https://job-boards.greenhouse.io/fartherfinance/jobs/4684572005",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Figma",
+      "title": "Data Scientist, Marketing",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/6265726004?gh_jid=6265726004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Figma",
+      "title": "Software Engineer - Developer Experience",
+      "location": "San Francisco, CA \u2022 New York, NY \u2022 United States",
+      "url": "https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Backend Engineer, GitLab Orbit",
+      "location": "Remote, Canada; Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8771512002",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - Federal",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940485002",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - SLED (East) ",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8941364002",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "GitLab",
+      "title": "Solutions Architect - SLED (West)",
+      "location": "Remote, United States",
+      "url": "https://job-boards.greenhouse.io/gitlab/jobs/8907130002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Enterprise Solutions Engineer, East",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755859005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Enterprise Solutions Engineer, Texas",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755877005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": " Enterprise Solutions Engineer, West",
+      "location": "San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4755916005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Assistant Quality",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4711484005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Enterprise Brain",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4744818005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Machine Learning Engineer, Search Quality",
+      "location": "Mountain View, CA; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4006735005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Partner Solutions Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4729343005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Software Engineer, Cloud Infrastructure & Automation",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4709327005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Solutions Architect ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4508312005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Glean",
+      "title": "Strategic Solutions Engineer, West",
+      "location": "Mountain View, CA; San Francisco Bay Area",
+      "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4757440005",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gradial",
+      "title": "Forward Deployed Product Analyst",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "url": "https://job-boards.greenhouse.io/gradial/jobs/4465296009",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Herald",
+      "title": "Deployment Strategist",
+      "location": "New York, NY",
+      "url": "https://job-boards.greenhouse.io/heraldapi/jobs/5483351008",
       "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "T-Mobile",
-      "title": "T-Ads Software Engineer, React",
+      "company": "HiddenLayer",
+      "title": "Platform Engineer",
+      "location": "Remote- US",
+      "url": "https://job-boards.greenhouse.io/hiddenlayer/jobs/4953694007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "AI Solutions Architect",
+      "location": "Atlanta, GA, New York, NY, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5432801008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Impiricus",
+      "title": "Product Solutions Architect",
+      "location": "Atlanta, GA, New York, NY, or Remote, USA",
+      "url": "https://job-boards.greenhouse.io/impiricus/jobs/5397007008",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Innodata",
+      "title": "Generative AI Associate - Masters/PHD - Flexible Hours",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/innodatainc/jobs/4478076009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Forward Deployed Engineer",
       "location": "New York, New York",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/New-York-New-York/T-Ads-Software-Engineer--React_REQ380561",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8405770",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8333690",
       "date_posted": "2026-11-25",
-      "ats": "Workday",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "GTM Data Scientist",
+      "location": "San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8374568",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fin",
+      "title": "Solutions Architect -Spanish Speaking",
+      "location": "NYC, Remote; San Francisco, California",
+      "url": "https://job-boards.greenhouse.io/intercom/jobs/8123007",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Front End Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/6184529002?gh_jid=6184529002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8611307002?gh_jid=8611307002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Research Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/6485460002?gh_jid=6485460002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8384490002?gh_jid=8384490002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8576928002?gh_jid=8576928002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Machine Learning Researcher",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/4276720002?gh_jid=4276720002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/4274288002?gh_jid=4274288002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer ",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/8594541002?gh_jid=8594541002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Jane Street",
+      "title": "Software Engineer / Writer",
+      "location": "New York, New York, United States",
+      "url": "https://www.janestreet.com/join-jane-street/apply/7604415002?gh_jid=7604415002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KnowBe4",
+      "title": "Snr. Site Reliability Engineer (Remote)",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/knowbe4/jobs/8856989002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KoBold Metals",
+      "title": "Data Scientist",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4305917005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KoBold Metals",
+      "title": "Data Scientist, United Kingdom",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/koboldmetals/jobs/4677631005",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Data Scientist",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4511215009",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Kodiak Robotics",
+      "title": "Software Engineer, Controls (C++) ",
+      "location": "Mountain View, CA",
+      "url": "https://job-boards.greenhouse.io/kodiak/jobs/4312761009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Latitude AI",
+      "title": "Embedded Software Engineer II - High Level OS",
+      "location": "Pittsburgh, PA, Palo Alto, CA, Detroit, MI",
+      "url": "https://job-boards.greenhouse.io/latitude/jobs/8114552",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "LeoLabs",
+      "title": "Full Stack Software Engineer ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/leolabsinc/jobs/4479465009",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Research Scientist, Open-Endedness",
+      "location": "San Francisco, CA USA",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4215959009",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "ML Scientist, Retrieval & RAG for Scientific Literature",
+      "location": "Cambridge, MA USA; San Francisco, CA USA",
+      "url": "https://job-boards.greenhouse.io/lilasciences/jobs/4477299009",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Mercury",
+      "title": "Software Engineer - AI Experiences",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6233238004",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Embedded Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/6099210004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Flight Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/5692002004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Momentus Space",
+      "title": "Ground Software Engineer",
+      "location": "San Jose, CA, United States",
+      "url": "https://job-boards.greenhouse.io/momentus/jobs/5692000004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "MrBeast",
+      "title": "Software Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/mrbeastyoutube/jobs/6119092004",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Neuralink",
+      "title": "Software Engineer, Implant",
+      "location": "Austin, Texas, United States; South San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/neuralink/jobs/6569010003?gh_jid=6569010003",
+      "date_posted": "2026-11-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "OKX",
+      "title": "Software Engineer, Card",
+      "location": "San Jose, California, United States",
+      "url": "https://job-boards.greenhouse.io/okx/jobs/8209722003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "onXmaps",
+      "title": "Site Reliability Engineer III",
+      "location": "Bozeman, Montana, United States; Missoula, Montana, United States; Open to Remote",
+      "url": "https://job-boards.greenhouse.io/onxmaps/jobs/4697415006",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Full Stack Engineer ",
+      "location": "Remote-US",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4505540009",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Research Engineer, AI ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436226009",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Orbis Operations",
+      "title": "Research Engineer, AI (Entry-Level)",
+      "location": "Remote - US ",
+      "url": "https://job-boards.greenhouse.io/orbisoperations/jobs/4436220009",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Pallet",
+      "title": "Deployment Strategist (AI/ML Product)",
+      "location": "San Francisco or New York City",
+      "url": "https://job-boards.greenhouse.io/pallet/jobs/5220881007",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Peregrine",
+      "title": "Deployment Strategist",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/peregrinetechnologies/jobs/4003570005",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Point72",
+      "title": "Machine Learning Infrastructure Engineer,  Technology ",
+      "location": "New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8945315002?gh_jid=8945315002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Point72",
+      "title": "Software Engineer, PMRA Systems",
+      "location": "Stamford, CT or New York, NY",
+      "url": "https://boards.greenhouse.io/point72/jobs/8959723002?gh_jid=8959723002",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rackner",
+      "title": "AI/ML Engineer \u2014 Generative AI Mission Systems",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/rackner/jobs/4717776005",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Rackner",
+      "title": "Software Automation & Platform Engineer \u2014 Federal Health IT",
+      "location": "Remote \u2014 United States",
+      "url": "https://job-boards.greenhouse.io/rackner/jobs/4752573005",
+      "date_posted": "2026-11-24",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Recidiviz",
+      "title": "Forward-Deployed Software Engineer",
+      "location": "New York, New York, United States, Oakland, California, United States, Remote",
+      "url": "https://job-boards.greenhouse.io/recidiviz/jobs/4664444006",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Redwood Materials",
+      "title": "Infrastructure Software Engineer, Energy Storage",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5737879004?gh_jid=5737879004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Redwood Materials",
+      "title": "Solutions Engineer, Energy Storage",
+      "location": "San Francisco, California, United States",
+      "url": "https://boards.greenhouse.io/redwoodmaterials/jobs/5998458004?gh_jid=5998458004",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Renaissance",
+      "title": "Software Engineer III",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/renaissancelearning-nam/jobs/5395964008",
+      "date_posted": "2026-11-20",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Full Stack Software Engineer, Credit Cards & Banking",
+      "location": "Bellevue, WA; Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8008723?t=gh_src=&gh_jid=8008723",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Backend - Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8385931?t=gh_src=&gh_jid=8385931",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Full Stack, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355591?t=gh_src=&gh_jid=8355591",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Robinhood",
+      "title": "Software Engineer, Web, Government Products",
+      "location": "Menlo Park, CA; New York, NY",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8355577?t=gh_src=&gh_jid=8355577",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Frontier Agents Engineer (Forward Deployed Engineering)",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4694861005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Infrastructure Software Engineer, Enterprise GenAI",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4665557005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Machine Learning Research Scientist, Evaluations",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4728014005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Machine Learning Research Scientist, Post-Training",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4528009005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "ML Research Engineer, ML Systems",
+      "location": "San Francisco, CA; Seattle, WA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4534631005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Research Scientist, AI Safety and Alignment",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4675684005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, ARC Team",
+      "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4673771005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Enterprise AI",
+      "location": "New York, NY; San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4513943005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Frontier AI Infrastructure",
+      "location": "San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4363623005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer - New Grad",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730836005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Software Engineer, Public Sector - New Grad",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4736426005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Scale AI",
+      "title": "Solutions Architect, Enterprise",
+      "location": "San Francisco, CA; New York, NY",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4554440005",
+      "date_posted": "2026-11-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Shift",
+      "title": "Data Scientist / Engineer (Healthcare Payment Integrity) ",
+      "location": "US - Remote",
+      "url": "https://job-boards.greenhouse.io/shifttechnology/jobs/5843676003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sigma Computing",
+      "title": "Enterprise Solution Engineer  - East",
+      "location": "New York City, NY",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/7767726003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sigma Computing",
+      "title": "Enterprise Solution Engineer  - East ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8109440003",
+      "date_posted": "2026-11-19",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Deep Learning Manipulation Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4408092008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Full Stack Developer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4483871008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Machine Learning Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4919028008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Machine Learning Engineer, Reinforcement Learning",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4125333008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Research Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4407015008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Research Engineer, Post-training & Deployment",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4091494008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Deployment & Testing - San Mateo ",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5162584008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Manipulation",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136372008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Engineer, Teleoperation",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5453536008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": "Robotics Software Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136373008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Skild AI",
+      "title": " Software Engineer, AI Training and Infrastructure",
+      "location": "San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/4136356008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Smartsheet",
+      "title": "Software Engineer II, AI Experience (Remote Eligible)",
+      "location": " -REMOTE, USA-",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8412232",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service   ",
+      "location": "New York City, NY (Hybrid); San Francisco, CA (Hybrid); United States (Remote)",
+      "url": "https://job-boards.greenhouse.io/snorkelai/jobs/5811245004",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Data Scientist II - Decision Science",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6149266004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test - Contractor",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6232157004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test Contractor (SDET Contractor)",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6015203004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test II",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6269317004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Development Engineer in Test II ",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6145091004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6271371004",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II DevEx",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6211665004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sony Interactive Entertainment",
+      "title": "Software Engineer II Platform Data Reliability ",
+      "location": "United States, San Mateo, CA",
+      "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6151876004",
+      "date_posted": "2026-11-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Application Software Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8611189002?gh_jid=8611189002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Embedded Software Engineer, Laser Mesh Routing (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852117002?gh_jid=8852117002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8953001002?gh_jid=8953001002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946141002?gh_jid=8946141002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer",
+      "location": "Remote, United States",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8953004002?gh_jid=8953004002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Forward Deployed Engineer - Public Sector",
+      "location": "San Francisco, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8957186002?gh_jid=8957186002",
+      "date_posted": "2026-11-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Engineer (Application Software)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8675232002?gh_jid=8675232002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Engineer, Employee Experience ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8763492002?gh_jid=8763492002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Full Stack Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8943586002?gh_jid=8943586002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Infrastructure Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966178002?gh_jid=8966178002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile Android Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955937002?gh_jid=8955937002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile Android Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946348002?gh_jid=8946348002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile iOS Engineer",
+      "location": "New York City, NY",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8955932002?gh_jid=8955932002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Mobile iOS Engineer",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946350002?gh_jid=8946350002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, AI Infrastructure (Starshield)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8829681002?gh_jid=8829681002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer, Observability (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959035002?gh_jid=8959035002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Site Reliability Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8932368002?gh_jid=8932368002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Ads Product ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946067002?gh_jid=8946067002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, AI Infrastructure (Starshield)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8861903002?gh_jid=8861903002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Beam Planning (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962750002?gh_jid=8962750002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, CDN (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8656579002?gh_jid=8656579002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, C++ (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8938571002?gh_jid=8938571002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Data Engineering (X)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946069002?gh_jid=8946069002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Evaluation Infrastructure",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946075002?gh_jid=8946075002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, High Performance Computing (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962753002?gh_jid=8962753002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Inference (AI Data Engineering)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8717350002?gh_jid=8717350002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Kernels/CUDA (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946226002?gh_jid=8946226002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Linux Kernel",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8966030002?gh_jid=8966030002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Linux Kernel (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852119002?gh_jid=8852119002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Low Latency Computing (Starlink)   ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962757002?gh_jid=8962757002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Network (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946079002?gh_jid=8946079002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": " Software Engineer, Network Software & Services",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946101002?gh_jid=8946101002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Platform / Infrastructure (Starlink) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8632322002?gh_jid=8632322002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Platform Team)",
+      "location": "Sunnyvale, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940468002?gh_jid=8940468002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Platform Team)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8940469002?gh_jid=8940469002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Starlink Enterprise)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8927257002?gh_jid=8927257002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer (Starlink Mobile) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8567634002?gh_jid=8567634002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Starlink Network",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8938556002?gh_jid=8938556002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Supercomputer Network (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8852122002?gh_jid=8852122002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Super Intelligence",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8959567002?gh_jid=8959567002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Training/Inference (C++)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8946228002?gh_jid=8946228002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Engineer, Wireless Validation (Starlink Mobile) ",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8943817002?gh_jid=8943817002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Software Infrastructure Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8584920002?gh_jid=8584920002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Wi-Fi Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8715832002?gh_jid=8715832002",
+      "date_posted": "2026-11-25",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "SpaceX",
+      "title": "Wireless Software Engineer (Starlink)",
+      "location": "Palo Alto, CA",
+      "url": "https://boards.greenhouse.io/spacex/jobs/8962922002?gh_jid=8962922002",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sphinx Defense",
+      "title": "DevOps Engineer ",
+      "location": "Remote",
+      "url": "https://job-boards.greenhouse.io/sphinxdefense/jobs/5277328008",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Sustainable Talent",
+      "title": "AI Infrastructure Solutions Architect supporting Nvidia",
+      "location": "Santa Clara, CA",
+      "url": "https://job-boards.greenhouse.io/sustainabletalent/jobs/4759290005",
+      "date_posted": "2026-11-30",
+      "ats": "Greenhouse",
       "feeds": [
         "general"
       ]
@@ -624,7 +4474,7 @@
   ],
   "filter_stats": {
     "company": 0,
-    "seniority": 0,
+    "seniority": 3,
     "security": 0,
     "role": 0,
     "location": 0,
