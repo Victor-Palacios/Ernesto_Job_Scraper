@@ -1,664 +1,290 @@
 {
-  "scraped_at": "2026-12-01 18:24 UTC",
-  "total": 60,
-  "new_count": 60,
+  "scraped_at": "2026-12-02 11:59 UTC",
+  "total": 26,
+  "new_count": 26,
   "jobs": [
     {
-      "company": "Tenstorrent",
-      "title": "CAD Infra Engineer",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307322007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tenstorrent",
-      "title": "Software Engineer, Acceleration Kernel Development",
-      "location": "Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tenstorrent",
-      "title": "Software Engineer, Scale Out",
-      "location": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4484179007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Forward Deployed Engineer, Applied AI",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Partner Solutions Architect",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5305527007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Solutions Architect, East",
+      "company": "Secureframe",
+      "title": "Presales Solutions Engineer, Defense",
       "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5300712007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
+      "url": "https://jobs.ashbyhq.com/secureframe/f7d8854b-f23b-42a7-9ac1-6d09bd885160",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Together AI",
-      "title": "Solutions Architect, West",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/4627491007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
+      "company": "Secureframe",
+      "title": "Software Engineer, New Grad",
+      "location": "New York, NY",
+      "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb",
+      "date_posted": "2026-11-21",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Torc Robotics",
-      "title": "Machine Learning Engineer, II - 3D Perception",
-      "location": "Remote, U.S, Ann Arbor, MI, Fort Worth, TX, Blacksburg, VA",
-      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8695202002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Torc Robotics",
-      "title": "ML Engineer, II - Perception",
-      "location": "Remote - US, Ann Arbor, MI ",
-      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8651349002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twilio",
-      "title": "Machine Learning Engineer 2",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8240487",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Engineer, (P2)",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
+      "company": "Sierra",
+      "title": "IT Infrastructure Engineer",
       "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8953490002",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Forward-Deployed Engineer\u00a0",
-      "location": "Hybrid - San Francisco, New York City, Austin",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5752684004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Machine Learning Engineer, Trust & Safety",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6208037004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Partner Solutions Engineer",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6201179004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Agent Auth",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242246004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Agentic Infrastructure",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, AI Gateway",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5798406004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Backend",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, CDN",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, CDN Content",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6105394004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Compute",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6240736004",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Connect ",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242244004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer - Next.js",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Platform ",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Runtimes ",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Tasks",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Trust & Safety",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Website",
-      "location": "Hybrid - New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Solutions Architect",
-      "location": "Hybrid - San Francisco, New York City, Austin",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5806749004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Associate Solutions Engineer, San Mateo",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4135277007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Backend Engineer - Connectivity",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Backend Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Channel Solutions Engineer",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5188795007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer - Access Control",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233102007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer, Access Control",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5194716007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Federal Solutions Engineer, West Coast",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275655007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Full Stack Engineer, Business Systems",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5101666007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283655007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer - Data Platform",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4129304007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer - Imaging Systems",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4134234007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer, Platform Infrastructure",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4759062007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vestwell",
-      "title": "Associate, Software Engineer",
-      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vestwell",
-      "title": "Software Engineer",
-      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zscaler",
-      "title": "Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Provectus",
-      "title": "Forward Deployed AI Architect (Claude, AWS)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://jobs.lever.co/provectus/677db76d-61c4-4d18-a8cc-6a2f80c3997d",
-      "date_posted": "2026-11-30",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Contract Student Worker - Data Scientist (20 hrs wk)",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483",
+      "url": "https://jobs.ashbyhq.com/Sierra/742020b7-5a2a-495d-8ac9-d74d31dc91c6",
       "date_posted": "2026-11-18",
-      "ats": "Lever",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Adobe",
-      "title": "Machine Learning Engineer - Incubation",
-      "location": "San Jose",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer---Incubation_R173801",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Allstate Insurance Company",
-      "title": "AI Software Engineer",
-      "location": "USA - IL (Remote)",
-      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---IL-Remote/AI-Software-Engineer_R34190",
+      "company": "Skydio",
+      "title": "Autonomy Software Engineer",
+      "location": "San Mateo, California, United States",
+      "url": "https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854",
       "date_posted": "2026-11-30",
-      "ats": "Workday",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Allstate Insurance Company",
-      "title": "Product Engineer (Java, Observability & Test Automation)",
-      "location": "US - Remote",
-      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Product-Engineer--Java--Observability---Test-Automation-_R36657-1",
-      "date_posted": "2026-11-24",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 Department of State, Canada and Latin America",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Alteryx",
-      "title": "Forward Deployed Engineer",
-      "location": "US - Remote",
-      "url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers/job/US---Remote/Forward-Deployed-Engineer_R12630",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Air Force",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Software Engineer II",
-      "location": "Santa Clara,CA",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-II_R2634157",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Army",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ares Management",
-      "title": "Associate, Data Platform Engineering",
-      "location": "New York, NY",
-      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
-      "date_posted": "",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Special Operations Command",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ares Management",
-      "title": "Associate, Data Platform Engineering",
-      "location": "New York, NY",
-      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
-      "date_posted": "",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Autonomy Software Engineer - Radar",
+      "location": "San Mateo, California, United States",
+      "url": "https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Blackstone",
-      "title": "2027 Blackstone Technology & Innovation Software Engineer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667",
-      "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Boeing Company",
-      "title": "Mid-Level Robotics Software Developer",
-      "location": "USA - Berkeley, MO",
-      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mid-Level-Robotics-Software-Developer_JR2026527640-1",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Broadcom Limited",
-      "title": "Switch SDK Software Engineer",
-      "location": "USA-CA San Jose Innovation Drive",
-      "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Switch-SDK-Software-Engineer_R027875",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Broadcom Limited",
-      "title": "Design Implementation Engineer",
-      "location": "USA-CA San Jose Innovation Drive",
-      "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CO-Broomfield/Design-Implementation-Engineer_R027856-1",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CACI",
-      "title": "Cloud Engineer",
-      "location": "999 REMOTE",
-      "url": "https://caci.wd1.myworkdayjobs.com/External/job/999-REMOTE/Cloud-Engineer_335433",
+      "company": "Snowflake",
+      "title": "RVP, Solution Engineering - Southwest",
+      "location": "US-CA-Remote",
+      "url": "https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c",
       "date_posted": "2026-12-01",
-      "ats": "Workday",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Speak",
+      "title": "Backend Engineer, Activation",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/speak/48c5fa3d-d335-4efa-8b3b-2a0d5f30c70a",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Speak",
+      "title": "Infra & Platform Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Superhuman",
+      "title": "Data Scientist, Growth",
+      "location": "Hub - San Francisco",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Real-Time Generalist",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/swarmaero/0ab05da6-7a1b-4632-b08f-0ef663efb33f",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Autonomy ",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Forward Deployed Engineer II",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/swarmaero/60050a43-819f-41fd-a02b-a652d7461dce",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Real-Time Systems (Early Career)",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Thumbtack",
+      "title": "Data Scientist II, Marketing",
+      "location": "Remote, United States",
+      "url": "https://jobs.ashbyhq.com/thumbtack/41a2b5a1-eff3-4a32-9e5f-e51f7e7856e8",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Titan",
+      "title": "Member of Technical Staff, Forward Deployed",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/titan-msp/e1e6ea7c-aadb-4e08-9f5b-f2739f52ed5c",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Titan",
+      "title": "Member of Technical Staff, Platform",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/titan-msp/a973f788-8bd2-44e0-bfb7-c7775ed89c51",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Triumph",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco HQ",
+      "url": "https://jobs.ashbyhq.com/triumph-arcade/1f08553b-3e9b-4c31-afa0-960edf7e5d4c",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xdof",
+      "title": "Member of Technical Staff, Embodied Capabilities",
+      "location": "San Mateo Hybrid",
+      "url": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1",
+      "date_posted": "2026-11-22",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xdof",
+      "title": "Member of Technical Staff, RL Training & Environments",
+      "location": "San Mateo On-site",
+      "url": "https://jobs.ashbyhq.com/XDOF/b3a70bea-80f6-4cb8-8cb5-23566a4a7d34",
+      "date_posted": "2026-12-01",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xona-space",
+      "title": "Cloud Infrastructure Engineer - Platform Engineering ",
+      "location": "Burlingame, California",
+      "url": "https://jobs.ashbyhq.com/xona-space/5f9603fa-1412-480e-a2bb-f8b85778094f",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "AI Forward Deployed Engineer - Applied AI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/zip/d212845e-9668-4a01-a30d-0d24c5a4f2b2",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "AI Forward Deployed Engineer - Procurement",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/zip/c5fba54c-37ee-4172-987d-7ff6bbd51d94",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
@@ -666,661 +292,287 @@
   ],
   "new_jobs": [
     {
-      "company": "Tenstorrent",
-      "title": "CAD Infra Engineer",
-      "location": "Austin, Texas, United States; Fort Collins, Colorado, United States; Santa Clara, California, United States",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/5307322007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tenstorrent",
-      "title": "Software Engineer, Acceleration Kernel Development",
-      "location": "Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4155609007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tenstorrent",
-      "title": "Software Engineer, Scale Out",
-      "location": "Austin, Texas, United States; Santa Clara, California, United States; Toronto, Ontario, Canada",
-      "url": "https://job-boards.greenhouse.io/tenstorrent/jobs/4484179007",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Forward Deployed Engineer, Applied AI",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5302781007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Partner Solutions Architect",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5305527007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Together AI",
-      "title": "Solutions Architect, East",
+      "company": "Secureframe",
+      "title": "Presales Solutions Engineer, Defense",
       "location": "New York, NY",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/5300712007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
+      "url": "https://jobs.ashbyhq.com/secureframe/f7d8854b-f23b-42a7-9ac1-6d09bd885160",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Together AI",
-      "title": "Solutions Architect, West",
-      "location": "San Francisco",
-      "url": "https://job-boards.greenhouse.io/togetherai/jobs/4627491007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
+      "company": "Secureframe",
+      "title": "Software Engineer, New Grad",
+      "location": "New York, NY",
+      "url": "https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb",
+      "date_posted": "2026-11-21",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Torc Robotics",
-      "title": "Machine Learning Engineer, II - 3D Perception",
-      "location": "Remote, U.S, Ann Arbor, MI, Fort Worth, TX, Blacksburg, VA",
-      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8695202002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Torc Robotics",
-      "title": "ML Engineer, II - Perception",
-      "location": "Remote - US, Ann Arbor, MI ",
-      "url": "https://job-boards.greenhouse.io/torcrobotics/jobs/8651349002",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twilio",
-      "title": "Machine Learning Engineer 2",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8240487",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twilio",
-      "title": "Software Engineer, (P2)",
-      "location": "Remote - US",
-      "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
+      "company": "Sierra",
+      "title": "IT Infrastructure Engineer",
       "location": "San Francisco, CA",
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8953490002",
-      "date_posted": "2026-11-24",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Forward-Deployed Engineer\u00a0",
-      "location": "Hybrid - San Francisco, New York City, Austin",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5752684004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Machine Learning Engineer, Trust & Safety",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6208037004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Partner Solutions Engineer",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6201179004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Agent Auth",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242246004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Agentic Infrastructure",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6199608004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, AI Gateway",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5798406004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Backend",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195153004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, CDN",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, CDN Content",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6105394004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Compute",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6240736004",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Connect ",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242244004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer - Next.js",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6137958004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Platform ",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6195280004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Runtimes ",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6150691004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Tasks",
-      "location": "Hybrid - San Francisco",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6207796004",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Trust & Safety",
-      "location": "Hybrid - San Francisco, New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Software Engineer, Website",
-      "location": "Hybrid - New York City",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5732855004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vercel",
-      "title": "Solutions Architect",
-      "location": "Hybrid - San Francisco, New York City, Austin",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5806749004",
-      "date_posted": "2026-11-29",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Associate Solutions Engineer, San Mateo",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4135277007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Backend Engineer - Connectivity",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5296748007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Backend Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5280545007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Channel Solutions Engineer",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5188795007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer - Access Control",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5233102007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer, Access Control",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5194716007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Embedded Software Engineer - University Graduate 2027",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5298961007",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Federal Solutions Engineer, West Coast",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275655007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Full Stack Engineer, Business Systems",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5101666007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer, Cloud Infrastructure",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/5283655007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer - Data Platform",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4129304007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer - Imaging Systems",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4134234007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Verkada",
-      "title": "Software Engineer, Platform Infrastructure",
-      "location": "San Mateo, CA United States",
-      "url": "https://job-boards.greenhouse.io/verkada/jobs/4759062007",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vestwell",
-      "title": "Associate, Software Engineer",
-      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209363003",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vestwell",
-      "title": "Software Engineer",
-      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
-      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
-      "date_posted": "2026-11-25",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zscaler",
-      "title": "Software Development Engineer",
-      "location": "Santa Clara, California, USA",
-      "url": "https://job-boards.greenhouse.io/zscaler/jobs/5283494007",
-      "date_posted": "2026-11-30",
-      "ats": "Greenhouse",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Provectus",
-      "title": "Forward Deployed AI Architect (Claude, AWS)",
-      "location": "New York City Metropolitan Area",
-      "url": "https://jobs.lever.co/provectus/677db76d-61c4-4d18-a8cc-6a2f80c3997d",
-      "date_posted": "2026-11-30",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Contract Student Worker - Data Scientist (20 hrs wk)",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/c6d372ce-1203-4d34-bd3e-f637e7d23483",
+      "url": "https://jobs.ashbyhq.com/Sierra/742020b7-5a2a-495d-8ac9-d74d31dc91c6",
       "date_posted": "2026-11-18",
-      "ats": "Lever",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Adobe",
-      "title": "Machine Learning Engineer - Incubation",
-      "location": "San Jose",
-      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Machine-Learning-Engineer---Incubation_R173801",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Allstate Insurance Company",
-      "title": "AI Software Engineer",
-      "location": "USA - IL (Remote)",
-      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/USA---IL-Remote/AI-Software-Engineer_R34190",
+      "company": "Skydio",
+      "title": "Autonomy Software Engineer",
+      "location": "San Mateo, California, United States",
+      "url": "https://jobs.ashbyhq.com/skydio/a48fe41b-030b-4f11-bf25-df7446151854",
       "date_posted": "2026-11-30",
-      "ats": "Workday",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Allstate Insurance Company",
-      "title": "Product Engineer (Java, Observability & Test Automation)",
-      "location": "US - Remote",
-      "url": "https://allstate.wd5.myworkdayjobs.com/allstate_careers/job/US---Remote/Product-Engineer--Java--Observability---Test-Automation-_R36657-1",
-      "date_posted": "2026-11-24",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 Department of State, Canada and Latin America",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/30b5608a-06a5-4d00-add6-f7c821c1760c",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Alteryx",
-      "title": "Forward Deployed Engineer",
-      "location": "US - Remote",
-      "url": "https://alteryx.wd108.myworkdayjobs.com/AlteryxCareers/job/US---Remote/Forward-Deployed-Engineer_R12630",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Air Force",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/fa95291d-2f29-49b8-866c-c1aae6cdde33",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "Software Engineer II",
-      "location": "Santa Clara,CA",
-      "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Software-Engineer-II_R2634157",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Army",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/b05bf969-67d8-4cf6-aa55-badd60a378d1",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ares Management",
-      "title": "Associate, Data Platform Engineering",
-      "location": "New York, NY",
-      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
-      "date_posted": "",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Solutions Engineer, Federal \u2013 U.S. Special Operations Command",
+      "location": "US Remote",
+      "url": "https://jobs.ashbyhq.com/skydio/2954650d-7e4b-49be-8982-19c057cf130e",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ares Management",
-      "title": "Associate, Data Platform Engineering",
-      "location": "New York, NY",
-      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8755",
-      "date_posted": "",
-      "ats": "Workday",
+      "company": "Skydio",
+      "title": "Autonomy Software Engineer - Radar",
+      "location": "San Mateo, California, United States",
+      "url": "https://jobs.ashbyhq.com/skydio/ab1c85e7-569a-46b4-9de1-c74d48f6aa7f",
+      "date_posted": "2026-11-30",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Blackstone",
-      "title": "2027 Blackstone Technology & Innovation Software Engineer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667",
-      "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "The Boeing Company",
-      "title": "Mid-Level Robotics Software Developer",
-      "location": "USA - Berkeley, MO",
-      "url": "https://boeing.wd1.myworkdayjobs.com/EXTERNAL_CAREERS/job/USA---Berkeley-MO/Mid-Level-Robotics-Software-Developer_JR2026527640-1",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Broadcom Limited",
-      "title": "Switch SDK Software Engineer",
-      "location": "USA-CA San Jose Innovation Drive",
-      "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CA-San-Jose-Innovation-Drive/Switch-SDK-Software-Engineer_R027875",
-      "date_posted": "2026-11-19",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Broadcom Limited",
-      "title": "Design Implementation Engineer",
-      "location": "USA-CA San Jose Innovation Drive",
-      "url": "https://broadcom.wd1.myworkdayjobs.com/external_career/job/USA-CO-Broomfield/Design-Implementation-Engineer_R027856-1",
-      "date_posted": "2026-11-18",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CACI",
-      "title": "Cloud Engineer",
-      "location": "999 REMOTE",
-      "url": "https://caci.wd1.myworkdayjobs.com/External/job/999-REMOTE/Cloud-Engineer_335433",
+      "company": "Snowflake",
+      "title": "RVP, Solution Engineering - Southwest",
+      "location": "US-CA-Remote",
+      "url": "https://jobs.ashbyhq.com/snowflake/1a7e63f5-8805-4424-b6c8-8158f6c69f7c",
       "date_posted": "2026-12-01",
-      "ats": "Workday",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Speak",
+      "title": "Backend Engineer, Activation",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/speak/48c5fa3d-d335-4efa-8b3b-2a0d5f30c70a",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Speak",
+      "title": "Infra & Platform Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/speak/c53b34f1-01d8-4cff-ae74-73c4d6706d6a",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Superhuman",
+      "title": "Data Scientist, Growth",
+      "location": "Hub - San Francisco",
+      "url": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/08d1b5f5-69e9-443a-a8df-56a9012739fb",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Real-Time Generalist",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/swarmaero/0ab05da6-7a1b-4632-b08f-0ef663efb33f",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Autonomy ",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/swarmaero/b9081408-93dc-40c0-b0b5-37aa5522f0fa",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Forward Deployed Engineer II",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/swarmaero/60050a43-819f-41fd-a02b-a652d7461dce",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Swarm Aero",
+      "title": "Software Engineer, Real-Time Systems (Early Career)",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/swarmaero/7d3783c5-f98c-4def-8c33-6de907aab30e",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Thumbtack",
+      "title": "Data Scientist II, Marketing",
+      "location": "Remote, United States",
+      "url": "https://jobs.ashbyhq.com/thumbtack/41a2b5a1-eff3-4a32-9e5f-e51f7e7856e8",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Titan",
+      "title": "Member of Technical Staff, Forward Deployed",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/titan-msp/e1e6ea7c-aadb-4e08-9f5b-f2739f52ed5c",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Titan",
+      "title": "Member of Technical Staff, Platform",
+      "location": "New York City",
+      "url": "https://jobs.ashbyhq.com/titan-msp/a973f788-8bd2-44e0-bfb7-c7775ed89c51",
+      "date_posted": "2026-11-23",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Triumph",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco HQ",
+      "url": "https://jobs.ashbyhq.com/triumph-arcade/1f08553b-3e9b-4c31-afa0-960edf7e5d4c",
+      "date_posted": "2026-11-25",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xdof",
+      "title": "Member of Technical Staff, Embodied Capabilities",
+      "location": "San Mateo Hybrid",
+      "url": "https://jobs.ashbyhq.com/XDOF/2d7a5135-f77d-4123-8de8-1b842cc15bb1",
+      "date_posted": "2026-11-22",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xdof",
+      "title": "Member of Technical Staff, RL Training & Environments",
+      "location": "San Mateo On-site",
+      "url": "https://jobs.ashbyhq.com/XDOF/b3a70bea-80f6-4cb8-8cb5-23566a4a7d34",
+      "date_posted": "2026-12-01",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "xona-space",
+      "title": "Cloud Infrastructure Engineer - Platform Engineering ",
+      "location": "Burlingame, California",
+      "url": "https://jobs.ashbyhq.com/xona-space/5f9603fa-1412-480e-a2bb-f8b85778094f",
+      "date_posted": "2026-11-19",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "AI Forward Deployed Engineer - Applied AI",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/zip/d212845e-9668-4a01-a30d-0d24c5a4f2b2",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Zip",
+      "title": "AI Forward Deployed Engineer - Procurement",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/zip/c5fba54c-37ee-4172-987d-7ff6bbd51d94",
+      "date_posted": "2026-11-24",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
@@ -1328,10 +580,10 @@
   ],
   "filter_stats": {
     "company": 0,
-    "seniority": 3,
+    "seniority": 0,
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 1
+    "stale": 0
   }
 }
