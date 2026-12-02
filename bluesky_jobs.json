@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-01 21:56 UTC",
-  "total": 5,
-  "new_count": 1,
+  "scraped_at": "2026-12-02 13:16 UTC",
+  "total": 4,
+  "new_count": 0,
   "jobs": [
     {
       "company": "TRYremote",
@@ -46,20 +46,6 @@
       ]
     },
     {
-      "company": "Nearskill | AI & Tech Jobs",
-      "title": "Software Engineer, AI Research and Evaluation",
-      "location": "Turing, a San Francisco-based research accelerator for frontier AI labs, seeks a\u2026",
-      "url": "https://bsky.app/profile/nearskill.bsky.social/post/3n3jhksybwv2g",
-      "date_posted": "2026-11-30",
-      "salary": "",
-      "description": "\ud83d\udccc Hiring Now! | Software Engineer, AI Research and Evaluation\n\nRemote. Pay discussed during screening\n\u2705 Code curation in Python, Java, C++, Rust\n\n\ud83d\udc49 Apply here: https://nearskill.in/jobs/software-engineer-ai-research-evaluation-us-based-73121\n\n#Jobs #SoftwareEngineering #RemoteJobs\nSoftware Engineer \u2013 AI Research & Evaluation (US-based) | Remote \u2013 NearSkill\nSoftware Engineer \u2013 AI Research & Evaluation (US-based) at Turing \u00b7 remote. Turing, a San Francisco-based research accelerator for frontier AI labs, seeks a\u2026",
-      "posted_by": "@nearskill.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "o11y.jobs",
       "title": "\u25c7 Forward Deployed Engineer @ LogicMonitor",
       "location": "San Francisco, CA \u00b7 \ud83d\udcb0 $158k \u2013 $218k",
@@ -74,28 +60,13 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "giveinterview.com",
-      "title": "Software Engineer, Safety",
-      "location": "Software Engineer, Safety \u00b7 Palo Alto, CA",
-      "url": "https://bsky.app/profile/giveinterview.bsky.social/post/3n3mj7b6ke62d",
-      "date_posted": "2026-12-01",
-      "salary": "",
-      "description": "SpaceX is Hiring\nSoftware Engineer, Safety \u00b7 Palo Alto, CA\nSkills: Java, Scala, PostgreSQL, MySQL\n\nhttps://giveinterview.com/hosted/6b0edb0a6fe5a1696b492d07?utm_source=bluesky&utm_medium=organic&utm_campaign=2026-12-jobs-west&utm_content=post-gr-spacex-8966712002",
-      "posted_by": "@giveinterview.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "security": 0,
     "role": 0,
-    "location": 48,
+    "location": 53,
     "stale": 0
   }
 }
