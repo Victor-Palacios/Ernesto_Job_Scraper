@@ -1,36 +1,8 @@
 {
-  "scraped_at": "2026-12-02 13:16 UTC",
-  "total": 4,
+  "scraped_at": "2026-12-03 03:05 UTC",
+  "total": 2,
   "new_count": 0,
   "jobs": [
-    {
-      "company": "TRYremote",
-      "title": "New on tryremote.com: Data Scientist at Stitch Fix, Remote - United States",
-      "location": "Remote (US)",
-      "url": "https://bsky.app/profile/tryremote.bsky.social/post/3n3hzkkgpzo2i",
-      "date_posted": "2026-11-29",
-      "salary": "",
-      "description": "New on tryremote.com: Data Scientist at Stitch Fix, Remote - United States. https://tryremote.com/remote-jobs/475826-data-scientist-stitch-fix\n\n#RemoteJobs #WorkFromHome #RemoteWork\nData Scientist at Stitch Fix | Work from home\nRemote tech job \u2192 United States, Stitch Fix is hiring a Data Scientist. About Stitch Fix, Inc. Stitch Fix (NASDAQ: SFIX) Stitch Fix is redefining retail by combining human creativity with advanced data science and Generative AI. As we build the future of personalized sho...",
-      "posted_by": "@tryremote.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Twitch",
-      "title": "Data Scientist, Discovery & Recommendations",
-      "location": "San Francisco, California, United States",
-      "url": "https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n3hscbolg624",
-      "date_posted": "2026-11-29",
-      "salary": "",
-      "description": "\ud83d\udcbc Twitch is hiring a Data Scientist, Discovery & Recommendations\nLocation: \ud83c\uddfa\ud83c\uddf8 San Francisco, California, United States\n\ud83d\udcb0 Salary: $157300 - $212800\n\n #hiring #techjob #jobs #careers\n\nhttps://datasciencejobs.com/jobs/data-scientist-discovery-twitch-united-states-12/",
-      "posted_by": "@datasciencejobscom.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "giveinterview.com",
       "title": "Software Engineer, Safety",
@@ -66,7 +38,7 @@
     "seniority": 0,
     "security": 0,
     "role": 0,
-    "location": 53,
+    "location": 55,
     "stale": 0
   }
 }
