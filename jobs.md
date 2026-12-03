@@ -1,22 +1,40 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-01 21:11 UTC*
+*Last updated: 2026-12-03 02:28 UTC*
 
-**5 new role(s)** since last run · 36 total in last 24h
+**9 new role(s)** since last run · 42 total in last 24h
 
-### [Computational Biologist, Immune Cell Repolarization](https://job-boards.greenhouse.io/biohub/jobs/8140482) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
+### [Machine Learning Scientist, Multimodal AI ](https://job-boards.greenhouse.io/natera/jobs/6004385004) — Natera
+- 📍 **Location:** US Remote
+- 🕒 **Posted:** 2026-12-02
+
+### [Machine Learning Scientist, Pretraining](https://job-boards.greenhouse.io/profluent/jobs/5375801008) — Profluent
+- 📍 **Location:** Emeryville, California, United States; Hybrid (2-3 days on-site)
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Engineer, Agentic Discovery](https://www.octant.bio/jobs?gh_jid=6277072004) — Octant Bio
+- 📍 **Location:** Emeryville, California, United States
 - 🕒 **Posted:** 2026-12-01
 
-### [Research Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7747517) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-11-30
+### [Member of Technical Staff, Biology](https://generatebiomedicines.com/open-positions?gh_jid=4733150006) — Generate Biomedicines
+- 📍 **Location:** Somerville, MA
+- 🕒 **Posted:** 2026-12-02
 
-### [Forward Deployed Engineer](https://www.dodo.ai/careers/#forward-deployed-engineer) — Dodo
-- 📍 **Location:** San Francisco, CA
+### [Solutions Engineer, UKG](https://jobs.ashbyhq.com/vitalize/e6ff80cf-2096-462a-a47d-4a6de616c1a6) — Vitalize
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-02
 
-### [Member of Technical Staff](https://www.dodo.ai/careers/#member-of-technical-staff) — Dodo
-- 📍 **Location:** San Francisco, CA
+### [Solutions Engineer, Clinical & EHR Systems](https://jobs.ashbyhq.com/vitalize/1566ac3d-894c-4eba-ab7b-d96c4bc682e1) — Vitalize
+- 📍 **Location:** Remote
+- 🕒 **Posted:** 2026-12-02
 
-### [Machine Learning Scientist, Protein Design](https://www.linkedin.com/jobs/view/4496798701/) — Lila Sciences
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-01
+### [Bioinformatics Scientist II](https://www.linkedin.com/jobs/view/4490794773/) — Veracyte, Inc.
+- 📍 **Location:** South San Francisco, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [ML Research Engineer, Performance Optimization](https://www.linkedin.com/jobs/view/4489601182/) — Lila Sciences
+- 📍 **Location:** Cambridge, MA
+- 🕒 **Posted:** 2026-12-02
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4495408161/) — Bristol Myers Squibb
+- 📍 **Location:** San Diego, CA
+- 🕒 **Posted:** 2026-12-02
