@@ -1,32 +1,19 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-04 04:23 UTC*
+*Last updated: 2026-12-05 12:02 UTC*
 
-**7 new role(s)** since last run · 43 total in last 24h
+**4 new role(s)** since last run · 40 total in last 24h
 
-### [Machine Learning Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7747522) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
+- 📍 **Location:** Boston, MA
 
-### [Research Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7793665) — Chan Zuckerberg Biohub
-- 📍 **Location:** Redwood City, CA (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [Data Scientist, Strategic Insights & Analytics](https://www.linkedin.com/jobs/view/4497594544/) — 10x Genomics
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-05
 
-### [Research Scientist, AI](https://job-boards.greenhouse.io/biohub/jobs/7747518) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [Data Scientist II, Real World Evidence, Life Sciences R&D](https://www.linkedin.com/jobs/view/4472318876/) — Tempus AI
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-04
 
-### [Machine Learning Scientist, Frontier Research, AI for Drug Discovery (AIDD)](https://www.linkedin.com/jobs/view/4490376183/) — Genentech
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-03
-
-### [Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab](https://www.linkedin.com/jobs/view/4490323124/) — Genentech
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-03
-
-### [Computational Biologist II, Tempus Discover](https://www.linkedin.com/jobs/view/4489061255/) — Tempus AI
+### [Scientist II, Computational Biology, Pharma R&D](https://www.linkedin.com/jobs/view/4471959944/) — Tempus AI
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-03
-
-### [Clinical Bioinformatician - Clinical Genomics Laboratory](https://www.linkedin.com/jobs/view/4489055175/) — Regeneron
-- 📍 **Location:** Tarrytown, NY
-- 🕒 **Posted:** 2026-12-03
+- 🕒 **Posted:** 2026-12-04
