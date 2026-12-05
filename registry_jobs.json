@@ -1,35 +1,13 @@
 {
-  "scraped_at": "2026-12-05 09:57 UTC",
-  "total": 14,
-  "new_count": 14,
+  "scraped_at": "2026-12-05 21:49 UTC",
+  "total": 12,
+  "new_count": 12,
   "jobs": [
     {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "date_posted": "2026-12-01",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Planning",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
-      "date_posted": "2026-12-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
+      "company": "Expedia Group",
+      "title": "Applied Scientist III",
+      "location": "USA - California - San Jose",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -37,21 +15,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1",
+      "company": "Gartner",
+      "title": "Associate Data Scientist",
+      "location": "Arlington, VA; Stamford, CT; Irving, TX; Fort Myers, FL",
+      "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Arlington-VA/Associate-Data-Scientist_109825",
       "date_posted": "2026-12-01",
       "ats": "Workday",
       "feeds": [
@@ -59,10 +26,54 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 4",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1004419-1",
+      "company": "GSK",
+      "title": "AI/ML Engineer",
+      "location": "USA - California - San Francisco",
+      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---California---San-Francisco/AI-ML-Engineer_450418",
+      "date_posted": "2026-12-03",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Guidewire",
+      "title": "Software Development Engineer in Test",
+      "location": "United States - San Mateo, CA",
+      "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Development-Engineer-in-Test_JR_15487",
+      "date_posted": "2026-11-25",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hitachi",
+      "title": "Research Scientist, AI Infrastructure and Compute Systems",
+      "location": "Santa Clara, California, United States",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522",
+      "date_posted": "2026-11-30",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "AI and ML Solution Architect",
+      "location": "San Jose, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-and-ML-Solution-Architect_1207893-3",
+      "date_posted": "2026-11-23",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KLA Corporation",
+      "title": "Systems Software Engineer - AI Infrastructure",
+      "location": "Milpitas, CA",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-Platform-Engineer_2638542",
       "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
@@ -70,10 +81,32 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4, Agentic Orchestration",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667",
+      "company": "KLA Corporation",
+      "title": "Software Engineer (HPC)",
+      "location": "Milpitas, CA",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-engineer_2642695-1",
+      "date_posted": "2026-12-03",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lattice Semiconductor",
+      "title": "Salesforce Applications Solutions Architect",
+      "location": "San Jose, CA",
+      "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Salesforce-Applications-Specialist_R-103352",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Leidos",
+      "title": "Data Scientist",
+      "location": "6314 Remote/Teleworker US",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Scientist_R-00198371",
       "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
@@ -81,10 +114,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
+      "company": "Vantor",
+      "title": "Machine Learning Engineer",
+      "location": "Remote (United States)",
+      "url": "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -92,66 +125,11 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1002031",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1001893",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Equiti",
-      "title": "Voice AI Software Engineer",
-      "location": "Remote Anywhere in US",
-      "url": "https://cloudbreak.wd12.myworkdayjobs.com/Equiti/job/Remote-Anywhere-in-US/Voice-AI-Software-Engineer_JR-0889",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Crowe",
-      "title": "Machine Learning Software Engineer 1",
-      "location": "San Jose CA USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Software-Engineer-1_R-71006",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Crowe",
-      "title": "Forward Deployed AI Architect",
-      "location": "San Jose CA USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Forward-Deployed-AI-Architect_R-52574",
-      "date_posted": "2026-11-25",
+      "company": "Morgan Stanley",
+      "title": "Forward Deployed Engineer",
+      "location": "New York, New York, United States of America",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769",
+      "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
         "general"
@@ -160,32 +138,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "date_posted": "2026-12-01",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Planning",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
-      "date_posted": "2026-12-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
+      "company": "Expedia Group",
+      "title": "Applied Scientist III",
+      "location": "USA - California - San Jose",
+      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -193,21 +149,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1",
+      "company": "Gartner",
+      "title": "Associate Data Scientist",
+      "location": "Arlington, VA; Stamford, CT; Irving, TX; Fort Myers, FL",
+      "url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Arlington-VA/Associate-Data-Scientist_109825",
       "date_posted": "2026-12-01",
       "ats": "Workday",
       "feeds": [
@@ -215,10 +160,54 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 4",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1004419-1",
+      "company": "GSK",
+      "title": "AI/ML Engineer",
+      "location": "USA - California - San Francisco",
+      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---California---San-Francisco/AI-ML-Engineer_450418",
+      "date_posted": "2026-12-03",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Guidewire",
+      "title": "Software Development Engineer in Test",
+      "location": "United States - San Mateo, CA",
+      "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Development-Engineer-in-Test_JR_15487",
+      "date_posted": "2026-11-25",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hitachi",
+      "title": "Research Scientist, AI Infrastructure and Compute Systems",
+      "location": "Santa Clara, California, United States",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522",
+      "date_posted": "2026-11-30",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Hewlett Packard Enterprise",
+      "title": "AI and ML Solution Architect",
+      "location": "San Jose, California, United States of America",
+      "url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-and-ML-Solution-Architect_1207893-3",
+      "date_posted": "2026-11-23",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "KLA Corporation",
+      "title": "Systems Software Engineer - AI Infrastructure",
+      "location": "Milpitas, CA",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-Platform-Engineer_2638542",
       "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
@@ -226,10 +215,32 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4, Agentic Orchestration",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667",
+      "company": "KLA Corporation",
+      "title": "Software Engineer (HPC)",
+      "location": "Milpitas, CA",
+      "url": "https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-engineer_2642695-1",
+      "date_posted": "2026-12-03",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lattice Semiconductor",
+      "title": "Salesforce Applications Solutions Architect",
+      "location": "San Jose, CA",
+      "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Salesforce-Applications-Specialist_R-103352",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Leidos",
+      "title": "Data Scientist",
+      "location": "6314 Remote/Teleworker US",
+      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Scientist_R-00198371",
       "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
@@ -237,10 +248,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1",
+      "company": "Vantor",
+      "title": "Machine Learning Engineer",
+      "location": "Remote (United States)",
+      "url": "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -248,66 +259,11 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Python, PySpark, AWS)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1002031",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1001893",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Equiti",
-      "title": "Voice AI Software Engineer",
-      "location": "Remote Anywhere in US",
-      "url": "https://cloudbreak.wd12.myworkdayjobs.com/Equiti/job/Remote-Anywhere-in-US/Voice-AI-Software-Engineer_JR-0889",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Crowe",
-      "title": "Machine Learning Software Engineer 1",
-      "location": "San Jose CA USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Software-Engineer-1_R-71006",
-      "date_posted": "2026-11-25",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Crowe",
-      "title": "Forward Deployed AI Architect",
-      "location": "San Jose CA USA",
-      "url": "https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Forward-Deployed-AI-Architect_R-52574",
-      "date_posted": "2026-11-25",
+      "company": "Morgan Stanley",
+      "title": "Forward Deployed Engineer",
+      "location": "New York, New York, United States of America",
+      "url": "https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769",
+      "date_posted": "2026-12-04",
       "ats": "Workday",
       "feeds": [
         "general"

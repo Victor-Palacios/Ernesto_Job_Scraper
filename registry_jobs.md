@@ -1,60 +1,51 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-05 09:57 UTC*
+*Last updated: 2026-12-05 21:49 UTC*
 
-**14 new role(s)** since last run · 14 total in current registry shard
+**12 new role(s)** since last run · 12 total in current registry shard
 
-### [Machine Learning Engineer - Behavior Integration](https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07) — Zoox
-- 📍 **Location:** Foster City, CA
+### [Applied Scientist III](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607) — Expedia Group
+- 📍 **Location:** USA - California - San Jose
+- 🕒 **Posted:** 2026-12-02
+
+### [Associate Data Scientist](https://gartner.wd5.myworkdayjobs.com/EXT/job/Arlington-VA/Associate-Data-Scientist_109825) — Gartner
+- 📍 **Location:** Arlington, VA; Stamford, CT; Irving, TX; Fort Myers, FL
 - 🕒 **Posted:** 2026-12-01
 
-### [Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08) — Zoox
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-02
+### [AI/ML Engineer](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/USA---California---San-Francisco/AI-ML-Engineer_450418) — GSK
+- 📍 **Location:** USA - California - San Francisco
+- 🕒 **Posted:** 2026-12-03
 
-### [Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
+### [Software Development Engineer in Test](https://guidewire.wd5.myworkdayjobs.com/external/job/United-States---San-Mateo-CA/Software-Development-Engineer-in-Test_JR_15487) — Guidewire
+- 📍 **Location:** United States - San Mateo, CA
+- 🕒 **Posted:** 2026-11-25
 
-### [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
+### [Research Scientist, AI Infrastructure and Compute Systems](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522) — Hitachi
+- 📍 **Location:** Santa Clara, California, United States
+- 🕒 **Posted:** 2026-11-30
 
-### [Applied Researcher 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-01
+### [AI and ML Solution Architect](https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-and-ML-Solution-Architect_1207893-3) — Hewlett Packard Enterprise
+- 📍 **Location:** San Jose, California, United States of America
+- 🕒 **Posted:** 2026-11-23
 
-### [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1004419-1) — Capital One
-- 📍 **Location:** New York, NY
+### [Systems Software Engineer - AI Infrastructure](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-Platform-Engineer_2638542) — KLA Corporation
+- 📍 **Location:** Milpitas, CA
 - 🕒 **Posted:** 2026-12-04
 
-### [Full-stack Engineer 4, Agentic Orchestration](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Agentic-Orchestration_R1002667) — Capital One
-- 📍 **Location:** New York, NY
+### [Software Engineer (HPC)](https://kla.wd1.myworkdayjobs.com/search/job/Milpitas-CA/AI-engineer_2642695-1) — KLA Corporation
+- 📍 **Location:** Milpitas, CA
+- 🕒 **Posted:** 2026-12-03
+
+### [Salesforce Applications Solutions Architect](https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/San-Jose-CA/Salesforce-Applications-Specialist_R-103352) — Lattice Semiconductor
+- 📍 **Location:** San Jose, CA
+
+### [Data Scientist](https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/Data-Scientist_R-00198371) — Leidos
+- 📍 **Location:** 6314 Remote/Teleworker US
 - 🕒 **Posted:** 2026-12-04
 
-### [Full Stack Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-5_R1005840-1) — Capital One
-- 📍 **Location:** New York, NY
+### [Machine Learning Engineer](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766) — Vantor
+- 📍 **Location:** Remote (United States)
 - 🕒 **Posted:** 2026-12-02
 
-### [Full-stack Engineer 4 (Python, PySpark, AWS)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1004242) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1002031) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Full-Stack Engineer 4 (Python, GO, API, AWS) (Cloud Operations Resilience Engineering)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--GO--API--AWS---Cloud-Operations-Resilience-Engineering-_R1001893) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-02
-
-### [Voice AI Software Engineer](https://cloudbreak.wd12.myworkdayjobs.com/Equiti/job/Remote-Anywhere-in-US/Voice-AI-Software-Engineer_JR-0889) — Equiti
-- 📍 **Location:** Remote Anywhere in US
-- 🕒 **Posted:** 2026-11-25
-
-### [Machine Learning Software Engineer 1](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Machine-Learning-Software-Engineer-1_R-71006) — Crowe
-- 📍 **Location:** San Jose CA USA
-- 🕒 **Posted:** 2026-11-25
-
-### [Forward Deployed AI Architect](https://crowe.wd12.myworkdayjobs.com/external_careers/job/Chicago-IL-USA/Forward-Deployed-AI-Architect_R-52574) — Crowe
-- 📍 **Location:** San Jose CA USA
-- 🕒 **Posted:** 2026-11-25
+### [Forward Deployed Engineer](https://ms.wd5.myworkdayjobs.com/External/job/New-York-New-York-United-States-of-America/Forward-Deployed-Engineer_PT-JR046769) — Morgan Stanley
+- 📍 **Location:** New York, New York, United States of America
+- 🕒 **Posted:** 2026-12-04
