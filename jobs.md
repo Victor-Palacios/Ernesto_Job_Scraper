@@ -1,19 +1,20 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-05 12:02 UTC*
+*Last updated: 2026-12-06 11:59 UTC*
 
-**4 new role(s)** since last run · 40 total in last 24h
+**4 new role(s)** since last run · 39 total in last 24h
 
-### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
-- 📍 **Location:** Boston, MA
+### [Machine Learning Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7793658) — Chan Zuckerberg Biohub
+- 📍 **Location:** Redwood City, CA (Hybrid)
+- 🕒 **Posted:** 2026-12-02
 
-### [Data Scientist, Strategic Insights & Analytics](https://www.linkedin.com/jobs/view/4497594544/) — 10x Genomics
-- 📍 **Location:** Pleasanton, CA
-- 🕒 **Posted:** 2026-12-05
+### [Research Scientist, AI](https://job-boards.greenhouse.io/biohub/jobs/7793644) — Chan Zuckerberg Biohub
+- 📍 **Location:** Redwood City, CA (Hybrid)
+- 🕒 **Posted:** 2026-12-02
 
-### [Data Scientist II, Real World Evidence, Life Sciences R&D](https://www.linkedin.com/jobs/view/4472318876/) — Tempus AI
+### [Scientist, Cancer Vaccine and Bioinformatics Research](https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Cancer-Vaccine-and-Bioinformatics-Research_R20190) — Moderna
+- 📍 **Location:** Cambridge, Massachusetts
+- 🕒 **Posted:** 2026-11-23
+
+### [Data Scientist II, Outcomes Research](https://www.linkedin.com/jobs/view/4473804569/) — Tempus AI
 - 📍 **Location:** Redwood City, CA
-- 🕒 **Posted:** 2026-12-04
-
-### [Scientist II, Computational Biology, Pharma R&D](https://www.linkedin.com/jobs/view/4471959944/) — Tempus AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-05

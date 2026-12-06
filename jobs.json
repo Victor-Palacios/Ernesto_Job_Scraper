@@ -1,6 +1,6 @@
 {
-  "scraped_at": "2026-12-05 12:02 UTC",
-  "total": 40,
+  "scraped_at": "2026-12-06 11:59 UTC",
+  "total": 39,
   "new_count": 4,
   "jobs": [
     {
@@ -61,8 +61,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -83,8 +83,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Scientist, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -108,6 +108,17 @@
       "location": "Boston, MA",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
       "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Moderna",
+      "title": "Scientist, Cancer Vaccine and Bioinformatics Research",
+      "location": "Cambridge, Massachusetts",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Cancer-Vaccine-and-Bioinformatics-Research_R20190",
+      "date_posted": "2026-11-23",
       "ats": "Workday",
       "feeds": [
         "biotech"
@@ -411,33 +422,11 @@
       ]
     },
     {
-      "company": "10x Genomics",
-      "title": "Data Scientist, Strategic Insights & Analytics",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497594544/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Tempus AI",
-      "title": "Data Scientist II, Real World Evidence, Life Sciences R&D",
+      "title": "Data Scientist II, Outcomes Research",
       "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472318876/",
-      "date_posted": "2026-12-04",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Scientist II, Computational Biology, Pharma R&D",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471959944/",
-      "date_posted": "2026-12-04",
+      "url": "https://www.linkedin.com/jobs/view/4473804569/",
+      "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -446,44 +435,44 @@
   ],
   "new_jobs": [
     {
-      "company": "Vertex Pharmaceuticals",
-      "title": "DMPK Research Scientist",
-      "location": "Boston, MA",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
-      "date_posted": "",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Machine Learning Engineer, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Research Scientist, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Moderna",
+      "title": "Scientist, Cancer Vaccine and Bioinformatics Research",
+      "location": "Cambridge, Massachusetts",
+      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Cancer-Vaccine-and-Bioinformatics-Research_R20190",
+      "date_posted": "2026-11-23",
       "ats": "Workday",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "10x Genomics",
-      "title": "Data Scientist, Strategic Insights & Analytics",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497594544/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Tempus AI",
-      "title": "Data Scientist II, Real World Evidence, Life Sciences R&D",
+      "title": "Data Scientist II, Outcomes Research",
       "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4472318876/",
-      "date_posted": "2026-12-04",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Scientist II, Computational Biology, Pharma R&D",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471959944/",
-      "date_posted": "2026-12-04",
+      "url": "https://www.linkedin.com/jobs/view/4473804569/",
+      "date_posted": "2026-12-05",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -496,6 +485,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 71
+    "stale": 70
   }
 }
