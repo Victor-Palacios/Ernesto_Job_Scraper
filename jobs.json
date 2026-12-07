@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-06 11:59 UTC",
-  "total": 39,
-  "new_count": 4,
+  "scraped_at": "2026-12-07 13:31 UTC",
+  "total": 36,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Natera",
@@ -92,33 +92,11 @@
       ]
     },
     {
-      "company": "Ultima Genomics",
-      "title": "Product Engineer I",
-      "location": "Fremont, California, United States",
-      "url": "https://job-boards.greenhouse.io/ultimagenomics/jobs/6268248004",
-      "date_posted": "2026-11-23",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Vertex Pharmaceuticals",
       "title": "DMPK Research Scientist",
       "location": "Boston, MA",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
       "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Moderna",
-      "title": "Scientist, Cancer Vaccine and Bioinformatics Research",
-      "location": "Cambridge, Massachusetts",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Cancer-Vaccine-and-Bioinformatics-Research_R20190",
-      "date_posted": "2026-11-23",
       "ats": "Workday",
       "feeds": [
         "biotech"
@@ -291,9 +269,9 @@
     },
     {
       "company": "Immunai",
-      "title": "Software Engineering (2)",
+      "title": "Software Engineering (1)",
       "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#software-engineering-2",
+      "url": "https://www.immunai.com/careers/#software-engineering-1",
       "date_posted": "",
       "ats": "Custom",
       "feeds": [
@@ -420,60 +398,16 @@
       "feeds": [
         "biotech"
       ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Data Scientist II, Outcomes Research",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473804569/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Machine Learning Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
-      "date_posted": "2026-12-02",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Research Scientist, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
-      "date_posted": "2026-12-02",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Moderna",
-      "title": "Scientist, Cancer Vaccine and Bioinformatics Research",
-      "location": "Cambridge, Massachusetts",
-      "url": "https://modernatx.wd1.myworkdayjobs.com/M_tx/job/Cambridge-Massachusetts/Scientist--Cancer-Vaccine-and-Bioinformatics-Research_R20190",
-      "date_posted": "2026-11-23",
-      "ats": "Workday",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Data Scientist II, Outcomes Research",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473804569/",
-      "date_posted": "2026-12-05",
-      "ats": "LinkedIn",
+      "company": "Immunai",
+      "title": "Software Engineering (1)",
+      "location": "New York, NY",
+      "url": "https://www.immunai.com/careers/#software-engineering-1",
+      "date_posted": "",
+      "ats": "Custom",
       "feeds": [
         "biotech"
       ]
@@ -485,6 +419,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 70
+    "stale": 72
   }
 }
