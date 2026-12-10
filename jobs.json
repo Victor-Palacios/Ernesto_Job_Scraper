@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-09 16:48 UTC",
-  "total": 35,
-  "new_count": 0,
+  "scraped_at": "2026-12-10 18:21 UTC",
+  "total": 40,
+  "new_count": 5,
   "jobs": [
     {
       "company": "Natera",
@@ -387,15 +387,126 @@
       "feeds": [
         "biotech"
       ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491879969/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "AI Scientist",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4483820207/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "GSK",
+      "title": "AI/ML Engineer - World Models",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4498353579/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498756353/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Novartis",
+      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4474044418/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491879969/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "AI Scientist",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4483820207/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "GSK",
+      "title": "AI/ML Engineer - World Models",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4498353579/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4498756353/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Novartis",
+      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4474044418/",
+      "date_posted": "2026-12-10",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 71
+    "stale": 72
   }
 }
