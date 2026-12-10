@@ -1,39 +1,24 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-10 04:50 UTC*
+*Last updated: 2026-12-10 16:11 UTC*
 
-**9 new role(s)** since last run · 21 total in current registry shard
+**5 new role(s)** since last run · 5 total in current registry shard
 
-### [Machine Learning Engineer - Behavior Integration](https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07) — Zoox
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-01
-
-### [Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08) — Zoox
-- 📍 **Location:** Foster City, CA
+### [ML / AI Software Engineer - C++ Metrics Frameworks](https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Cruise-Automation---San-Francisco-HQ---Cruise-San-Francisco-1201-Bryant-Street-and-530-10th-Street/AI-ML-Engineer_JR-202517415) — General Motors
+- 📍 **Location:** Cruise Automation - San Francisco HQ - Cruise-San Francisco-1201 Bryant Street and 530 10th Street
 - 🕒 **Posted:** 2026-12-02
 
-### [Software Engineer - Perception Metrics Platform](https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452) — Zoox
-- 📍 **Location:** Foster City, CA
-- 🕒 **Posted:** 2026-12-07
-
-### [2027 Blackstone Technology & Innovation Software Engineer Analyst (London)](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667) — Blackstone
-- 📍 **Location:** Berkeley Square House London
-
-### [Machine Learning Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1) — Capital One
-- 📍 **Location:** San Jose, CA
+### [Software Engineer III – Graph AI Platform Engineering](https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Jersey-City/Software-Engineer-III---Graph-AI-Platform-Engineering_26045089-2) — Bank of America
+- 📍 **Location:** Jersey City; Charlotte; Addison
 - 🕒 **Posted:** 2026-12-09
 
-### [Full-stack Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2) — Capital One
-- 📍 **Location:** New York, NY
+### [AIML Software Engineer, AI for Science](https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AIML-Software-Engineer--AI-for-Science_435679-1) — GSK
+- 📍 **Location:** USA - California - San Francisco
 - 🕒 **Posted:** 2026-12-09
 
-### [Machine Learning Engineer](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineer_2030824) — Cisco
-- 📍 **Location:** San Jose, California, US
-- 🕒 **Posted:** 2026-12-09
+### [Research Scientist, AI Infrastructure and Compute Systems](https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522) — Hitachi
+- 📍 **Location:** Santa Clara, California, United States
+- 🕒 **Posted:** 2026-11-30
 
-### [Software Engineer Data & AI I (Full Time) – United States](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526) — Cisco
-- 📍 **Location:** San Jose, California, US
-- 🕒 **Posted:** 2026-12-08
-
-### [Solutions Architect](https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Solutions-Architect_JR2097) — Dataminr
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-09
+### [Machine Learning Engineer](https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766) — Vantor
+- 📍 **Location:** Remote (United States)
+- 🕒 **Posted:** 2026-12-02

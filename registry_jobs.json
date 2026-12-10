@@ -1,90 +1,13 @@
 {
-  "scraped_at": "2026-12-10 04:50 UTC",
-  "total": 21,
-  "new_count": 9,
+  "scraped_at": "2026-12-10 16:11 UTC",
+  "total": 5,
+  "new_count": 5,
   "jobs": [
     {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "date_posted": "2026-12-01",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Planning",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
-      "date_posted": "2026-12-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Software Engineer - Perception Metrics Platform",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
-      "date_posted": "2026-12-07",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Blackstone",
-      "title": "2027 Blackstone Technology & Innovation Software Engineer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667",
-      "date_posted": "",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Machine Learning Engineer 5",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1",
-      "date_posted": "2026-12-09",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Machine Learning Engineer 4 - Machine Learning Experiences (MLX)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-4---Machine-Learning-Experiences--MLX-_R1004237",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Risk Tech)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871",
+      "company": "General Motors",
+      "title": "ML / AI Software Engineer - C++ Metrics Frameworks",
+      "location": "Cruise Automation - San Francisco HQ - Cruise-San Francisco-1201 Bryant Street and 530 10th Street",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Cruise-Automation---San-Francisco-HQ---Cruise-San-Francisco-1201-Bryant-Street-and-530-10th-Street/AI-ML-Engineer_JR-202517415",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -92,32 +15,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1",
-      "date_posted": "2026-12-02",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Applied Researcher 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1",
-      "date_posted": "2026-12-01",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2",
+      "company": "Bank of America",
+      "title": "Software Engineer III \u2013 Graph AI Platform Engineering",
+      "location": "Jersey City; Charlotte; Addison",
+      "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Jersey-City/Software-Engineer-III---Graph-AI-Platform-Engineering_26045089-2",
       "date_posted": "2026-12-09",
       "ats": "Workday",
       "feeds": [
@@ -125,10 +26,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 4",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001433-1",
+      "company": "GSK",
+      "title": "AIML Software Engineer, AI for Science",
+      "location": "USA - California - San Francisco",
+      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AIML-Software-Engineer--AI-for-Science_435679-1",
       "date_posted": "2026-12-09",
       "ats": "Workday",
       "feeds": [
@@ -136,98 +37,21 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full Stack Engineer 4",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001431-1",
-      "date_posted": "2026-12-09",
+      "company": "Hitachi",
+      "title": "Research Scientist, AI Infrastructure and Compute Systems",
+      "location": "Santa Clara, California, United States",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522",
+      "date_posted": "2026-11-30",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology)",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1002218-1",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
+      "company": "Vantor",
       "title": "Machine Learning Engineer",
-      "location": "San Jose, California, US",
-      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineer_2030824",
-      "date_posted": "2026-12-09",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI I (Full Time) \u2013 United States",
-      "location": "San Jose, California, US",
-      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dataminr",
-      "title": "Solutions Architect",
-      "location": "New York, NY",
-      "url": "https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Solutions-Architect_JR2097",
-      "date_posted": "2026-12-09",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Expedia Group",
-      "title": "Applied Scientist III - Agentic Experiences",
-      "location": "USA - California - San Jose",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Scientist-III_R-111153-1",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Expedia Group",
-      "title": "Applied Scientist III",
-      "location": "USA - California - San Jose",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607",
+      "location": "Remote (United States)",
+      "url": "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766",
       "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
@@ -237,54 +61,21 @@
   ],
   "new_jobs": [
     {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Behavior Integration",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07",
-      "date_posted": "2026-12-01",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Machine Learning Engineer - Planning",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08",
+      "company": "General Motors",
+      "title": "ML / AI Software Engineer - C++ Metrics Frameworks",
+      "location": "Cruise Automation - San Francisco HQ - Cruise-San Francisco-1201 Bryant Street and 530 10th Street",
+      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Cruise-Automation---San-Francisco-HQ---Cruise-San-Francisco-1201-Bryant-Street-and-530-10th-Street/AI-ML-Engineer_JR-202517415",
       "date_posted": "2026-12-02",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Zoox",
-      "title": "Software Engineer - Perception Metrics Platform",
-      "location": "Foster City, CA",
-      "url": "https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452",
-      "date_posted": "2026-12-07",
-      "ats": "Lever",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Blackstone",
-      "title": "2027 Blackstone Technology & Innovation Software Engineer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667",
-      "date_posted": "",
       "ats": "Workday",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Machine Learning Engineer 5",
-      "location": "San Jose, CA",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1",
+      "company": "Bank of America",
+      "title": "Software Engineer III \u2013 Graph AI Platform Engineering",
+      "location": "Jersey City; Charlotte; Addison",
+      "url": "https://ghr.wd1.myworkdayjobs.com/us-emplsv/job/Jersey-City/Software-Engineer-III---Graph-AI-Platform-Engineering_26045089-2",
       "date_posted": "2026-12-09",
       "ats": "Workday",
       "feeds": [
@@ -292,10 +83,10 @@
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 5",
-      "location": "New York, NY",
-      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2",
+      "company": "GSK",
+      "title": "AIML Software Engineer, AI for Science",
+      "location": "USA - California - San Francisco",
+      "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/London-The-Stanley-Building/AIML-Software-Engineer--AI-for-Science_435679-1",
       "date_posted": "2026-12-09",
       "ats": "Workday",
       "feeds": [
@@ -303,33 +94,22 @@
       ]
     },
     {
-      "company": "Cisco",
+      "company": "Hitachi",
+      "title": "Research Scientist, AI Infrastructure and Compute Systems",
+      "location": "Santa Clara, California, United States",
+      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Santa-Clara-California-United-States/Research-Scientist--AI-Infrastructure-and-Compute-Systems_R0152522",
+      "date_posted": "2026-11-30",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vantor",
       "title": "Machine Learning Engineer",
-      "location": "San Jose, California, US",
-      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineer_2030824",
-      "date_posted": "2026-12-09",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Software Engineer Data & AI I (Full Time) \u2013 United States",
-      "location": "San Jose, California, US",
-      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526",
-      "date_posted": "2026-12-08",
-      "ats": "Workday",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dataminr",
-      "title": "Solutions Architect",
-      "location": "New York, NY",
-      "url": "https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Solutions-Architect_JR2097",
-      "date_posted": "2026-12-09",
+      "location": "Remote (United States)",
+      "url": "https://maxar.wd1.myworkdayjobs.com/Vantor/job/Remote-United-States/Machine-Learning-Engineer_R24766",
+      "date_posted": "2026-12-02",
       "ats": "Workday",
       "feeds": [
         "general"
