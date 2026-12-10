@@ -1,72 +1,39 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-09 13:49 UTC*
+*Last updated: 2026-12-10 04:50 UTC*
 
-**17 new role(s)** since last run · 17 total in current registry shard
+**9 new role(s)** since last run · 21 total in current registry shard
 
-### [Machine Learning Engineer 4 - Machine Learning Experiences (MLX)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-4---Machine-Learning-Experiences--MLX-_R1004237) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Full-stack Engineer 4 (Risk Tech)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Researcher 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1) — Capital One
-- 📍 **Location:** New York, NY
+### [Machine Learning Engineer - Behavior Integration](https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07) — Zoox
+- 📍 **Location:** Foster City, CA
 - 🕒 **Posted:** 2026-12-01
 
-### [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001433-1) — Capital One
+### [Machine Learning Engineer - Planning](https://jobs.lever.co/zoox/d6b1e528-9f98-4058-933c-5db49ccccb08) — Zoox
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-02
+
+### [Software Engineer - Perception Metrics Platform](https://jobs.lever.co/zoox/c8bf3861-22f7-4c78-a055-f173dbdaf452) — Zoox
+- 📍 **Location:** Foster City, CA
+- 🕒 **Posted:** 2026-12-07
+
+### [2027 Blackstone Technology & Innovation Software Engineer Analyst (London)](https://blackstone.wd1.myworkdayjobs.com/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Technology---Innovation-Software-Engineer-Analyst--London-_45667) — Blackstone
+- 📍 **Location:** Berkeley Square House London
+
+### [Machine Learning Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1) — Capital One
+- 📍 **Location:** San Jose, CA
+- 🕒 **Posted:** 2026-12-09
+
+### [Full-stack Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-5_R1006587-2) — Capital One
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-09
 
-### [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/Plano-TX/Full-Stack-Engineer-4_R1001431-1) — Capital One
-- 📍 **Location:** New York, NY
+### [Machine Learning Engineer](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineer_2030824) — Cisco
+- 📍 **Location:** San Jose, California, US
 - 🕒 **Posted:** 2026-12-09
 
-### [Full-Stack Engineer 5 (Java, Python, Docker, AI) (Enterprise Platforms Technology)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-5--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001646-1) — Capital One
+### [Software Engineer Data & AI I (Full Time) – United States](https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Software-Engineer-Data---AI-I--Full-Time----United-States_2024526) — Cisco
+- 📍 **Location:** San Jose, California, US
+- 🕒 **Posted:** 2026-12-08
+
+### [Solutions Architect](https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Solutions-Architect_JR2097) — Dataminr
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Full-stack Engineer 4 (Java, Python, Docker, AI) (Enterprise Platforms Technology)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Python--Docker--AI---Enterprise-Platforms-Technology-_R1001749-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Full-stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1002218-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Full Stack Engineer 4 (Python, React, Networking)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-Stack-Engineer-4--Python--React--Networking-_R1003849-1) — Capital One
-- 📍 **Location:** San Francisco,  CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Scientist III - Agentic Experiences](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Scientist-III_R-111153-1) — Expedia Group
-- 📍 **Location:** USA - California - San Jose
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Scientist III](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607) — Expedia Group
-- 📍 **Location:** USA - California - San Jose
-- 🕒 **Posted:** 2026-12-02
-
-### [Software Development Engineering - SDET](https://fiserv.wd5.myworkdayjobs.com/ext/job/Sunnyvale-California/Software-Development-Engineering---SDET_R-10403889) — Fiserv
-- 📍 **Location:** Sunnyvale, California
-- 🕒 **Posted:** 2026-12-02
-
-### [Associate Data Scientist](https://gartner.wd5.myworkdayjobs.com/EXT/job/Arlington-VA/Associate-Data-Scientist_109825) — Gartner
-- 📍 **Location:** Arlington, VA; Stamford, CT; Irving, TX; Fort Myers, FL
-- 🕒 **Posted:** 2026-12-01
-
-### [Software Engineer (React/Python)](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Software-Engineer--React-Python-_114447-1) — Gartner
-- 📍 **Location:** Stamford, CT; Irving, TX
-- 🕒 **Posted:** 2026-12-03
-
-### [Full stack Software Engineer - Content Planning & Production](https://gartner.wd5.myworkdayjobs.com/EXT/job/Stamford-CT/Full-stack-Software-Engineer---Content-Planning---Production_116068) — Gartner
-- 📍 **Location:** Stamford, CT; Irving, TX
 - 🕒 **Posted:** 2026-12-09
