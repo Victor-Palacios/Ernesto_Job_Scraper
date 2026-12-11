@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-10 18:21 UTC",
-  "total": 40,
-  "new_count": 5,
+  "scraped_at": "2026-12-11 19:39 UTC",
+  "total": 37,
+  "new_count": 4,
   "jobs": [
     {
       "company": "Natera",
@@ -61,8 +61,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -83,10 +83,21 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Scientist, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Benchling",
+      "title": "Leader, Enterprise Solutions Architect",
+      "location": "Boston, MA",
+      "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
       "feeds": [
         "biotech"
       ]
@@ -257,6 +268,17 @@
       ]
     },
     {
+      "company": "Ansa Biotechnologies",
+      "title": "Lab Systems Software Engineer",
+      "location": "Emeryville, CA",
+      "url": "https://job-boards.greenhouse.io/ansabiotechnologies/jobs/4755924005",
+      "date_posted": "2026-12-11",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
       "company": "Immunai",
       "title": "Software Engineering (1)",
       "location": "New York, NY",
@@ -387,115 +409,49 @@
       "feeds": [
         "biotech"
       ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Data Scientist II, Outcomes Research",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4491879969/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "AI Scientist",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483820207/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "GSK",
-      "title": "AI/ML Engineer - World Models",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4498353579/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498756353/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Novartis",
-      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4474044418/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "Tempus AI",
-      "title": "Data Scientist II, Outcomes Research",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4491879969/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Machine Learning Engineer, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Tempus AI",
-      "title": "AI Scientist",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4483820207/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Research Scientist, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "GSK",
-      "title": "AI/ML Engineer - World Models",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4498353579/",
+      "company": "Benchling",
+      "title": "Leader, Enterprise Solutions Architect",
+      "location": "Boston, MA",
+      "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
       "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
+      "ats": "Ashby",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498756353/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Novartis",
-      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4474044418/",
-      "date_posted": "2026-12-10",
-      "ats": "LinkedIn",
+      "company": "Ansa Biotechnologies",
+      "title": "Lab Systems Software Engineer",
+      "location": "Emeryville, CA",
+      "url": "https://job-boards.greenhouse.io/ansabiotechnologies/jobs/4755924005",
+      "date_posted": "2026-12-11",
+      "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
@@ -507,6 +463,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 72
+    "stale": 69
   }
 }
