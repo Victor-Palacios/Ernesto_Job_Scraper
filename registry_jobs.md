@@ -1,56 +1,32 @@
 # 🗃 Direct ATS Registry — Engineering / ML / DS Roles
-*Last updated: 2026-12-11 17:19 UTC*
+*Last updated: 2026-12-12 06:58 UTC*
 
-**13 new role(s)** since last run · 13 total in current registry shard
+**7 new role(s)** since last run · 7 total in current registry shard
 
-### [Machine Learning Engineer 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-5_R1007039-1) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-09
-
-### [Machine Learning Engineer 4 - Machine Learning Experiences (MLX)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Machine-Learning-Engineer-4---Machine-Learning-Experiences--MLX-_R1004237) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-08
-
-### [Full-stack Engineer 4 (Risk Tech)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4--Risk-Tech-_R1007248-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-08
-
-### [Applied Researcher 4 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-4--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006871) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Researcher 5 (AI Foundations, LLM Core and Agentic AI)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/San-Jose-CA/Applied-Researcher-5--AI-Foundations--LLM-Core-and-Agentic-AI-_R1006783-1) — Capital One
-- 📍 **Location:** San Jose, CA
-- 🕒 **Posted:** 2026-12-02
-
-### [Applied Researcher 5](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Applied-Researcher-5_R1005521-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-01
-
-### [Full-stack Engineer 4 (Scala, React, AWS)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1) — Capital One
+### [Advanced Software Developer, CRIT](https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Advanced-Software-Developer--CRIT_104459-1) — Memorial Sloan Kettering Cancer Center
 - 📍 **Location:** New York, NY
 - 🕒 **Posted:** 2026-12-11
 
-### [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001433-1) — Capital One
+### [Embedded Systems and Laboratory Automation Engineer](https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/Embedded-Systems-and-Laboratory-Automation-Engineer_JR5547) — RFCUNY
 - 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-10
-
-### [Full Stack Engineer 4](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-Stack-Engineer-4_R1001431-1) — Capital One
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-10
-
-### [Site Reliability Engineer 5, Shopping Tech (Remote - Eligible)](https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Site-Reliability-Engineer-5--Shopping-Tech--Remote---Eligible-_R1007351) — Capital One
-- 📍 **Location:** US Remote
-- 🕒 **Posted:** 2026-12-10
-
-### [Solutions Architect](https://dataminr.wd12.myworkdayjobs.com/Dataminr/job/New-York-NY/Solutions-Architect_JR2097) — Dataminr
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-09
-
-### [Applied Scientist III - Agentic Experiences](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Scientist-III_R-111153-1) — Expedia Group
-- 📍 **Location:** USA - California - San Jose
 - 🕒 **Posted:** 2026-12-08
 
-### [Applied Scientist III](https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Applied-Scientist-III_R-111607) — Expedia Group
-- 📍 **Location:** USA - California - San Jose
+### [Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation](https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/Machine-Learning-Engineer--Agentic-Science-Generative-Models--AI-for-Biology---Translation_202612-132158) — Genentech
+- 📍 **Location:** South San Francisco
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer](https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineer_JR371805) — Salesforce
+- 📍 **Location:** California - San Francisco
+- 🕒 **Posted:** 2026-12-11
+
+### [Software Engineer](https://shi.wd12.myworkdayjobs.com/shicareers/job/US---TX---Home-Office/Software-Engineer_JR4083) — SHI International
+- 📍 **Location:** US - Remote
+- 🕒 **Posted:** 2026-12-04
+
+### [Real World Biostatistician - Safety Experience (hiring in US and Canada) PhD required](https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NC-Remote/Real-World-Biostatistician---Safety-Experience--hiring-in-US-and-Canada-_25114883) — Syneos Health
+- 📍 **Location:** USA-NC-Remote
+- 🕒 **Posted:** 2026-12-02
+
+### [Real World Biostatistician - RWE  (remote, anywhere in US or Canada)](https://syneoshealth.wd12.myworkdayjobs.com/Syneos_Health_External_Site/job/USA-NC-Remote/Real-World-Biostatistician---RWE---remote--anywhere-in-US-or-Canada-_25115018) — Syneos Health
+- 📍 **Location:** USA-NC-Remote
 - 🕒 **Posted:** 2026-12-02
