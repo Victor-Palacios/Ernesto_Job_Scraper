@@ -1,13 +1,13 @@
 {
-  "scraped_at": "2026-12-12 18:22 UTC",
-  "total": 42,
-  "new_count": 5,
+  "scraped_at": "2026-12-13 17:48 UTC",
+  "total": 38,
+  "new_count": 3,
   "jobs": [
     {
       "company": "Natera",
       "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6279520004",
       "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
@@ -72,8 +72,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -94,8 +94,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Scientist, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -109,17 +109,6 @@
       "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
       "date_posted": "2026-12-10",
       "ats": "Ashby",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Vertex Pharmaceuticals",
-      "title": "DMPK Research Scientist",
-      "location": "Boston, MA",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
-      "date_posted": "",
-      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
@@ -431,47 +420,14 @@
       "feeds": [
         "biotech"
       ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583431/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "PacBio",
-      "title": "Scientist II, Bioinformatics (Applications Lab)",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4485138189/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "AbbVie",
-      "title": "Associate Data Scientist II- Bioinformatics",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4500522398/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
     }
   ],
   "new_jobs": [
     {
       "company": "Natera",
       "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
+      "location": "US Remote",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6279520004",
       "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
@@ -479,45 +435,23 @@
       ]
     },
     {
-      "company": "Schr\u00f6dinger",
-      "title": "Materials Science Machine Learning Scientist",
-      "location": "New York; Portland; San Diego",
-      "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
-      "date_posted": "2026-12-11",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Machine Learning Engineer, AI",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Genentech",
-      "title": "Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583431/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "PacBio",
-      "title": "Scientist II, Bioinformatics (Applications Lab)",
-      "location": "Menlo Park, CA",
-      "url": "https://www.linkedin.com/jobs/view/4485138189/",
-      "date_posted": "2026-12-12",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "AbbVie",
-      "title": "Associate Data Scientist II- Bioinformatics",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4500522398/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Research Scientist, AI",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+      "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
@@ -529,6 +463,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 68
+    "stale": 67
   }
 }
