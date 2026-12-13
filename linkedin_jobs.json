@@ -1,469 +1,14 @@
 {
-  "scraped_at": "2026-12-12 07:01 UTC",
-  "total": 139,
-  "new_count": 136,
+  "scraped_at": "2026-12-13 05:35 UTC",
+  "total": 27,
+  "new_count": 26,
   "jobs": [
-    {
-      "company": "Simpson Thacher & Bartlett LLP",
-      "title": "ML Engineer",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4501564166/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TechDoQuest",
-      "title": "Data Scientist",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499527045/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, San Francisco",
-      "title": "Bioinformatics Programmer III",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498826378/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Materials",
-      "title": "AI/ML Engineer",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499535379/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CVS Health",
-      "title": "Data Scientist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501556682/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
     {
       "company": "Horizon Media",
       "title": "Associate, Data Science",
       "location": "New York City Metropolitan Area",
       "url": "https://www.linkedin.com/jobs/view/4460437095/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Meta",
-      "title": "Machine Learning Engineer, Central Growth",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499532399/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rivian",
-      "title": "ML Infrastructure Engineer, Data Pipeline (All Levels)",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539858/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583431/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500544203/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500533846/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jack",
-      "title": "Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500526446/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$176,000.00/yr - $288,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500535828/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500545175/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Software Engineer, Benefit Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501590266/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Grow Therapy",
-      "title": "Software Engineer, Benefit Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499522686/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471629847/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Archer",
-      "title": "Software Engineer III-Gen AI/RAG/Python (Consumer & Community Banking - Wealth Management)",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4500545630/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer IV",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471645378/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500534767/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Back-End Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500536244/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500537586/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PayPal",
-      "title": "Backend Engineer, Fraud Protection",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501544817/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473033968/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4471651052/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Block",
-      "title": "Software Engineer, Bank Rails",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501566115/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alfa AI",
-      "title": "Software Engineer \u2013 Marketplace",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499513562/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hewlett Packard Enterprise",
-      "title": "Software Engineer ||",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501307962/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Capgemini",
-      "title": "Java Developer - AWS & Generative AI (Claude)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4498319755/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CGI",
-      "title": "Software Developer \u2013 Entry Level",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501597040/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Onyx Odds",
-      "title": "Game Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501557198/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Full-Stack Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500519737/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Full-Stack Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501590269/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Full Stack Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501576911/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Scout AI",
-      "title": "Full Stack Software Engineer",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494490652/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $350,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "RingCentral",
-      "title": "Software Engineer (Full Time; Multiple Openings)",
-      "location": "Belmont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539204/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Workplace Systems",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500518675/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$347,000.00/yr - $445,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Workplace Systems",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500521554/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Handshake",
-      "title": "Forward Deployed Engineer, LLM Safety",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583435/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $210,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Clera-US",
-      "title": "Software Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500520952/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TextNow",
-      "title": "Software Developer, Android (Growth)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500533715/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Beacon AI",
-      "title": "Software Engineer, iOS/Mobile",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501598298/",
-      "date_posted": "2026-12-11",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -471,178 +16,132 @@
     },
     {
       "company": "Snap Inc.",
-      "title": "Software Engineer, Augmented Reality, Level 3",
+      "title": "Machine Learning Engineer, Level 4",
       "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501700277/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4493241514/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Axiad",
-      "title": "AI-First SRE/DevOps Engineer",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582565/",
-      "date_posted": "2026-12-11",
+      "company": "Fonzi AI",
+      "title": "ML Engineer",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500589329/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "salary": "$180,000.00/yr - $260,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "A/AI Machine Learning Engineering Stf - E4",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499556969/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Ello",
-      "title": "Platform Engineer",
+      "company": "Annapurna Labs",
+      "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+      "location": "Cupertino, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501729541/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Research Engineer",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500593173/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Harvey",
+      "title": "Research Engineer, Infrastructure",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500541146/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DiDi",
-      "title": "Machine Learning Engineer - Agentic AI",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501580798/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4485161529/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Industrial Next (YC W22)",
-      "title": "Member of Technical Staff, Sim2Real",
+      "company": "Anthropic",
+      "title": "Research Engineer, Beneficial Deployments",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500509698/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4492839807/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Atoms",
-      "title": "Member of Technical Staff",
+      "company": "Harvey",
+      "title": "Research Engineer / Scientist, Data & Evals",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539034/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4485160512/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Meta",
-      "title": "Software Engineer, Machine Learning",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499529550/",
-      "date_posted": "2026-12-11",
+      "company": "Fonzi AI",
+      "title": "ML Engineer",
+      "location": "New York City Metropolitan Area",
+      "url": "https://www.linkedin.com/jobs/view/4500579830/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
-      "salary": "$183,997.00/yr - $257,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Procore Technologies",
-      "title": "Forward Deployed Engineer",
+      "company": "Amazon Science",
+      "title": "Data Scientist II - AMZ28211.1",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501564053/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499563987/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Sauna.ai",
-      "title": "Forward Deployed Engineer",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Small Molecular Design",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582456/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500570962/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Cisco",
-      "title": "Solutions Engineer - US Commercial, SF/Bay Area",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Computational Biology",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501595263/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Specialist Solutions Architect, Crypto & Stablecoin",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501591265/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Solutions Engineer, Splunk - Remote",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501586559/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Specialist Solutions Architect, Crypto & Stablecoin",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582561/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Axiad",
-      "title": "Solutions Architect",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501581568/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Solutions Engineer - Splunk (Remote)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501592377/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dex",
-      "title": "Forward Deployed Engineer (up to $280k)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501591455/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500584477/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -650,425 +149,43 @@
     },
     {
       "company": "Capital One",
-      "title": "Machine Learning Engineer 4",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4484480748/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vapi",
-      "title": "Machine Learning Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501542461/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$230,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bombora",
-      "title": "AI/Machine Learning Engineer III (Hybrid NYC or Reno, NV)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499188165/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Product Analytics",
+      "title": "Applied Researcher 4 (AI Foundations, VLM Customization)",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501391805/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4485906507/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Amazon Music",
-      "title": "Data Scientist , Music DISCO",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501510301/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gusto",
-      "title": "Revenue Data Scientist",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501556020/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skyrocket Ventures",
-      "title": "AI Research Scientist - Deep Learning & Time-Series Modeling - Frontier Industrial AI Startup",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500506390/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Russell Tobin",
-      "title": "Data Scientist III",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501032337/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$80.12/hr - $84.69/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Natera",
-      "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499517039/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amazon",
+      "company": "Amazon Science",
       "title": "Applied Scientist Amazon, Amazon",
       "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501508597/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499576499/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TekWissen India",
-      "title": "Computer Vision Researcher",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501527145/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TekWissen India",
-      "title": "Machine Learning Researcher",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501527135/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Equinix",
-      "title": "AI/Machine Learning Engineer",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499193710/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gusto",
-      "title": "Revenue Data Scientist",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4501540672/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Millennium",
-      "title": "Quant Researcher/Data Scientist - Volatility Alpha Technology",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475745516/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amazon",
+      "company": "Amazon Science",
       "title": "Applied Scientist II, Advertising Incrementality Measurement",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501512298/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499580426/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Catapult Solutions Group",
-      "title": "Research Solutions Engineer (HPC / Bioinformatics)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500195716/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gridware",
-      "title": "Machine Learning Platform Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4499190405/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vapi",
-      "title": "Machine Learning Engineer",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Protein Design",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501546350/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$230,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Via",
-      "title": "Forward Deployed Engineer, AI Labs",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4454924091/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JPMorganChase",
-      "title": "Full-Stack Java React Software Engineer III",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4501380894/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Major League Baseball (MLB)",
-      "title": "Software Engineer, Fan Identity",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483063445/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JPMorganChase",
-      "title": "Software Engineer III - UI",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501381710/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Interactive Brokers",
-      "title": "Software Engineer III",
-      "location": "Greenwich, CT",
-      "url": "https://www.linkedin.com/jobs/view/4501532842/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Advanced Software Developer, CRIT",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499518132/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cond\u00e9 Nast",
-      "title": "Software Engineer 3, Commerce",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4466817106/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Backend Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500176846/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuit",
-      "title": "Software Engineer 1",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501558262/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chain Reaction Recruiters",
-      "title": "Product Engineer - UGenAI Social Platform",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501516059/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chain Reaction Recruiters",
-      "title": "Product Engineer - UGenAI Social Platform",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501506285/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Open Talent",
-      "title": "Member of Technical Staff",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4494228330/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Namespace",
-      "title": "Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501543467/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Book of the Month",
-      "title": "Associate Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501534370/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tennr",
-      "title": "Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501551368/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BeaconFire Inc.",
-      "title": "Java Full-Stack Developer",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4499173367/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$62,000.00/yr - $80,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Software Guidance & Assistance, Inc. (SGA, Inc.)",
-      "title": "Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483641730/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501514107/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BNY",
-      "title": "Java Full Stack Developer (contract)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474800042/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500592071/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -1076,247 +193,99 @@
     },
     {
       "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Python/AWS)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4492959036/",
-      "date_posted": "2026-12-11",
+      "title": "Applied Researcher 4 (AI Foundations: Multimodal Guardrails and VLM's)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4485241412/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Harmony",
-      "title": "Forward Deployed Engineer - New York",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500195704/",
-      "date_posted": "2026-12-11",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Computational Chemistry",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500577890/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "BeaconFire Inc.",
-      "title": "Java Software Developer L1",
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474862166/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Amazon Science",
+      "title": "Applied Scientist- Simulation, Fauna",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4499565916/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474865046/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Research Engineer",
       "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4499500822/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500573945/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
-      "salary": "$62,000.00/yr - $80,000.00/yr",
+      "salary": "$175,000.00/yr - $260,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Digital Waffle",
-      "title": "Full Stack Engineer",
+      "company": "Genesis Molecular AI",
+      "title": "Machine Learning Infrastructure Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4438965686/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Software Engineer, Labs",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500165874/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$180,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pronto",
-      "title": "Full Stack Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501556250/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500580883/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4, Enterprise Data Tech",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492948678/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuit",
-      "title": "Software Engineer 1",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501555468/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Digital Waffle",
+      "company": "Newell Brands",
       "title": "Forward Deployed Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500177471/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$180,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jack",
-      "title": "Product Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500196625/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Qualis1 Inc.",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500199062/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $177,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Handshake",
-      "title": "Forward Deployed Engineer II",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501545215/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alexander Chapman",
-      "title": "Product Engineer",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501510616/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$250,000.00/yr - $400,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Namespace",
-      "title": "Product Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501544381/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Mobile Engineer (iOS / Android)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500183673/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Redolent, Inc",
-      "title": "Hiring iOS Engineer and Android Developer Remote Opportunities",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497985404/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Box",
-      "title": "Software Engineer III, Cloud-Native Platform (Kubernetes)",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501502832/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Box",
-      "title": "Software Engineer III, Platform as a Service (Kubernetes)",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501391980/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ello",
-      "title": "Software Engineer (Platform)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501551126/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IDR, Inc.",
-      "title": "DevOps Engineer (DataOps / CI/CD)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501512490/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PRI Technology",
-      "title": "Technology Leader, AWS Cloud Engineering",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501519306/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lumafield",
-      "title": "Cloud DevOps Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492519616/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skyrocket Venture",
-      "title": "Build & Release / Developer Infrastructure / Embedded Devops Software Engineer - Autonomous Robotics",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499774533/",
-      "date_posted": "2026-12-11",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4485625139/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -1324,230 +293,10 @@
     },
     {
       "company": "TikTok USDS Joint Venture",
-      "title": "Site Reliability Engineer - Video Platform - USDS",
+      "title": "Software Engineer, AI Data Application",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501503557/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Runlayer",
-      "title": "Member of Technical Staff - Infrastructure",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474655521/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Site Reliability Engineer - Gov Cloud",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501534395/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, San Francisco",
-      "title": "Bioinformatics Programmer III",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498821972/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hyperbolic",
-      "title": "Member of Technical Staff - Inference Optimization",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493666250/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Industrial Next (YC W22)",
-      "title": "Member of Technical Staff, Robot Learning",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499607203/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Software Engineer, ML Performance",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484587828/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "RL Environment Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501396636/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skyrocket Ventures",
-      "title": "Quant Developer AKA Quantitative Software Engineer - Crypto Trading Firm",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4481635047/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer, Agentic Platform",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500176627/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501502625/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Digital Waffle",
-      "title": "Solutions Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500178498/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Speak to Kit",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500519093/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ModernFi",
-      "title": "Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501543346/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tennr",
-      "title": "Associate Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501538758/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harmony",
-      "title": "Solutions Engineer (Pre-Sales)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500509325/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Falcon Smart IT (FalconSmartIT)",
-      "title": "Solution Architect \u2013 SAP GTS (E4H)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500501664/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Echelon AI",
-      "title": "Deployment Strategist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500181798/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Roux",
-      "title": "IT Solutions Architect",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475234547/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Arrow Electronics",
-      "title": "Technical Solutions Architect",
-      "location": "Parsippany, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4484746530/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Intellect, LLC",
-      "title": "Solution Architect",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4468643839/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4501743283/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -1556,623 +305,133 @@
   ],
   "new_jobs": [
     {
-      "company": "Simpson Thacher & Bartlett LLP",
+      "company": "Snap Inc.",
+      "title": "Machine Learning Engineer, Level 4",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4493241514/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "ML Engineer",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500589329/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "salary": "$180,000.00/yr - $260,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Lockheed Martin",
+      "title": "A/AI Machine Learning Engineering Stf - E4",
+      "location": "Sunnyvale, CA",
+      "url": "https://www.linkedin.com/jobs/view/4499556969/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Annapurna Labs",
+      "title": "Software Development Engineer, AI/ML, AWS Neuron, Model Inference",
+      "location": "Cupertino, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501729541/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Research Engineer",
+      "location": "San Francisco Bay Area",
+      "url": "https://www.linkedin.com/jobs/view/4500593173/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Harvey",
+      "title": "Research Engineer, Infrastructure",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4485161529/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Anthropic",
+      "title": "Research Engineer, Beneficial Deployments",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4492839807/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Harvey",
+      "title": "Research Engineer / Scientist, Data & Evals",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4485160512/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
       "title": "ML Engineer",
       "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4501564166/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500579830/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TechDoQuest",
-      "title": "Data Scientist",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499527045/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, San Francisco",
-      "title": "Bioinformatics Programmer III",
+      "company": "Amazon Science",
+      "title": "Data Scientist II - AMZ28211.1",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498826378/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499563987/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Applied Materials",
-      "title": "AI/ML Engineer",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499535379/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CVS Health",
-      "title": "Data Scientist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501556682/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Horizon Media",
-      "title": "Associate, Data Science",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4460437095/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Meta",
-      "title": "Machine Learning Engineer, Central Growth",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499532399/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Rivian",
-      "title": "ML Infrastructure Engineer, Data Pipeline (All Levels)",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539858/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Machine Learning Engineer, Agentic Science/Generative Models, AI for Biology & Translation",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583431/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Small Molecular Design",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500544203/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500570962/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Computational Biology",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500533846/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jack",
-      "title": "Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500526446/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$176,000.00/yr - $288,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500535828/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500545175/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Software Engineer, Benefit Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501590266/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Grow Therapy",
-      "title": "Software Engineer, Benefit Platform",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499522686/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471629847/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Archer",
-      "title": "Software Engineer III-Gen AI/RAG/Python (Consumer & Community Banking - Wealth Management)",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4500545630/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer IV",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4471645378/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer II, Backend",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500534767/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Back-End Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500536244/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Affirm",
-      "title": "Software Engineer I, Backend",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500537586/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PayPal",
-      "title": "Backend Engineer, Fraud Protection",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501544817/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4473033968/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lead",
-      "title": "Software Engineer III",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4471651052/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Block",
-      "title": "Software Engineer, Bank Rails",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501566115/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alfa AI",
-      "title": "Software Engineer \u2013 Marketplace",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499513562/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "CGI",
-      "title": "Software Developer \u2013 Entry Level",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501597040/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Onyx Odds",
-      "title": "Game Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501557198/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Full-Stack Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500519737/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Full-Stack Engineer - Fleet Management",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501590269/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "EngRadar",
-      "title": "Full Stack Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501576911/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Scout AI",
-      "title": "Full Stack Software Engineer",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494490652/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $350,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "RingCentral",
-      "title": "Software Engineer (Full Time; Multiple Openings)",
-      "location": "Belmont, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539204/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Workplace Systems",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500518675/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$347,000.00/yr - $445,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "OpenAI",
-      "title": "Software Engineer, Workplace Systems",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500521554/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Handshake",
-      "title": "Forward Deployed Engineer, LLM Safety",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501583435/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $210,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Clera-US",
-      "title": "Software Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500520952/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TextNow",
-      "title": "Software Developer, Android (Growth)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500533715/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Beacon AI",
-      "title": "Software Engineer, iOS/Mobile",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501598298/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Snap Inc.",
-      "title": "Software Engineer, Augmented Reality, Level 3",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501700277/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Axiad",
-      "title": "AI-First SRE/DevOps Engineer",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582565/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ello",
-      "title": "Platform Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500541146/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "DiDi",
-      "title": "Machine Learning Engineer - Agentic AI",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501580798/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Industrial Next (YC W22)",
-      "title": "Member of Technical Staff, Sim2Real",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500509698/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Atoms",
-      "title": "Member of Technical Staff",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500539034/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Meta",
-      "title": "Software Engineer, Machine Learning",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499529550/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$183,997.00/yr - $257,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Procore Technologies",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501564053/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Sauna.ai",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582456/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$150,000.00/yr - $250,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Solutions Engineer - US Commercial, SF/Bay Area",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501595263/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Specialist Solutions Architect, Crypto & Stablecoin",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501591265/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Solutions Engineer, Splunk - Remote",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501586559/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Stripe",
-      "title": "Specialist Solutions Architect, Crypto & Stablecoin",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501582561/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Axiad",
-      "title": "Solutions Architect",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501581568/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cisco",
-      "title": "Solutions Engineer - Splunk (Remote)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501592377/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Dex",
-      "title": "Forward Deployed Engineer (up to $280k)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501591455/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500584477/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -2180,425 +439,43 @@
     },
     {
       "company": "Capital One",
-      "title": "Machine Learning Engineer 4",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4484480748/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vapi",
-      "title": "Machine Learning Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501542461/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$230,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Bombora",
-      "title": "AI/Machine Learning Engineer III (Hybrid NYC or Reno, NV)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499188165/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TikTok USDS Joint Venture",
-      "title": "Data Scientist, Product Analytics",
+      "title": "Applied Researcher 4 (AI Foundations, VLM Customization)",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501391805/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4485906507/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Amazon Music",
-      "title": "Data Scientist , Music DISCO",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501510301/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gusto",
-      "title": "Revenue Data Scientist",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501556020/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skyrocket Ventures",
-      "title": "AI Research Scientist - Deep Learning & Time-Series Modeling - Frontier Industrial AI Startup",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500506390/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Russell Tobin",
-      "title": "Data Scientist III",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501032337/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$80.12/hr - $84.69/hr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Natera",
-      "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499517039/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amazon",
+      "company": "Amazon Science",
       "title": "Applied Scientist Amazon, Amazon",
       "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501508597/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499576499/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "TekWissen India",
-      "title": "Computer Vision Researcher",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501527145/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "TekWissen India",
-      "title": "Machine Learning Researcher",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501527135/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Equinix",
-      "title": "AI/Machine Learning Engineer",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499193710/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gusto",
-      "title": "Revenue Data Scientist",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4501540672/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Millennium",
-      "title": "Quant Researcher/Data Scientist - Volatility Alpha Technology",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475745516/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Amazon",
+      "company": "Amazon Science",
       "title": "Applied Scientist II, Advertising Incrementality Measurement",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501512298/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4499580426/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Catapult Solutions Group",
-      "title": "Research Solutions Engineer (HPC / Bioinformatics)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500195716/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Gridware",
-      "title": "Machine Learning Platform Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4499190405/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Vapi",
-      "title": "Machine Learning Engineer",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Protein Design",
       "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501546350/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$230,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Via",
-      "title": "Forward Deployed Engineer, AI Labs",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4454924091/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JPMorganChase",
-      "title": "Full-Stack Java React Software Engineer III",
-      "location": "Jersey City, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4501380894/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Major League Baseball (MLB)",
-      "title": "Software Engineer, Fan Identity",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483063445/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "JPMorganChase",
-      "title": "Software Engineer III - UI",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501381710/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Interactive Brokers",
-      "title": "Software Engineer III",
-      "location": "Greenwich, CT",
-      "url": "https://www.linkedin.com/jobs/view/4501532842/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Advanced Software Developer, CRIT",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4499518132/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cond\u00e9 Nast",
-      "title": "Software Engineer 3, Commerce",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4466817106/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Backend Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500176846/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuit",
-      "title": "Software Engineer 1",
-      "location": "Oakland, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501558262/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chain Reaction Recruiters",
-      "title": "Product Engineer - UGenAI Social Platform",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501516059/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Chain Reaction Recruiters",
-      "title": "Product Engineer - UGenAI Social Platform",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4501506285/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$185,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Open Talent",
-      "title": "Member of Technical Staff",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4494228330/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Namespace",
-      "title": "Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501543467/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $225,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Book of the Month",
-      "title": "Associate Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501534370/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tennr",
-      "title": "Product Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501551368/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BeaconFire Inc.",
-      "title": "Java Full-Stack Developer",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4499173367/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$62,000.00/yr - $80,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Software Guidance & Assistance, Inc. (SGA, Inc.)",
-      "title": "Software Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483641730/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501514107/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $180,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "BNY",
-      "title": "Java Full Stack Developer (contract)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4474800042/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500592071/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -2606,236 +483,99 @@
     },
     {
       "company": "Capital One",
-      "title": "Full-stack Engineer 4 (Python/AWS)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4492959036/",
-      "date_posted": "2026-12-11",
+      "title": "Applied Researcher 4 (AI Foundations: Multimodal Guardrails and VLM's)",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4485241412/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Harmony",
-      "title": "Forward Deployed Engineer - New York",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500195704/",
-      "date_posted": "2026-12-11",
+      "company": "CHEManager International",
+      "title": "Applied Scientist, Life Sciences - Computational Chemistry",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500577890/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "BeaconFire Inc.",
-      "title": "Java Software Developer L1",
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4474862166/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Amazon Science",
+      "title": "Applied Scientist- Simulation, Fauna",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4499565916/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Snorkel AI",
+      "title": "Forward Deployed Researcher - Data as a Service",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4474865046/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Research Engineer",
       "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4499500822/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500573945/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
-      "salary": "$62,000.00/yr - $80,000.00/yr",
+      "salary": "$175,000.00/yr - $260,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Digital Waffle",
-      "title": "Full Stack Engineer",
+      "company": "Genesis Molecular AI",
+      "title": "Machine Learning Infrastructure Engineer",
+      "location": "San Mateo, CA",
+      "url": "https://www.linkedin.com/jobs/view/4438965686/",
+      "date_posted": "2026-12-12",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Fonzi AI",
+      "title": "Software Engineer, Labs",
       "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500165874/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$180,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Pronto",
-      "title": "Full Stack Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501556250/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4500580883/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Capital One",
-      "title": "Full-stack Engineer 4, Enterprise Data Tech",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492948678/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Intuit",
-      "title": "Software Engineer 1",
-      "location": "Mountain View, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501555468/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Digital Waffle",
+      "company": "Newell Brands",
       "title": "Forward Deployed Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500177471/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$180,000.00/yr - $300,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Jack",
-      "title": "Product Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500196625/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Qualis1 Inc.",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500199062/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$175,000.00/yr - $177,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Handshake",
-      "title": "Forward Deployed Engineer II",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501545215/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Alexander Chapman",
-      "title": "Product Engineer",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501510616/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$250,000.00/yr - $400,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Namespace",
-      "title": "Product Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501544381/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Evlo AI",
-      "title": "Mobile Engineer (iOS / Android)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500183673/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Redolent, Inc",
-      "title": "Hiring iOS Engineer and Android Developer Remote Opportunities",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497985404/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Box",
-      "title": "Software Engineer III, Cloud-Native Platform (Kubernetes)",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501502832/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Box",
-      "title": "Software Engineer III, Platform as a Service (Kubernetes)",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501391980/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Ello",
-      "title": "Software Engineer (Platform)",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501551126/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "salary": "$160,000.00/yr - $190,000.00/yr",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "IDR, Inc.",
-      "title": "DevOps Engineer (DataOps / CI/CD)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501512490/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "PRI Technology",
-      "title": "Technology Leader, AWS Cloud Engineering",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501519306/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lumafield",
-      "title": "Cloud DevOps Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492519616/",
-      "date_posted": "2026-12-11",
+      "location": "Hoboken, NJ",
+      "url": "https://www.linkedin.com/jobs/view/4485625139/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -2843,230 +583,10 @@
     },
     {
       "company": "TikTok USDS Joint Venture",
-      "title": "Site Reliability Engineer - Video Platform - USDS",
+      "title": "Software Engineer, AI Data Application",
       "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501503557/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Runlayer",
-      "title": "Member of Technical Staff - Infrastructure",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4474655521/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Salesforce",
-      "title": "Site Reliability Engineer - Gov Cloud",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501534395/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "University of California, San Francisco",
-      "title": "Bioinformatics Programmer III",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4498821972/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Hyperbolic",
-      "title": "Member of Technical Staff - Inference Optimization",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4493666250/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Industrial Next (YC W22)",
-      "title": "Member of Technical Staff, Robot Learning",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4499607203/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "NVIDIA",
-      "title": "Software Engineer, ML Performance",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4484587828/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "RL Environment Software Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501396636/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Skyrocket Ventures",
-      "title": "Quant Developer AKA Quantitative Software Engineer - Crypto Trading Firm",
-      "location": "New York City Metropolitan Area",
-      "url": "https://www.linkedin.com/jobs/view/4481635047/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cohere",
-      "title": "Forward Deployed Engineer, Agentic Platform",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500176627/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "talentpluto",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4501502625/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Digital Waffle",
-      "title": "Solutions Engineer",
-      "location": "San Francisco Bay Area",
-      "url": "https://www.linkedin.com/jobs/view/4500178498/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Speak to Kit",
-      "title": "Forward Deployed Engineer",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500519093/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ModernFi",
-      "title": "Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501543346/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Tennr",
-      "title": "Associate Forward Deployed Engineer",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4501538758/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Harmony",
-      "title": "Solutions Engineer (Pre-Sales)",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500509325/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Falcon Smart IT (FalconSmartIT)",
-      "title": "Solution Architect \u2013 SAP GTS (E4H)",
-      "location": "San Jose, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500501664/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Echelon AI",
-      "title": "Deployment Strategist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500181798/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Roux",
-      "title": "IT Solutions Architect",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4475234547/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Arrow Electronics",
-      "title": "Technical Solutions Architect",
-      "location": "Parsippany, NJ",
-      "url": "https://www.linkedin.com/jobs/view/4484746530/",
-      "date_posted": "2026-12-11",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Applied Intellect, LLC",
-      "title": "Solution Architect",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4468643839/",
-      "date_posted": "2026-12-11",
+      "url": "https://www.linkedin.com/jobs/view/4501743283/",
+      "date_posted": "2026-12-12",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -3078,10 +598,10 @@
     "seniority": 0,
     "security": 0,
     "role": 0,
-    "location": 9,
+    "location": 3,
     "stale": 0
   },
-  "last_attempt_at": "2026-12-12T06:59:43.325049+00:00",
+  "last_attempt_at": "2026-12-13T05:35:31.120657+00:00",
   "last_success_at": "2026-11-21T20:18:21.441234+00:00",
   "status": "partial"
 }
