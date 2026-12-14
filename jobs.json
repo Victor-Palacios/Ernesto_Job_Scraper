@@ -1,13 +1,13 @@
 {
-  "scraped_at": "2026-12-13 17:48 UTC",
-  "total": 38,
-  "new_count": 3,
+  "scraped_at": "2026-12-14 19:22 UTC",
+  "total": 40,
+  "new_count": 5,
   "jobs": [
     {
       "company": "Natera",
       "title": "Biostatistician",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6279520004",
+      "location": "San Carlos, CA",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
       "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
@@ -72,8 +72,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -94,9 +94,20 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Scientist, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
       "date_posted": "2026-12-02",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Xaira Therapeutics",
+      "title": "Lab Software Engineer",
+      "location": "South San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5230698007",
+      "date_posted": "2026-12-13",
       "ats": "Greenhouse",
       "feeds": [
         "biotech"
@@ -327,7 +338,7 @@
       "title": "Machine Learning Scientist II, Drug Discovery Analytics",
       "location": "Redwood City, California, United States",
       "url": "https://www.revmed.com/careers-list/?gh_jid=8196790003",
-      "date_posted": "2026-12-08",
+      "date_posted": "2026-12-14",
       "ats": "Greenhouse",
       "feeds": [
         "biotech"
@@ -371,7 +382,7 @@
       "title": "Materials Science Machine Learning Scientist",
       "location": "New York; Portland; San Diego",
       "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
-      "date_posted": "2026-12-11",
+      "date_posted": "2026-12-14",
       "ats": "Greenhouse",
       "feeds": [
         "biotech"
@@ -420,14 +431,25 @@
       "feeds": [
         "biotech"
       ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500308603/",
+      "date_posted": "2026-12-14",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
     }
   ],
   "new_jobs": [
     {
       "company": "Natera",
       "title": "Biostatistician",
-      "location": "US Remote",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6279520004",
+      "location": "San Carlos, CA",
+      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
       "date_posted": "2026-12-11",
       "ats": "Greenhouse",
       "feeds": [
@@ -437,8 +459,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
       "feeds": [
@@ -448,10 +470,32 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Scientist, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747518",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
       "date_posted": "2026-12-02",
       "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Xaira Therapeutics",
+      "title": "Lab Software Engineer",
+      "location": "South San Francisco, California, United States",
+      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5230698007",
+      "date_posted": "2026-12-13",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4500308603/",
+      "date_posted": "2026-12-14",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
@@ -463,6 +507,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 67
+    "stale": 66
   }
 }
