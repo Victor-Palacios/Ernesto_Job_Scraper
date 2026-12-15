@@ -1,19 +1,8 @@
 {
-  "scraped_at": "2026-12-14 19:22 UTC",
+  "scraped_at": "2026-12-15 23:17 UTC",
   "total": 40,
-  "new_count": 5,
+  "new_count": 7,
   "jobs": [
-    {
-      "company": "Natera",
-      "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
     {
       "company": "Natera",
       "title": "Machine Learning Scientist, Multimodal AI ",
@@ -59,17 +48,6 @@
       ]
     },
     {
-      "company": "Octant Bio",
-      "title": "Software Engineer, Agentic Discovery",
-      "location": "Emeryville, California, United States",
-      "url": "https://www.octant.bio/jobs?gh_jid=6277072004",
-      "date_posted": "2026-12-01",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
       "location": "Redwood City, CA (Hybrid)",
@@ -103,23 +81,23 @@
       ]
     },
     {
-      "company": "Xaira Therapeutics",
-      "title": "Lab Software Engineer",
-      "location": "South San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5230698007",
-      "date_posted": "2026-12-13",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Benchling",
       "title": "Leader, Enterprise Solutions Architect",
       "location": "Boston, MA",
       "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
       "date_posted": "2026-12-10",
       "ats": "Ashby",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Vertex Pharmaceuticals",
+      "title": "DMPK Research Scientist",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
+      "date_posted": "",
+      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
@@ -150,7 +128,7 @@
       "company": "Medplum",
       "title": "Full Stack Engineer",
       "location": "Novato, CA",
-      "url": "https://www.medplum.com/careers/fullstack-engineer/",
+      "url": "https://www.medplum.com/careers/fullstack-engineer",
       "date_posted": "",
       "ats": "Custom",
       "feeds": [
@@ -161,7 +139,7 @@
       "company": "Medplum",
       "title": "Forward Deployed Engineer",
       "location": "Novato, CA",
-      "url": "https://www.medplum.com/careers/forward-deployed-engineer/",
+      "url": "https://www.medplum.com/careers/forward-deployed-engineer",
       "date_posted": "",
       "ats": "Custom",
       "feeds": [
@@ -291,39 +269,6 @@
     },
     {
       "company": "Immunai",
-      "title": "Software Engineering (1)",
-      "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#software-engineering-1",
-      "date_posted": "",
-      "ats": "Custom",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Immunai",
-      "title": "AI Infrastructure Engineer",
-      "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#ai-infrastructure-engineer",
-      "date_posted": "",
-      "ats": "Custom",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Immunai",
-      "title": "Software Engineering",
-      "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#software-engineering",
-      "date_posted": "",
-      "ats": "Custom",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Immunai",
       "title": "Computational Biologist II, External Collaborations",
       "location": "New York, NY",
       "url": "https://www.immunai.com/careers/#computational-biologist-ii-external-collaborations",
@@ -433,11 +378,66 @@
       ]
     },
     {
+      "company": "Genentech",
+      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
+      "location": "South San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4494167343/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Buck Institute for Research on Aging",
+      "title": "Software Engineer \u2013 Yurkovich Lab",
+      "location": "Novato, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502272344/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Solution Architect",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4485793829/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Melio",
+      "title": "Solutions Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4486448960/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
       "company": "Bristol Myers Squibb",
       "title": "Data Scientist",
       "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500308603/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4500762885/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "CRISPR Therapeutics",
+      "title": "Scientist I, Computational Biology",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4485785273/",
+      "date_posted": "2026-12-15",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -446,45 +446,56 @@
   ],
   "new_jobs": [
     {
-      "company": "Natera",
-      "title": "Biostatistician",
-      "location": "San Carlos, CA",
-      "url": "https://job-boards.greenhouse.io/natera/jobs/6285078004",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
+      "company": "Vertex Pharmaceuticals",
+      "title": "DMPK Research Scientist",
+      "location": "Boston, MA",
+      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
+      "date_posted": "",
+      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Machine Learning Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
-      "date_posted": "2026-12-02",
-      "ats": "Greenhouse",
+      "company": "Genentech",
+      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
+      "location": "South San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4494167343/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Research Scientist, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793644",
-      "date_posted": "2026-12-02",
-      "ats": "Greenhouse",
+      "company": "Buck Institute for Research on Aging",
+      "title": "Software Engineer \u2013 Yurkovich Lab",
+      "location": "Novato, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502272344/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Xaira Therapeutics",
-      "title": "Lab Software Engineer",
-      "location": "South San Francisco, California, United States",
-      "url": "https://job-boards.greenhouse.io/xairatherapeutics/jobs/5230698007",
-      "date_posted": "2026-12-13",
-      "ats": "Greenhouse",
+      "company": "Tempus AI",
+      "title": "Solution Architect",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4485793829/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Melio",
+      "title": "Solutions Engineer",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4486448960/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
@@ -493,8 +504,19 @@
       "company": "Bristol Myers Squibb",
       "title": "Data Scientist",
       "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500308603/",
-      "date_posted": "2026-12-14",
+      "url": "https://www.linkedin.com/jobs/view/4500762885/",
+      "date_posted": "2026-12-15",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "CRISPR Therapeutics",
+      "title": "Scientist I, Computational Biology",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4485785273/",
+      "date_posted": "2026-12-15",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -507,6 +529,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 66
+    "stale": 64
   }
 }

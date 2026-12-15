@@ -1,24 +1,31 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-14 19:22 UTC*
+*Last updated: 2026-12-15 23:17 UTC*
 
-**5 new role(s)** since last run · 40 total in last 24h
+**7 new role(s)** since last run · 40 total in last 24h
 
-### [Biostatistician](https://job-boards.greenhouse.io/natera/jobs/6285078004) — Natera
-- 📍 **Location:** San Carlos, CA
-- 🕒 **Posted:** 2026-12-11
+### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
+- 📍 **Location:** Boston, MA
 
-### [Machine Learning Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7793658) — Chan Zuckerberg Biohub
-- 📍 **Location:** Redwood City, CA (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab](https://www.linkedin.com/jobs/view/4494167343/) — Genentech
+- 📍 **Location:** South San Francisco, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Research Scientist, AI](https://job-boards.greenhouse.io/biohub/jobs/7793644) — Chan Zuckerberg Biohub
-- 📍 **Location:** Redwood City, CA (Hybrid)
-- 🕒 **Posted:** 2026-12-02
+### [Software Engineer – Yurkovich Lab](https://www.linkedin.com/jobs/view/4502272344/) — Buck Institute for Research on Aging
+- 📍 **Location:** Novato, CA
+- 🕒 **Posted:** 2026-12-15
 
-### [Lab Software Engineer](https://job-boards.greenhouse.io/xairatherapeutics/jobs/5230698007) — Xaira Therapeutics
-- 📍 **Location:** South San Francisco, California, United States
-- 🕒 **Posted:** 2026-12-13
+### [Solution Architect](https://www.linkedin.com/jobs/view/4485793829/) — Tempus AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-15
 
-### [Data Scientist](https://www.linkedin.com/jobs/view/4500308603/) — Bristol Myers Squibb
+### [Solutions Engineer](https://www.linkedin.com/jobs/view/4486448960/) — Melio
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-15
+
+### [Data Scientist](https://www.linkedin.com/jobs/view/4500762885/) — Bristol Myers Squibb
 - 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-14
+- 🕒 **Posted:** 2026-12-15
+
+### [Scientist I, Computational Biology](https://www.linkedin.com/jobs/view/4485785273/) — CRISPR Therapeutics
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-15
