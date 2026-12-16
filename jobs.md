@@ -1,31 +1,20 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-15 23:17 UTC*
+*Last updated: 2026-12-16 14:30 UTC*
 
-**7 new role(s)** since last run · 40 total in last 24h
+**4 new role(s)** since last run · 28 total in last 24h
 
-### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
+### [Solution Architect](https://www.linkedin.com/jobs/view/4486005082/) — Tempus AI
+- 📍 **Location:** Redwood City, CA
+- 🕒 **Posted:** 2026-12-16
+
+### [ViiV Healthcare (GSK) Scientific Leader, Pre-clinical DMPK Drug Discovery Modeling](https://www.linkedin.com/jobs/view/4464241067/) — GSK
+- 📍 **Location:** Durham, NC
+- 🕒 **Posted:** 2026-12-16
+
+### [Data Scientist, Medical Imaging (Open Level)](https://www.linkedin.com/jobs/view/4502721520/) — Formation Bio
 - 📍 **Location:** Boston, MA
-
-### [Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab](https://www.linkedin.com/jobs/view/4494167343/) — Genentech
-- 📍 **Location:** South San Francisco, CA
 - 🕒 **Posted:** 2026-12-15
 
-### [Software Engineer – Yurkovich Lab](https://www.linkedin.com/jobs/view/4502272344/) — Buck Institute for Research on Aging
-- 📍 **Location:** Novato, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Solution Architect](https://www.linkedin.com/jobs/view/4485793829/) — Tempus AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-15
-
-### [Solutions Engineer](https://www.linkedin.com/jobs/view/4486448960/) — Melio
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-15
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4500762885/) — Bristol Myers Squibb
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-15
-
-### [Scientist I, Computational Biology](https://www.linkedin.com/jobs/view/4485785273/) — CRISPR Therapeutics
+### [Data Scientist (Open Level)](https://www.linkedin.com/jobs/view/4502719721/) — Formation Bio
 - 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-12-15
