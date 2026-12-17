@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-16 14:30 UTC",
-  "total": 28,
-  "new_count": 4,
+  "scraped_at": "2026-12-17 09:55 UTC",
+  "total": 25,
+  "new_count": 2,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -21,17 +21,6 @@
       "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
       "date_posted": "2026-12-10",
       "ats": "Ashby",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Vertex Pharmaceuticals",
-      "title": "DMPK Research Scientist",
-      "location": "Boston, MA",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
-      "date_posted": "",
-      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
@@ -202,6 +191,17 @@
       ]
     },
     {
+      "company": "Revolution Medicines",
+      "title": "Scientist II, Computational Chemistry",
+      "location": "Redwood City, California, United States",
+      "url": "https://www.revmed.com/careers-list/?gh_jid=8235951003",
+      "date_posted": "2026-12-16",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
       "company": "Schr\u00f6dinger",
       "title": "Materials Science Machine Learning Scientist",
       "location": "New York; Portland; San Diego",
@@ -246,22 +246,11 @@
       ]
     },
     {
-      "company": "Tempus AI",
-      "title": "Solution Architect",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4486005082/",
+      "company": "GSK",
+      "title": "AIML Software Engineer, AI for Science",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4423653098/",
       "date_posted": "2026-12-16",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Genentech",
-      "title": "Postdoctoral Fellow Computational Biology and Machine Learning, Jhunjhunwala Lab",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4494167343/",
-      "date_posted": "2026-12-15",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -269,9 +258,9 @@
     },
     {
       "company": "GSK",
-      "title": "ViiV Healthcare (GSK) Scientific Leader, Pre-clinical DMPK Drug Discovery Modeling",
-      "location": "Durham, NC",
-      "url": "https://www.linkedin.com/jobs/view/4464241067/",
+      "title": "AI/ML Engineer,   Foundation Models of Medicine",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501612944/",
       "date_posted": "2026-12-16",
       "ats": "LinkedIn",
       "feeds": [
@@ -279,33 +268,11 @@
       ]
     },
     {
-      "company": "Formation Bio",
-      "title": "Data Scientist, Medical Imaging (Open Level)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4502721520/",
-      "date_posted": "2026-12-15",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500762885/",
-      "date_posted": "2026-12-15",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Formation Bio",
-      "title": "Data Scientist (Open Level)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4502719721/",
-      "date_posted": "2026-12-15",
+      "company": "Tempus AI",
+      "title": "Solution Architect",
+      "location": "Redwood City, CA",
+      "url": "https://www.linkedin.com/jobs/view/4486005082/",
+      "date_posted": "2026-12-16",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -314,10 +281,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Tempus AI",
-      "title": "Solution Architect",
-      "location": "Redwood City, CA",
-      "url": "https://www.linkedin.com/jobs/view/4486005082/",
+      "company": "GSK",
+      "title": "AIML Software Engineer, AI for Science",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4423653098/",
       "date_posted": "2026-12-16",
       "ats": "LinkedIn",
       "feeds": [
@@ -326,32 +293,10 @@
     },
     {
       "company": "GSK",
-      "title": "ViiV Healthcare (GSK) Scientific Leader, Pre-clinical DMPK Drug Discovery Modeling",
-      "location": "Durham, NC",
-      "url": "https://www.linkedin.com/jobs/view/4464241067/",
+      "title": "AI/ML Engineer,   Foundation Models of Medicine",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4501612944/",
       "date_posted": "2026-12-16",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Formation Bio",
-      "title": "Data Scientist, Medical Imaging (Open Level)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4502721520/",
-      "date_posted": "2026-12-15",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Formation Bio",
-      "title": "Data Scientist (Open Level)",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4502719721/",
-      "date_posted": "2026-12-15",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -364,6 +309,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 75
+    "stale": 72
   }
 }
