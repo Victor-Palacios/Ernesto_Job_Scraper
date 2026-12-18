@@ -1,13 +1,13 @@
 {
-  "scraped_at": "2026-12-18 07:21 UTC",
-  "total": 2,
-  "new_count": 2,
+  "scraped_at": "2026-12-18 18:36 UTC",
+  "total": 53,
+  "new_count": 53,
   "jobs": [
     {
-      "company": "Expedia Group",
-      "title": "Applied Scientist III - Agentic Experiences",
-      "location": "USA - California - San Jose",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Scientist-III_R-111153-1",
+      "company": "RFCUNY",
+      "title": "Embedded Systems and Laboratory Automation Engineer",
+      "location": "New York, NY",
+      "url": "https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/Embedded-Systems-and-Laboratory-Automation-Engineer_JR5547",
       "date_posted": "2026-12-08",
       "ats": "Workday",
       "feeds": [
@@ -15,12 +15,573 @@
       ]
     },
     {
-      "company": "Gladstone Institutes",
-      "title": "The Gladstone Institute of Data Science and Biotechnology and the College of Computing, Data Science, and Society (CDSS) at the University of California, Berkeley- Faculty position",
-      "location": "San Francisco",
-      "url": "https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/The-Gladstone-Institute-of-Data-Science-and-Biotechnology-and-the-College-of-Computing--Data-Science--and-Society--CDSS--at-the-University-of-California--Berkeley--Faculty-position_REQ-4001",
-      "date_posted": "2026-12-10",
+      "company": "Salesforce",
+      "title": "Expert Agent Builder, Forward Deployed Engineering",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234",
+      "date_posted": "2026-12-15",
       "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "title": "Software Engineering SMTS \u2013 Site Reliability Engineering (Data Infrastructure)",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1",
+      "date_posted": "2026-12-17",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verizon Communications",
+      "title": "Forward Deployed AI Engineer",
+      "location": "Walnut Creek, California",
+      "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1104959",
+      "date_posted": "2026-12-16",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "1X",
+      "title": "Applied Researcher - Applied AI",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+      "date_posted": "2026-12-16",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "42dot",
+      "title": "Machine Learning Engineer, Autonomy",
+      "location": "Sunnyvale, United States",
+      "url": "https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Machine Learning",
+      "location": "SF Office",
+      "url": "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Developer Experience",
+      "location": "SF Office",
+      "url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AgentDynamics",
+      "title": "Forward Deployed Software Engineer (Early Career)",
+      "location": "San Francisco Bay Area",
+      "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Intuition",
+      "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
+      "location": "Sunnyvale",
+      "url": "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Astronomer",
+      "title": "Software Engineer, AI Orchestration (OSS) - Bay Area",
+      "location": "Bay Area",
+      "url": "https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Beacon AI",
+      "title": "Software Engineer, iOS/Mobile",
+      "location": "San Carlos  - Hybrid",
+      "url": "https://jobs.ashbyhq.com/beaconai/6d770e63-7839-4116-8258-b61cbe32544d",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bland AI",
+      "title": "Internal Platform Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Charta Health",
+      "title": "Forward Deployed AI Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/chartahealth/3088555d-de93-4236-add1-41005bf0933b",
+      "date_posted": "2026-12-04",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Charta Health",
+      "title": "Software Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Full-Stack Software Engineer, Design",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/e448ecc8-4d62-42f8-88fe-11f4a8702a1b",
+      "date_posted": "2026-12-12",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Infrastructure",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/dcd50cba-5d50-4e71-bef1-ab03d6eed9f9",
+      "date_posted": "2026-12-12",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Product Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/d00aeede-9599-4d75-a230-b7b3f352bd52",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Research Engineer, AI Evals",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/374dc719-18cd-4da0-8efd-12f011101d35",
+      "date_posted": "2026-12-13",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Full-Stack Software Engineer, Reinforcement Learning",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7f64aaf7-c7e1-40ee-a4eb-05f6d02db53e",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Agents",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/918751b1-e06c-43f1-8816-485f4bbda352",
+      "date_posted": "2026-12-13",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Field / Deployment Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/5118327b-1c02-4899-a151-bd428b0f9c3f",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7babf439-07c0-4c40-afbc-9e25a8bf9fe1",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Computer Vision",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/8aa2fe47-86a5-4c58-bfa0-23740583bf86",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Data Infrastructure Engineer (Query Engine)",
+      "location": "San Mateo",
+      "url": "https://jobs.ashbyhq.com/Clera/cf0f38fc-756a-4bce-822d-2e259b1d729c",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Robotics",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/50ec458e-8c9d-4514-a552-fc76ff69bccb",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Platform Engineer (Kubernetes)",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Mid-Level Software Engineer",
+      "location": "remote",
+      "url": "https://jobs.ashbyhq.com/Clera/7f2c7106-71d3-46d1-b858-946b1a26d07a",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Platform",
+      "location": "remote",
+      "url": "https://jobs.ashbyhq.com/Clera/2000b22f-483f-4486-9927-42877b9edb6b",
+      "date_posted": "2026-12-16",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/a4979c0d-13f2-4299-984f-d7bc1a491c72",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Product Engineer, Consumer",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/02ed9d3d-2d6b-4ef7-8b7d-e8320b605ed1",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/ec366354-c985-4231-9d61-4329f30e6b92",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Data Scientist",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Commure",
+      "title": "Forward Deployed Engineer",
+      "location": "Mountain View, CA",
+      "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Decagon",
+      "title": "Research Engineer, Speech Models",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Decagon",
+      "title": "Data Scientist, Analytics",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+      "date_posted": "2026-12-08",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Distyl AI",
+      "title": "Full-stack Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Robotics Software Engineer, Onboard Runtime",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Robotics Software Engineer, Robot API & SDK",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Software Engineer, AI Agents",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/549d894f-b701-4e50-aaf2-5043209e3031",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Forward Deployed Engineer, Robotics Software ",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Software Engineer, GTM",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/868b2cb4-ff65-440a-98c1-d97888018990",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Forward Deployed Creatives",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/9f962a09-2ee9-4ec3-83f7-450f60461bab",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Data Scientist (B2B)",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/7e070354-747c-44f1-9490-aa231cdb7530",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Forward Deployed Creatives_Webinars & Events",
+      "location": "San Francisco Bay Area",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/9b64636b-1c48-421e-9e8c-d2ce35e42fd1",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Etched.ai",
+      "title": "Accelerator Software Engineer, Diagnostics and Debug",
+      "location": "San Jose",
+      "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Exa",
+      "title": "Software Engineer, Internal Platform",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30",
+      "date_posted": "2026-12-08",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Exa",
+      "title": "Research Engineer, Generalist",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069",
+      "date_posted": "2026-12-06",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "factory",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "factory",
+      "title": "Software Engineer, Data and AI",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
@@ -28,10 +589,10 @@
   ],
   "new_jobs": [
     {
-      "company": "Expedia Group",
-      "title": "Applied Scientist III - Agentic Experiences",
-      "location": "USA - California - San Jose",
-      "url": "https://expedia.wd108.myworkdayjobs.com/private/job/USA---California---San-Jose/Machine-Learning-Scientist-III_R-111153-1",
+      "company": "RFCUNY",
+      "title": "Embedded Systems and Laboratory Automation Engineer",
+      "location": "New York, NY",
+      "url": "https://rfcuny.wd108.myworkdayjobs.com/RFCUNY/job/New-York-NY/Embedded-Systems-and-Laboratory-Automation-Engineer_JR5547",
       "date_posted": "2026-12-08",
       "ats": "Workday",
       "feeds": [
@@ -39,12 +600,573 @@
       ]
     },
     {
-      "company": "Gladstone Institutes",
-      "title": "The Gladstone Institute of Data Science and Biotechnology and the College of Computing, Data Science, and Society (CDSS) at the University of California, Berkeley- Faculty position",
-      "location": "San Francisco",
-      "url": "https://gladstone.wd503.myworkdayjobs.com/careers/job/San-Francisco/The-Gladstone-Institute-of-Data-Science-and-Biotechnology-and-the-College-of-Computing--Data-Science--and-Society--CDSS--at-the-University-of-California--Berkeley--Faculty-position_REQ-4001",
-      "date_posted": "2026-12-10",
+      "company": "Salesforce",
+      "title": "Expert Agent Builder, Forward Deployed Engineering",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Expert-Agent-Builder--Forward-Deployed-Engineering_JR360234",
+      "date_posted": "2026-12-15",
       "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Salesforce",
+      "title": "Software Engineering SMTS \u2013 Site Reliability Engineering (Data Infrastructure)",
+      "location": "California - San Francisco",
+      "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Software-Engineering-SMTS_JR363304-1",
+      "date_posted": "2026-12-17",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verizon Communications",
+      "title": "Forward Deployed AI Engineer",
+      "location": "Walnut Creek, California",
+      "url": "https://verizon.wd12.myworkdayjobs.com/verizon-careers/job/Basking-Ridge-New-Jersey/Forward-Deployed-AI-Engineer_R-1104959",
+      "date_posted": "2026-12-16",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "1X",
+      "title": "Applied Researcher - Applied AI",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/1x/0ac33259-1b12-447c-95a3-d2d0c6b1a996",
+      "date_posted": "2026-12-16",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "42dot",
+      "title": "Machine Learning Engineer, Autonomy",
+      "location": "Sunnyvale, United States",
+      "url": "https://jobs.ashbyhq.com/42dot/a3788235-4a51-492c-abfd-23b89d6dd411",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Machine Learning",
+      "location": "SF Office",
+      "url": "https://jobs.ashbyhq.com/Abridge/097490e8-48c6-46e3-a0ce-882151fb4fa2",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Developer Experience",
+      "location": "SF Office",
+      "url": "https://jobs.ashbyhq.com/Abridge/5b686c75-410b-4a3d-be8a-a3772ea70ca5",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "AgentDynamics",
+      "title": "Forward Deployed Software Engineer (Early Career)",
+      "location": "San Francisco Bay Area",
+      "url": "https://jobs.ashbyhq.com/agentdynamics/b96f5d3b-7c7d-4715-b2c5-bddc32e9f346",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Applied Intuition",
+      "title": "Software Engineer \u2013 Data Intelligence (Sunnyvale, CA)",
+      "location": "Sunnyvale",
+      "url": "https://jobs.ashbyhq.com/applied/3ae58e77-49f7-4aef-b703-2bb5bda27b04",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Astronomer",
+      "title": "Software Engineer, AI Orchestration (OSS) - Bay Area",
+      "location": "Bay Area",
+      "url": "https://jobs.ashbyhq.com/astronomer/713d8209-b6be-4146-8032-db9748f06b58",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Beacon AI",
+      "title": "Software Engineer, iOS/Mobile",
+      "location": "San Carlos  - Hybrid",
+      "url": "https://jobs.ashbyhq.com/beaconai/6d770e63-7839-4116-8258-b61cbe32544d",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Bland AI",
+      "title": "Internal Platform Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/bland/ed988f79-8f3f-494b-88d5-b493d3f418a3",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Charta Health",
+      "title": "Forward Deployed AI Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/chartahealth/3088555d-de93-4236-add1-41005bf0933b",
+      "date_posted": "2026-12-04",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Charta Health",
+      "title": "Software Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/chartahealth/bf18af86-1742-4c1a-93f8-4edbf3b15bd7",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Full-Stack Software Engineer, Design",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/e448ecc8-4d62-42f8-88fe-11f4a8702a1b",
+      "date_posted": "2026-12-12",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Infrastructure",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/dcd50cba-5d50-4e71-bef1-ab03d6eed9f9",
+      "date_posted": "2026-12-12",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Product Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/d00aeede-9599-4d75-a230-b7b3f352bd52",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Research Engineer, AI Evals",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/374dc719-18cd-4da0-8efd-12f011101d35",
+      "date_posted": "2026-12-13",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Full-Stack Software Engineer, Reinforcement Learning",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7f64aaf7-c7e1-40ee-a4eb-05f6d02db53e",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Agents",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/918751b1-e06c-43f1-8816-485f4bbda352",
+      "date_posted": "2026-12-13",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Field / Deployment Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/5118327b-1c02-4899-a151-bd428b0f9c3f",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7babf439-07c0-4c40-afbc-9e25a8bf9fe1",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Computer Vision",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/8aa2fe47-86a5-4c58-bfa0-23740583bf86",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Data Infrastructure Engineer (Query Engine)",
+      "location": "San Mateo",
+      "url": "https://jobs.ashbyhq.com/Clera/cf0f38fc-756a-4bce-822d-2e259b1d729c",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Robotics",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/50ec458e-8c9d-4514-a552-fc76ff69bccb",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Platform Engineer (Kubernetes)",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/7fd72e6e-1c0d-45f5-ba63-fb9320d34981",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Mid-Level Software Engineer",
+      "location": "remote",
+      "url": "https://jobs.ashbyhq.com/Clera/7f2c7106-71d3-46d1-b858-946b1a26d07a",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff, Platform",
+      "location": "remote",
+      "url": "https://jobs.ashbyhq.com/Clera/2000b22f-483f-4486-9927-42877b9edb6b",
+      "date_posted": "2026-12-16",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Member of Technical Staff",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/a4979c0d-13f2-4299-984f-d7bc1a491c72",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Product Engineer, Consumer",
+      "location": "Palo Alto",
+      "url": "https://jobs.ashbyhq.com/Clera/02ed9d3d-2d6b-4ef7-8b7d-e8320b605ed1",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Forward Deployed Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/ec366354-c985-4231-9d61-4329f30e6b92",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Clera",
+      "title": "Data Scientist",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Clera/0618ecb4-372f-4074-87f0-eeb7d0dfc61d",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cohere",
+      "title": "Forward Deployed Engineer, Agentic Platform",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/cohere/1fa01a03-9253-4f62-8f10-0fe368b38cb9",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Commure",
+      "title": "Forward Deployed Engineer",
+      "location": "Mountain View, CA",
+      "url": "https://jobs.ashbyhq.com/Commure/faeeff7f-b1f9-4db2-93ff-99da570f85b0",
+      "date_posted": "2026-12-14",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Decagon",
+      "title": "Research Engineer, Speech Models",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/decagon/69fd28a8-0de2-45a5-9b98-33725515add4",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Decagon",
+      "title": "Data Scientist, Analytics",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/decagon/da7b2a8d-e090-4ee3-b4fb-359827c6a3ec",
+      "date_posted": "2026-12-08",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Distyl AI",
+      "title": "Full-stack Engineer",
+      "location": "San Francisco",
+      "url": "https://jobs.ashbyhq.com/Distyl/f49a041e-de9d-4bf3-9500-18e30908202b",
+      "date_posted": "2026-12-10",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Robotics Software Engineer, Onboard Runtime",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/1cc046ce-32d7-43ad-bfea-a97214de9837",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Robotics Software Engineer, Robot API & SDK",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/dd51d144-f0fa-466b-a083-ac8633bc4583",
+      "date_posted": "2026-12-07",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Software Engineer, AI Agents",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/549d894f-b701-4e50-aaf2-5043209e3031",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Dyna Robotics",
+      "title": "Forward Deployed Engineer, Robotics Software ",
+      "location": "Redwood City, CA",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/1c66aa32-f782-45fa-b0d6-7d246959b4d2",
+      "date_posted": "2026-12-11",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/ce3d5a59-fb8c-482b-bc3f-60e44576c5e0",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "ElevenLabs",
+      "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/e4e0450f-d139-4f8e-b210-2f326a680d90",
+      "date_posted": "2026-12-18",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Software Engineer, GTM",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/868b2cb4-ff65-440a-98c1-d97888018990",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Forward Deployed Creatives",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/9f962a09-2ee9-4ec3-83f7-450f60461bab",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Data Scientist (B2B)",
+      "location": "San Carlos, CA",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/7e070354-747c-44f1-9490-aa231cdb7530",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Embedding VC",
+      "title": "Forward Deployed Creatives_Webinars & Events",
+      "location": "San Francisco Bay Area",
+      "url": "https://jobs.ashbyhq.com/embedding-vc/9b64636b-1c48-421e-9e8c-d2ce35e42fd1",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Etched.ai",
+      "title": "Accelerator Software Engineer, Diagnostics and Debug",
+      "location": "San Jose",
+      "url": "https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Exa",
+      "title": "Software Engineer, Internal Platform",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/exa/eb9377c8-d553-4cc1-9964-a96e36012c30",
+      "date_posted": "2026-12-08",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Exa",
+      "title": "Research Engineer, Generalist",
+      "location": "San Francisco, California",
+      "url": "https://jobs.ashbyhq.com/exa/913d2b71-39d5-4d3a-ab8d-ffffa34cd069",
+      "date_posted": "2026-12-06",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "factory",
+      "title": "Infrastructure Engineer",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/factory/14449619-5d7a-48e9-8419-d8097657955e",
+      "date_posted": "2026-12-17",
+      "ats": "Ashby",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "factory",
+      "title": "Software Engineer, Data and AI",
+      "location": "San Francisco, CA",
+      "url": "https://jobs.ashbyhq.com/factory/3012b856-9dda-48b7-b497-8895de58ce55",
+      "date_posted": "2026-12-15",
+      "ats": "Ashby",
       "feeds": [
         "general"
       ]
