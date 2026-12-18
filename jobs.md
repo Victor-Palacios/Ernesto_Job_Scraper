@@ -1,12 +1,7 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-17 09:55 UTC*
+*Last updated: 2026-12-18 09:41 UTC*
 
-**2 new role(s)** since last run · 25 total in last 24h
+**1 new role(s)** since last run · 22 total in last 24h
 
-### [AIML Software Engineer, AI for Science](https://www.linkedin.com/jobs/view/4423653098/) — GSK
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
-
-### [AI/ML Engineer,   Foundation Models of Medicine](https://www.linkedin.com/jobs/view/4501612944/) — GSK
-- 📍 **Location:** San Francisco, CA
-- 🕒 **Posted:** 2026-12-16
+### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
+- 📍 **Location:** Boston, MA
