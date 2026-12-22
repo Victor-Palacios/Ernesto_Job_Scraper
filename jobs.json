@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-21 10:39 UTC",
-  "total": 29,
-  "new_count": 2,
+  "scraped_at": "2026-12-22 10:20 UTC",
+  "total": 31,
+  "new_count": 4,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -17,8 +17,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Machine Learning Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747522",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -28,8 +28,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -321,27 +321,71 @@
       "feeds": [
         "biotech"
       ]
-    }
-  ],
-  "new_jobs": [
+    },
     {
-      "company": "Immunai",
-      "title": "Software Engineering (1)",
-      "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#software-engineering-1",
-      "date_posted": "",
-      "ats": "Custom",
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502885914/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Immunai",
-      "title": "Software Engineering",
-      "location": "New York, NY",
-      "url": "https://www.immunai.com/careers/#software-engineering",
-      "date_posted": "",
-      "ats": "Custom",
+      "company": "AbbVie",
+      "title": "Data Scientist (Computer Vision & Machine Learning)",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504095084/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    }
+  ],
+  "new_jobs": [
+    {
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Machine Learning Engineer, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Research Engineer, AI",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4502885914/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "AbbVie",
+      "title": "Data Scientist (Computer Vision & Machine Learning)",
+      "location": "Irvine, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504095084/",
+      "date_posted": "2026-12-21",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
@@ -353,6 +397,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 70
+    "stale": 71
   }
 }
