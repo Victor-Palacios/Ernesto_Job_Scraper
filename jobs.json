@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-22 10:20 UTC",
-  "total": 31,
-  "new_count": 4,
+  "scraped_at": "2026-12-23 10:05 UTC",
+  "total": 29,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -321,82 +321,15 @@
       "feeds": [
         "biotech"
       ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502885914/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "AbbVie",
-      "title": "Data Scientist (Computer Vision & Machine Learning)",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504095084/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Machine Learning Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Research Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4502885914/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "AbbVie",
-      "title": "Data Scientist (Computer Vision & Machine Learning)",
-      "location": "Irvine, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504095084/",
-      "date_posted": "2026-12-21",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 71
+    "stale": 69
   }
 }
