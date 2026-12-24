@@ -1,6 +1,12 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-23 10:05 UTC*
+*Last updated: 2026-12-24 10:29 UTC*
 
-**0 new role(s)** since last run · 29 total in last 24h
+**2 new role(s)** since last run · 30 total in last 24h
 
-No new biotech roles since the last run.
+### [Data Scientist, Strategic Insights & Analytics](https://www.linkedin.com/jobs/view/4505992517/) — 10x Genomics
+- 📍 **Location:** Pleasanton, CA
+- 🕒 **Posted:** 2026-12-23
+
+### [Machine Learning Scientist, Protein Design](https://www.linkedin.com/jobs/view/4496798701/) — Lila Sciences
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-23

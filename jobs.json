@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-23 10:05 UTC",
-  "total": 29,
-  "new_count": 0,
+  "scraped_at": "2026-12-24 10:29 UTC",
+  "total": 30,
+  "new_count": 2,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -43,17 +43,6 @@
       "url": "https://flatiron.com/careers/open-positions/job?gh_jid=8499582",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Benchling",
-      "title": "Leader, Enterprise Solutions Architect",
-      "location": "Boston, MA",
-      "url": "https://jobs.ashbyhq.com/benchling/8592ef12-8e52-4e27-987d-4dcf8352c9f5",
-      "date_posted": "2026-12-10",
-      "ats": "Ashby",
       "feeds": [
         "biotech"
       ]
@@ -321,15 +310,60 @@
       "feeds": [
         "biotech"
       ]
+    },
+    {
+      "company": "10x Genomics",
+      "title": "Data Scientist, Strategic Insights & Analytics",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505992517/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Scientist, Protein Design",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496798701/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
     }
   ],
-  "new_jobs": [],
+  "new_jobs": [
+    {
+      "company": "10x Genomics",
+      "title": "Data Scientist, Strategic Insights & Analytics",
+      "location": "Pleasanton, CA",
+      "url": "https://www.linkedin.com/jobs/view/4505992517/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Scientist, Protein Design",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4496798701/",
+      "date_posted": "2026-12-23",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    }
+  ],
   "filter_stats": {
     "company": 0,
     "seniority": 0,
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 69
+    "stale": 71
   }
 }
