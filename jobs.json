@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-24 10:29 UTC",
-  "total": 30,
-  "new_count": 2,
+  "scraped_at": "2026-12-25 10:44 UTC",
+  "total": 32,
+  "new_count": 5,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -202,17 +202,6 @@
       ]
     },
     {
-      "company": "Ansa Biotechnologies",
-      "title": "Lab Systems Software Engineer",
-      "location": "Emeryville, CA",
-      "url": "https://job-boards.greenhouse.io/ansabiotechnologies/jobs/4755924005",
-      "date_posted": "2026-12-11",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Immunai",
       "title": "Software Engineering (1)",
       "location": "New York, NY",
@@ -312,11 +301,11 @@
       ]
     },
     {
-      "company": "10x Genomics",
-      "title": "Data Scientist, Strategic Insights & Analytics",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505992517/",
-      "date_posted": "2026-12-23",
+      "company": "Regeneron",
+      "title": "Clinical Bioinformatician - Clinical Genomics Laboratory",
+      "location": "Tarrytown, NY",
+      "url": "https://www.linkedin.com/jobs/view/4489055175/",
+      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -324,10 +313,43 @@
     },
     {
       "company": "Lila Sciences",
-      "title": "Machine Learning Scientist, Protein Design",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496798701/",
-      "date_posted": "2026-12-23",
+      "title": "Research Scientist / Research Engineer, Automated Safety",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4482142260/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "ML Research Engineer, Performance Optimization",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4489601182/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504218471/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Computational Biologist II, Tempus Discover",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4489057402/",
+      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -336,11 +358,11 @@
   ],
   "new_jobs": [
     {
-      "company": "10x Genomics",
-      "title": "Data Scientist, Strategic Insights & Analytics",
-      "location": "Pleasanton, CA",
-      "url": "https://www.linkedin.com/jobs/view/4505992517/",
-      "date_posted": "2026-12-23",
+      "company": "Regeneron",
+      "title": "Clinical Bioinformatician - Clinical Genomics Laboratory",
+      "location": "Tarrytown, NY",
+      "url": "https://www.linkedin.com/jobs/view/4489055175/",
+      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -348,10 +370,43 @@
     },
     {
       "company": "Lila Sciences",
-      "title": "Machine Learning Scientist, Protein Design",
-      "location": "San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4496798701/",
-      "date_posted": "2026-12-23",
+      "title": "Research Scientist / Research Engineer, Automated Safety",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4482142260/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Lila Sciences",
+      "title": "ML Research Engineer, Performance Optimization",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4489601182/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Bristol Myers Squibb",
+      "title": "Data Scientist",
+      "location": "San Diego, CA",
+      "url": "https://www.linkedin.com/jobs/view/4504218471/",
+      "date_posted": "2026-12-24",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Computational Biologist II, Tempus Discover",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4489057402/",
+      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
