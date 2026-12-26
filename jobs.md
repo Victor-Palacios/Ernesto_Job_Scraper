@@ -1,24 +1,16 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-25 10:44 UTC*
+*Last updated: 2026-12-26 10:08 UTC*
 
-**5 new role(s)** since last run · 32 total in last 24h
+**3 new role(s)** since last run · 29 total in last 24h
 
-### [Clinical Bioinformatician - Clinical Genomics Laboratory](https://www.linkedin.com/jobs/view/4489055175/) — Regeneron
-- 📍 **Location:** Tarrytown, NY
-- 🕒 **Posted:** 2026-12-24
+### [Research Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7747517) — Chan Zuckerberg Biohub
+- 📍 **Location:** New York, NY (Hybrid)
+- 🕒 **Posted:** 2026-12-18
 
-### [Research Scientist / Research Engineer, Automated Safety](https://www.linkedin.com/jobs/view/4482142260/) — Lila Sciences
-- 📍 **Location:** Cambridge, MA
+### [Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab](https://www.linkedin.com/jobs/view/4490323124/) — Genentech
+- 📍 **Location:** South San Francisco, CA
 - 🕒 **Posted:** 2026-12-25
 
-### [ML Research Engineer, Performance Optimization](https://www.linkedin.com/jobs/view/4489601182/) — Lila Sciences
-- 📍 **Location:** Cambridge, MA
-- 🕒 **Posted:** 2026-12-24
-
-### [Data Scientist](https://www.linkedin.com/jobs/view/4504218471/) — Bristol Myers Squibb
-- 📍 **Location:** San Diego, CA
-- 🕒 **Posted:** 2026-12-24
-
-### [Computational Biologist II, Tempus Discover](https://www.linkedin.com/jobs/view/4489057402/) — Tempus AI
-- 📍 **Location:** Boston, MA
-- 🕒 **Posted:** 2026-12-24
+### [Computational Biologist II, Tempus Discover](https://www.linkedin.com/jobs/view/4489061255/) — Tempus AI
+- 📍 **Location:** New York, NY
+- 🕒 **Posted:** 2026-12-25

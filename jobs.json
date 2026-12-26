@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-25 10:44 UTC",
-  "total": 32,
-  "new_count": 5,
+  "scraped_at": "2026-12-26 10:08 UTC",
+  "total": 29,
+  "new_count": 3,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -16,20 +16,9 @@
     },
     {
       "company": "Chan Zuckerberg Biohub",
-      "title": "Machine Learning Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793658",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Chan Zuckerberg Biohub",
       "title": "Research Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -301,11 +290,22 @@
       ]
     },
     {
-      "company": "Regeneron",
-      "title": "Clinical Bioinformatician - Clinical Genomics Laboratory",
-      "location": "Tarrytown, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489055175/",
-      "date_posted": "2026-12-24",
+      "company": "Genentech",
+      "title": "Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab",
+      "location": "South San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490323124/",
+      "date_posted": "2026-12-25",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Computational Biologist II, Tempus Discover",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4489061255/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -317,39 +317,6 @@
       "location": "Cambridge, MA",
       "url": "https://www.linkedin.com/jobs/view/4482142260/",
       "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "ML Research Engineer, Performance Optimization",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4489601182/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504218471/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Computational Biologist II, Tempus Discover",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4489057402/",
-      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -358,44 +325,22 @@
   ],
   "new_jobs": [
     {
-      "company": "Regeneron",
-      "title": "Clinical Bioinformatician - Clinical Genomics Laboratory",
-      "location": "Tarrytown, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489055175/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
+      "company": "Chan Zuckerberg Biohub",
+      "title": "Research Engineer, AI",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Lila Sciences",
-      "title": "Research Scientist / Research Engineer, Automated Safety",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4482142260/",
+      "company": "Genentech",
+      "title": "Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab",
+      "location": "South San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4490323124/",
       "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "ML Research Engineer, Performance Optimization",
-      "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4489601182/",
-      "date_posted": "2026-12-24",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Bristol Myers Squibb",
-      "title": "Data Scientist",
-      "location": "San Diego, CA",
-      "url": "https://www.linkedin.com/jobs/view/4504218471/",
-      "date_posted": "2026-12-24",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -404,9 +349,9 @@
     {
       "company": "Tempus AI",
       "title": "Computational Biologist II, Tempus Discover",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4489057402/",
-      "date_posted": "2026-12-24",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4489061255/",
+      "date_posted": "2026-12-25",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
