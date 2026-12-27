@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-26 10:08 UTC",
+  "scraped_at": "2026-12-27 10:26 UTC",
   "total": 29,
-  "new_count": 3,
+  "new_count": 4,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -17,8 +17,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -290,33 +290,33 @@
       ]
     },
     {
-      "company": "Genentech",
-      "title": "Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490323124/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "Computational Biologist II, Tempus Discover",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489061255/",
-      "date_posted": "2026-12-25",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Lila Sciences",
-      "title": "Research Scientist / Research Engineer, Automated Safety",
+      "company": "Takeda",
+      "title": "Data Scientist",
       "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4482142260/",
-      "date_posted": "2026-12-25",
+      "url": "https://www.linkedin.com/jobs/view/4496142198/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Foundation Medicine",
+      "title": "Software Engineer III",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4506608396/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Roche",
+      "title": "SysAdmin & Infrastructure Engineer - RDT DIA R&D",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497735672/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -327,8 +327,8 @@
     {
       "company": "Chan Zuckerberg Biohub",
       "title": "Research Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
+      "location": "Redwood City, CA (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
       "date_posted": "2026-12-18",
       "ats": "Greenhouse",
       "feeds": [
@@ -336,22 +336,33 @@
       ]
     },
     {
-      "company": "Genentech",
-      "title": "Postdoctoral Fellow - Computational Biology / Research Oncology, Yao/de Sauvage Lab",
-      "location": "South San Francisco, CA",
-      "url": "https://www.linkedin.com/jobs/view/4490323124/",
-      "date_posted": "2026-12-25",
+      "company": "Takeda",
+      "title": "Data Scientist",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4496142198/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Tempus AI",
-      "title": "Computational Biologist II, Tempus Discover",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4489061255/",
-      "date_posted": "2026-12-25",
+      "company": "Foundation Medicine",
+      "title": "Software Engineer III",
+      "location": "Boston, MA",
+      "url": "https://www.linkedin.com/jobs/view/4506608396/",
+      "date_posted": "2026-12-26",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Roche",
+      "title": "SysAdmin & Infrastructure Engineer - RDT DIA R&D",
+      "location": "Santa Clara, CA",
+      "url": "https://www.linkedin.com/jobs/view/4497735672/",
+      "date_posted": "2026-12-26",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -364,6 +375,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 71
+    "stale": 72
   }
 }
