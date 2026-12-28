@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-27 10:26 UTC",
+  "scraped_at": "2026-12-28 11:39 UTC",
   "total": 29,
   "new_count": 4,
   "jobs": [
@@ -53,6 +53,17 @@
       "location": "Boston, MA",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
       "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Amgen",
+      "title": "Associate Data Scientist",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1",
+      "date_posted": "2026-12-21",
       "ats": "Workday",
       "feeds": [
         "biotech"
@@ -246,17 +257,6 @@
       ]
     },
     {
-      "company": "Schr\u00f6dinger",
-      "title": "Materials Science Machine Learning Scientist",
-      "location": "New York; Portland; San Diego",
-      "url": "https://job-boards.greenhouse.io/schrdinger/jobs/8012015003",
-      "date_posted": "2026-12-14",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
       "company": "Lamar Health",
       "title": "Product EngineerSan Francisco / San Mateo / Remote \u00b7 $150K to $220K\u2192",
       "location": "San Francisco, CA",
@@ -290,33 +290,33 @@
       ]
     },
     {
-      "company": "Takeda",
-      "title": "Data Scientist",
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4473809341/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Novartis",
+      "title": "Scientific AI Platform Expert, Disease Area X",
       "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4496142198/",
-      "date_posted": "2026-12-26",
+      "url": "https://www.linkedin.com/jobs/view/4481401280/",
+      "date_posted": "2026-12-28",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Foundation Medicine",
-      "title": "Software Engineer III",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4506608396/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Roche",
-      "title": "SysAdmin & Infrastructure Engineer - RDT DIA R&D",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497735672/",
-      "date_posted": "2026-12-26",
+      "company": "Novartis",
+      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4474044418/",
+      "date_posted": "2026-12-28",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -325,44 +325,44 @@
   ],
   "new_jobs": [
     {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Research Engineer, AI",
-      "location": "Redwood City, CA (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7793665",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
+      "company": "Amgen",
+      "title": "Associate Data Scientist",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1",
+      "date_posted": "2026-12-21",
+      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Takeda",
-      "title": "Data Scientist",
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4473809341/",
+      "date_posted": "2026-12-27",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Novartis",
+      "title": "Scientific AI Platform Expert, Disease Area X",
       "location": "Cambridge, MA",
-      "url": "https://www.linkedin.com/jobs/view/4496142198/",
-      "date_posted": "2026-12-26",
+      "url": "https://www.linkedin.com/jobs/view/4481401280/",
+      "date_posted": "2026-12-28",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
-      "company": "Foundation Medicine",
-      "title": "Software Engineer III",
-      "location": "Boston, MA",
-      "url": "https://www.linkedin.com/jobs/view/4506608396/",
-      "date_posted": "2026-12-26",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Roche",
-      "title": "SysAdmin & Infrastructure Engineer - RDT DIA R&D",
-      "location": "Santa Clara, CA",
-      "url": "https://www.linkedin.com/jobs/view/4497735672/",
-      "date_posted": "2026-12-26",
+      "company": "Novartis",
+      "title": "Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)",
+      "location": "Cambridge, MA",
+      "url": "https://www.linkedin.com/jobs/view/4474044418/",
+      "date_posted": "2026-12-28",
       "ats": "LinkedIn",
       "feeds": [
         "biotech"
@@ -375,6 +375,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 72
+    "stale": 73
   }
 }
