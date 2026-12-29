@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-29 00:18 UTC",
-  "total": 14,
-  "new_count": 7,
+  "scraped_at": "2026-12-29 11:36 UTC",
+  "total": 12,
+  "new_count": 0,
   "jobs": [
     {
       "company": "Aircall",
@@ -12,20 +12,6 @@
       "salary": "",
       "description": "\ud83d\udcbc Aircall is hiring a Machine Learning Engineer (Evals and Voice Models)\nLocation: \ud83c\uddfa\ud83c\uddf8 San Francisco, California, United States\n\ud83d\udcb0 Salary: $181000 - $250000\n\n #hiring #techjob #jobs #careers\n\nhttps://datasciencejobs.com/jobs/machine-learning-engineer-aircall-united-states-7/",
       "posted_by": "@datasciencejobscom.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "asyncjobs.bsky.social",
-      "title": "Machine Learning Engineer 4 @ Twilio",
-      "location": "Remote (US)",
-      "url": "https://bsky.app/profile/asyncjobs.bsky.social/post/3n5kmfoguez2p",
-      "date_posted": "2026-12-25",
-      "salary": "",
-      "description": "\ud83d\udcb0 $211,920 - $264,900 / yr | \ud83c\udf0d Remote (USA)\n\n\ud83d\udcbc Machine Learning Engineer 4 @ Twilio\n\nKey Focus: Data Science / Pyt\u2026\n\nFull stack breakdown & apply link \ud83d\udc47\nhttps://znexta.com/asyncjobs/job.php?id=10219&from=bsky\n\n#RemoteWork #TechJobs #DataScience #Hiring\nMachine Learning Engineer 4 @ Twilio ($211,920-$264,900)\nRemote (USA) \u2022 Full-time \u2022 Stack: Data Science, Python, AWS \u2022 See required skills, salary breakdown & interview tips.",
-      "posted_by": "@asyncjobs.bsky.social",
       "ats": "Bluesky",
       "feeds": [
         "general"
@@ -144,20 +130,6 @@
       ]
     },
     {
-      "company": "Tailscale",
-      "title": "Software Engineer, Infrastructure & Tooling",
-      "location": "Remote (US)",
-      "url": "https://bsky.app/profile/calcourtky.bsky.social/post/3n5llmulbzc2z",
-      "date_posted": "2026-12-26",
-      "salary": "",
-      "description": "Tailscale is hiring a Tooling Engineer, ideally in ET/CT, from a mid-to-large eng team, and for whom Go is second nature. \nCan\u2019t wait to speak with you!\n\njob-boards.greenhouse.io/tailscale/jo...\nSoftware Engineer, Infrastructure & Tooling\nRemote (United States)\nhttps://job-boards.greenhouse.io/tailscale/jobs/4766957005",
-      "posted_by": "@calcourtky.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
       "company": "WisdomAI",
       "title": "\ud83c\udd95 Research Engineer / Applied Scientist",
       "location": "WisdomAI \u00b7 San Mateo",
@@ -200,112 +172,13 @@
       ]
     }
   ],
-  "new_jobs": [
-    {
-      "company": "Aircall",
-      "title": "Machine Learning Engineer (Evals and Voice Models)",
-      "location": "San Francisco, California, United States",
-      "url": "https://bsky.app/profile/datasciencejobscom.bsky.social/post/3n5qzutq63i2q",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83d\udcbc Aircall is hiring a Machine Learning Engineer (Evals and Voice Models)\nLocation: \ud83c\uddfa\ud83c\uddf8 San Francisco, California, United States\n\ud83d\udcb0 Salary: $181000 - $250000\n\n #hiring #techjob #jobs #careers\n\nhttps://datasciencejobs.com/jobs/machine-learning-engineer-aircall-united-states-7/",
-      "posted_by": "@datasciencejobscom.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Wispr Flow",
-      "title": "\ud83c\udd95 ML Engineer",
-      "location": "Wispr Flow \u00b7 San Francisco",
-      "url": "https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qlo7cwsb2u",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83c\udd95 ML Engineer at Wispr Flow \u00b7 San Francisco\n\nhttps://www.topgenaijobs.com/jobs/ml-engineer-at-wispr-flow-in-san-francisco-plo55q\n\n#AIJobs #GenAI #Hiring",
-      "posted_by": "@topgenaijobs.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Lyft",
-      "title": "Data Scientist, Causal Inference - Lyft Go",
-      "location": "New York, NY",
-      "url": "https://bsky.app/profile/spotdhire.bsky.social/post/3n5qfqtn7hf24",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83d\udcbc Data Scientist, Causal Inference - Lyft Go at Lyft\n\ud83d\udccd New York, NY\n\nSwipe & apply in 2 min \ud83d\udc49 spotdhire.com\n\n#jobs #hiring",
-      "posted_by": "@spotdhire.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Corbalt",
-      "title": "Software Engineer",
-      "location": "Remote (US)",
-      "url": "https://bsky.app/profile/tryremote.bsky.social/post/3n5qqenxxta2b",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83d\ude80 Software Engineer at Corbalt | Remote - United States \ud83d\udc49 Apply now \u2192 https://tryremote.com/remote-jobs/528026-software-engineer-corbalt\n\n#RemoteJobs #DigitalNomad #WorkFromHome\nSoftware Engineer at Corbalt | TRYremote\nCorbalt is hiring a Software Engineer. Remote, United States. $115,000 - $150,000 USD per year.",
-      "posted_by": "@tryremote.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "ByteDance",
-      "title": "\ud83c\udd95 Dev AI Software Engineer Graduate (Dev Infra US) - 2027 S\u2026",
-      "location": "ByteDance \u00b7 San Jose",
-      "url": "https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qjvrj5r527",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83c\udd95 Dev AI Software Engineer Graduate (Dev Infra US) - 2027 S\u2026 at ByteDance \u00b7 San Jose\n\nhttps://www.topgenaijobs.com/jobs/dev-ai-software-engineer-graduate-dev-in-at-bytedance-in-san-jose-v46x9s\n\n#AIJobs #GenAI #Hiring",
-      "posted_by": "@topgenaijobs.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "WisdomAI",
-      "title": "\ud83c\udd95 Research Engineer / Applied Scientist",
-      "location": "WisdomAI \u00b7 San Mateo",
-      "url": "https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qjxn4azv2m",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83c\udd95 Research Engineer / Applied Scientist at WisdomAI \u00b7 San Mateo\n\nhttps://www.topgenaijobs.com/jobs/research-engineer-applied-scientist-at-wisdomai-in-san-mateo-iyoxqa\n\n#AIJobs #GenAI #Hiring",
-      "posted_by": "@topgenaijobs.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Anthropic",
-      "title": "\ud83c\udd95 Research Engineer, Life Sciences",
-      "location": "Anthropic \u00b7 San Francisco",
-      "url": "https://bsky.app/profile/topgenaijobs.bsky.social/post/3n5qiep3hmg2x",
-      "date_posted": "2026-12-28",
-      "salary": "",
-      "description": "\ud83c\udd95 Research Engineer, Life Sciences at Anthropic \u00b7 San Francisco\n\nhttps://www.topgenaijobs.com/jobs/research-engineer-life-sciences-at-anthropic-in-san-francisco-h9dit8\n\n#AIJobs #GenAI #Hiring",
-      "posted_by": "@topgenaijobs.bsky.social",
-      "ats": "Bluesky",
-      "feeds": [
-        "general"
-      ]
-    }
-  ],
+  "new_jobs": [],
   "filter_stats": {
-    "company": 1,
+    "company": 0,
     "seniority": 0,
     "security": 0,
     "role": 0,
-    "location": 76,
+    "location": 78,
     "stale": 0
   }
 }
