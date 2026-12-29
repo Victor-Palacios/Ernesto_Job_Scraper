@@ -1,20 +1,24 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-28 11:39 UTC*
+*Last updated: 2026-12-29 11:05 UTC*
 
-**4 new role(s)** since last run · 29 total in last 24h
+**5 new role(s)** since last run · 28 total in last 24h
 
-### [Associate Data Scientist](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1) — Amgen
-- 📍 **Location:** United States - Remote
-- 🕒 **Posted:** 2026-12-21
+### [Scientist, Drug Metabolism](https://www.linkedin.com/jobs/view/4486904922/) — Gilead Sciences
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-29
 
-### [Data Scientist II, Outcomes Research](https://www.linkedin.com/jobs/view/4473809341/) — Tempus AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-27
+### [Workday Solutions Architect - Talent Management and AI](https://www.linkedin.com/jobs/view/4471545975/) — Gilead Sciences
+- 📍 **Location:** San Francisco Bay Area
+- 🕒 **Posted:** 2026-12-29
 
-### [Scientific AI Platform Expert, Disease Area X](https://www.linkedin.com/jobs/view/4481401280/) — Novartis
-- 📍 **Location:** Cambridge, MA
+### [Data Scientist](https://www.linkedin.com/jobs/view/4505040330/) — Bristol Myers Squibb
+- 📍 **Location:** San Diego, CA
 - 🕒 **Posted:** 2026-12-28
 
-### [Forward Deployed Engineer (FDE) Data42 (Palantir Foundry)](https://www.linkedin.com/jobs/view/4474044418/) — Novartis
-- 📍 **Location:** Cambridge, MA
+### [Computational Biologist I](https://www.linkedin.com/jobs/view/4506834381/) — Foundation Medicine
+- 📍 **Location:** Boston, MA
+- 🕒 **Posted:** 2026-12-28
+
+### [Data Scientist II, Outcomes Research](https://www.linkedin.com/jobs/view/4473814118/) — Tempus AI
+- 📍 **Location:** Boston, MA
 - 🕒 **Posted:** 2026-12-28
