@@ -1,15 +1,12 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2026-12-30 10:50 UTC*
+*Last updated: 2026-12-31 10:59 UTC*
 
-**3 new role(s)** since last run · 24 total in last 24h
+**2 new role(s)** since last run · 25 total in last 24h
 
-### [Research Engineer, AI](https://job-boards.greenhouse.io/biohub/jobs/7747517) — Chan Zuckerberg Biohub
-- 📍 **Location:** New York, NY (Hybrid)
-- 🕒 **Posted:** 2026-12-18
+### [Machine Learning Scientist, BioML](https://www.linkedin.com/jobs/view/4467462123/) — Lila Sciences
+- 📍 **Location:** San Francisco, CA
+- 🕒 **Posted:** 2026-12-30
 
-### [DMPK Research Scientist](https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600) — Vertex Pharmaceuticals
-- 📍 **Location:** Boston, MA
-
-### [Member of Technical Staff, Biological Data](https://www.linkedin.com/jobs/view/4420781720/) — Output Labs
-- 📍 **Location:** New York, NY
+### [Member of Technical Staff, Pretraining](https://www.linkedin.com/jobs/view/4427649467/) — Output Labs
+- 📍 **Location:** San Francisco, CA
 - 🕒 **Posted:** 2026-12-30

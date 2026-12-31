@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2026-12-30 10:50 UTC",
-  "total": 24,
-  "new_count": 3,
+  "scraped_at": "2026-12-31 10:59 UTC",
+  "total": 25,
+  "new_count": 2,
   "jobs": [
     {
       "company": "Arc Institute",
@@ -257,10 +257,21 @@
       ]
     },
     {
+      "company": "Lila Sciences",
+      "title": "Machine Learning Scientist, BioML",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4467462123/",
+      "date_posted": "2026-12-30",
+      "ats": "LinkedIn",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
       "company": "Output Labs",
-      "title": "Member of Technical Staff, Biological Data",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4420781720/",
+      "title": "Member of Technical Staff, Pretraining",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4427649467/",
       "date_posted": "2026-12-30",
       "ats": "LinkedIn",
       "feeds": [
@@ -270,32 +281,21 @@
   ],
   "new_jobs": [
     {
-      "company": "Chan Zuckerberg Biohub",
-      "title": "Research Engineer, AI",
-      "location": "New York, NY (Hybrid)",
-      "url": "https://job-boards.greenhouse.io/biohub/jobs/7747517",
-      "date_posted": "2026-12-18",
-      "ats": "Greenhouse",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Vertex Pharmaceuticals",
-      "title": "DMPK Research Scientist",
-      "location": "Boston, MA",
-      "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
-      "date_posted": "",
-      "ats": "Workday",
+      "company": "Lila Sciences",
+      "title": "Machine Learning Scientist, BioML",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4467462123/",
+      "date_posted": "2026-12-30",
+      "ats": "LinkedIn",
       "feeds": [
         "biotech"
       ]
     },
     {
       "company": "Output Labs",
-      "title": "Member of Technical Staff, Biological Data",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4420781720/",
+      "title": "Member of Technical Staff, Pretraining",
+      "location": "San Francisco, CA",
+      "url": "https://www.linkedin.com/jobs/view/4427649467/",
       "date_posted": "2026-12-30",
       "ats": "LinkedIn",
       "feeds": [
@@ -309,6 +309,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 74
+    "stale": 72
   }
 }
