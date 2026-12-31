@@ -1,13 +1,354 @@
 {
-  "scraped_at": "2026-12-30 20:38 UTC",
-  "total": 1,
-  "new_count": 1,
+  "scraped_at": "2026-12-31 08:47 UTC",
+  "total": 32,
+  "new_count": 32,
   "jobs": [
     {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Leader, Clinical Informatics Department of Data Science",
+      "company": "Tubi",
+      "title": "Software Developer",
+      "location": "USA - Remote",
+      "url": "https://job-boards.greenhouse.io/tubitv/jobs/8507265",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer (L2) Messaging Channels Team ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer (L3)",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer, (P2)",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twitch",
+      "title": "Software Engineer I, Creator Monetization",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twitch",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vailexa",
+      "title": "Platform Engineer, Cloud Emphasis",
+      "location": "US (Remote)",
+      "url": "https://job-boards.greenhouse.io/vailexa/jobs/4560087009",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vercel",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Hybrid - San Francisco, New York City",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+      "date_posted": "2026-12-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vercel",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
+      "date_posted": "2026-12-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "title": "Backend Engineer - Intercom ",
+      "location": "San Mateo, CA United States",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+      "date_posted": "2026-12-28",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "title": "Federal Solutions Engineer, West Coast",
+      "location": "San Mateo, CA United States",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275655007",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vestwell",
+      "title": "Software Engineer",
+      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
+      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Early Career Software Engineer \u2013 Applied AI",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Forward Deployed Engineer \u2013 Applied AI",
+      "location": "Gallup, New Mexico, United States; Michigan, United States; Missouri, United States; San Francisco; West Virginia, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8036581003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Full Stack Software Engineer, Applied AI",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/7712631003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gauntlet Networks",
+      "title": "Software Engineer (Early Career)",
+      "location": "New York City / San Francisco / Los Angeles / Remote",
+      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+      "date_posted": "2026-12-17",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Software Engineer - Connectivity Platform and Product",
       "location": "New York, NY",
-      "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
+      "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "date_posted": "2026-12-17",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Solutions Architect - Events Management",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/1bf64173-4961-4ab9-a422-c6f14f9bddac",
+      "date_posted": "2026-12-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Solutions Architect - Events Management",
+      "location": "California - Pleasanton",
+      "url": "https://jobs.lever.co/veeva/a7085c38-f206-4380-b68c-e91783f0c0cb",
+      "date_posted": "2026-12-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ares Management",
+      "title": "Associate, Data Platform Engineering",
+      "location": "New York, NY",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Broadridge",
+      "title": "Professional Software Engineer - AI",
+      "location": "New York, NY",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Professional-Software-Engineer---AI_JR1088443",
+      "date_posted": "2026-12-24",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
+      "date_posted": "2026-12-18",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 5 - Finance Tech",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-5---Finance-Tech_R1008048-2",
+      "date_posted": "2026-12-18",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1008001-1",
+      "date_posted": "2026-12-29",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Java, Scala, AWS)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1",
+      "date_posted": "2026-12-28",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Scala, React, AWS)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1",
+      "date_posted": "2026-12-28",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Mobile Engineer 4 (iOS Engineer)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1",
+      "date_posted": "2026-12-23",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007831-1",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CDW Corporation",
+      "title": "Consulting Solutions Architect \u2013 HI",
+      "location": "Remote \u2013 USA",
+      "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Consulting-Solutions-Architect---HI_R26_00003702-1",
+      "date_posted": "2026-12-24",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cisco",
+      "title": "Machine Learning Engineering Technical Leader",
+      "location": "San Jose, California, US",
+      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineering-Technical-Leader_2026432",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Milpitas, California, US",
+      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2028719",
       "date_posted": "2026-12-22",
       "ats": "Workday",
       "feeds": [
@@ -17,10 +358,351 @@
   ],
   "new_jobs": [
     {
-      "company": "Memorial Sloan Kettering Cancer Center",
-      "title": "Leader, Clinical Informatics Department of Data Science",
+      "company": "Tubi",
+      "title": "Software Developer",
+      "location": "USA - Remote",
+      "url": "https://job-boards.greenhouse.io/tubitv/jobs/8507265",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer (L2) Messaging Channels Team ",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8247182",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer (L3)",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+      "date_posted": "2026-12-23",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twilio",
+      "title": "Software Engineer, (P2)",
+      "location": "Remote - US",
+      "url": "https://job-boards.greenhouse.io/twilio/jobs/8131089",
+      "date_posted": "2026-12-22",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twitch",
+      "title": "Software Engineer I, Creator Monetization",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Twitch",
+      "title": "Software Engineer I, Product Engineering - Discovery & Recommendations",
+      "location": "San Francisco, CA",
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8993679002",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vailexa",
+      "title": "Platform Engineer, Cloud Emphasis",
+      "location": "US (Remote)",
+      "url": "https://job-boards.greenhouse.io/vailexa/jobs/4560087009",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vercel",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Hybrid - San Francisco, New York City",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004",
+      "date_posted": "2026-12-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vercel",
+      "title": "Software Engineer, Trust & Safety",
+      "location": "Remote - United States",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004",
+      "date_posted": "2026-12-29",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "title": "Backend Engineer - Intercom ",
+      "location": "San Mateo, CA United States",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5328023007",
+      "date_posted": "2026-12-28",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Verkada",
+      "title": "Federal Solutions Engineer, West Coast",
+      "location": "San Mateo, CA United States",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/5275655007",
+      "date_posted": "2026-12-18",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Vestwell",
+      "title": "Software Engineer",
+      "location": "New York, NY | Austin, TX | King of Prussia, PA | Scottsdale, AZ",
+      "url": "https://job-boards.greenhouse.io/vestwell/jobs/8209319003",
+      "date_posted": "2026-12-21",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Early Career Software Engineer \u2013 Applied AI",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/6359139003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Forward Deployed Engineer \u2013 Applied AI",
+      "location": "Gallup, New Mexico, United States; Michigan, United States; Missouri, United States; San Francisco; West Virginia, United States",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/8036581003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Wonderschool",
+      "title": "Full Stack Software Engineer, Applied AI",
+      "location": "San Francisco",
+      "url": "https://job-boards.greenhouse.io/wonderschool/jobs/7712631003",
+      "date_posted": "2026-12-17",
+      "ats": "Greenhouse",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Gauntlet Networks",
+      "title": "Software Engineer (Early Career)",
+      "location": "New York City / San Francisco / Los Angeles / Remote",
+      "url": "https://jobs.lever.co/gauntlet/2e8b0930-3890-444d-8bce-ff30228f9565",
+      "date_posted": "2026-12-17",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Palantir",
+      "title": "Software Engineer - Connectivity Platform and Product",
       "location": "New York, NY",
-      "url": "https://msk.wd108.myworkdayjobs.com/MSKCC_Careers_Primary/job/New-York-NY/Leader--Clinical-Informatics-for-the-Department-of-Data-Science_105248",
+      "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "date_posted": "2026-12-17",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Solutions Architect - Events Management",
+      "location": "New York - New York City",
+      "url": "https://jobs.lever.co/veeva/1bf64173-4961-4ab9-a422-c6f14f9bddac",
+      "date_posted": "2026-12-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Veeva Systems",
+      "title": "Product Solutions Architect - Events Management",
+      "location": "California - Pleasanton",
+      "url": "https://jobs.lever.co/veeva/a7085c38-f206-4380-b68c-e91783f0c0cb",
+      "date_posted": "2026-12-18",
+      "ats": "Lever",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ares Management",
+      "title": "Associate, Data Platform Engineering",
+      "location": "New York, NY",
+      "url": "https://aresmgmt.wd1.myworkdayjobs.com/External/job/New-York-NY/Associate--Data-Platform-Engineering_R8756",
+      "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Broadridge",
+      "title": "Professional Software Engineer - AI",
+      "location": "New York, NY",
+      "url": "https://broadridge.wd5.myworkdayjobs.com/careers/job/New-York-NY/Professional-Software-Engineer---AI_JR1088443",
+      "date_posted": "2026-12-24",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-4---Intelligent-Foundations-and-Experiences--IFX-_R1001617-1",
+      "date_posted": "2026-12-18",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 5 - Finance Tech",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Machine-Learning-Engineer-5---Finance-Tech_R1008048-2",
+      "date_posted": "2026-12-18",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4_R1008001-1",
+      "date_posted": "2026-12-29",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Java, Scala, AWS)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Java--Scala--AWS-_R1001303-1",
+      "date_posted": "2026-12-28",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4 (Scala, React, AWS)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Full-stack-Engineer-4--Scala--React--AWS-_R1001321-1",
+      "date_posted": "2026-12-28",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Mobile Engineer 4 (iOS Engineer)",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/New-York-NY/Mobile-Engineer-4--iOS-Engineer-_R1008138-1",
+      "date_posted": "2026-12-23",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007828-1",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Capital One",
+      "title": "Full-stack Engineer 4",
+      "location": "New York, NY",
+      "url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/job/McLean-VA/Full-stack-Engineer-4_R1007831-1",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "CDW Corporation",
+      "title": "Consulting Solutions Architect \u2013 HI",
+      "location": "Remote \u2013 USA",
+      "url": "https://cdw.wd5.myworkdayjobs.com/careers/job/Remote--USA/Consulting-Solutions-Architect---HI_R26_00003702-1",
+      "date_posted": "2026-12-24",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cisco",
+      "title": "Machine Learning Engineering Technical Leader",
+      "location": "San Jose, California, US",
+      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/San-Jose-California-US/Machine-Learning-Engineering-Technical-Leader_2026432",
+      "date_posted": "2026-12-22",
+      "ats": "Workday",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Cisco",
+      "title": "Software Engineer",
+      "location": "Milpitas, California, US",
+      "url": "https://cisco.wd5.myworkdayjobs.com/cisco_careers/job/Milpitas-California-US/Software-Engineer_2028719",
       "date_posted": "2026-12-22",
       "ats": "Workday",
       "feeds": [
@@ -30,7 +712,7 @@
   ],
   "filter_stats": {
     "company": 0,
-    "seniority": 0,
+    "seniority": 1,
     "security": 0,
     "role": 0,
     "location": 0,
