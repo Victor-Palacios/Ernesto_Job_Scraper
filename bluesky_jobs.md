@@ -1,8 +1,6 @@
 # 🦋 Bluesky — Hiring Posts
-*Last updated: 2026-12-31 11:32 UTC*
+*Last updated: 2026-12-31 21:32 UTC*
 
-**1 new role(s)** since last run · 24 total in recent Bluesky hiring posts
+**0 new role(s)** since last run · 18 total in recent Bluesky hiring posts
 
-### [Data Scientist II opportunity at](https://bsky.app/profile/tryremote.bsky.social/post/3n5wzjxr7dl2j) — TRYremote
-- 📍 **Location:** Remote (US)
-- 🕒 **Posted:** 2026-12-30
+No new Bluesky hiring posts since the last run.
