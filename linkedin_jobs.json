@@ -1,14 +1,14 @@
 {
-  "scraped_at": "2026-12-31 20:57 UTC",
-  "total": 7,
-  "new_count": 7,
+  "scraped_at": "2027-01-01 21:14 UTC",
+  "total": 16,
+  "new_count": 16,
   "jobs": [
     {
-      "company": "Amazon",
-      "title": "Machine Learning Engineer, Foundational AI (FAI)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492494881/",
-      "date_posted": "2026-12-31",
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4507871946/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -16,65 +16,166 @@
     },
     {
       "company": "Capital One",
-      "title": "Machine Learning Engineer 4 (Risk Tech)",
+      "title": "Machine Learning Engineer 4 - Machine Learning Experiences (MLX)",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500405868/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4507873946/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "North",
-      "title": "Software Engineer, ML (Time Series Forecasting)",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4482772578/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cohere",
-      "title": "Member of Technical Staff, Search",
+      "company": "Casap",
+      "title": "Machine Learning Engineer (All Levels)",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490441718/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4492077403/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
+      "salary": "$180,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Amazon",
-      "title": "ML Infrastructure Engineer, Fauna",
+      "company": "Hopper",
+      "title": "Forward Deployed Engineer, Applied ML and Data",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4455914816/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4492526122/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Quantifind",
-      "title": "Associate Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500658061/",
-      "date_posted": "2026-12-31",
+      "company": "Pathos",
+      "title": "Member of Technical Staff, AI",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491768175/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Quantifind",
+      "company": "Luma",
+      "title": "Research Scientist / Engineer \u2013 Reinforcement Learning Infrastructure",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4476976126/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PayPal",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4467957285/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Superhuman",
+      "title": "Data Scientist, Growth",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491683591/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Barnes & Noble, Inc.",
+      "title": "Data Scientist, Demand Forecasting",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4497043588/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491879969/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Data Scientist, Meta Superintelligence Labs (Safety)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491391886/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "salary": "$210,000.00/yr - $281,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Peloton Interactive",
       "title": "Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500656141/",
-      "date_posted": "2026-12-31",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4498795661/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Legora",
+      "title": "Data Scientist - Growth",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4482509569/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ekimetrics",
+      "title": "Junior Business Scientist, Data Science and Marketing Effectiveness",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4434487040/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ekimetrics",
+      "title": "Business Scientist, Data Science and Marketing Effectiveness",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4434469840/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Research Science",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4439770400/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -83,11 +184,11 @@
   ],
   "new_jobs": [
     {
-      "company": "Amazon",
-      "title": "Machine Learning Engineer, Foundational AI (FAI)",
-      "location": "Sunnyvale, CA",
-      "url": "https://www.linkedin.com/jobs/view/4492494881/",
-      "date_posted": "2026-12-31",
+      "company": "Capital One",
+      "title": "Machine Learning Engineer 4 - Intelligent Foundations and Experiences (IFX)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4507871946/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -95,65 +196,166 @@
     },
     {
       "company": "Capital One",
-      "title": "Machine Learning Engineer 4 (Risk Tech)",
+      "title": "Machine Learning Engineer 4 - Machine Learning Experiences (MLX)",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4500405868/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4507873946/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "North",
-      "title": "Software Engineer, ML (Time Series Forecasting)",
-      "location": "Brooklyn, NY",
-      "url": "https://www.linkedin.com/jobs/view/4482772578/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "general"
-      ]
-    },
-    {
-      "company": "Cohere",
-      "title": "Member of Technical Staff, Search",
+      "company": "Casap",
+      "title": "Machine Learning Engineer (All Levels)",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4490441718/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4492077403/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
+      "salary": "$180,000.00/yr - $250,000.00/yr",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Amazon",
-      "title": "ML Infrastructure Engineer, Fauna",
+      "company": "Hopper",
+      "title": "Forward Deployed Engineer, Applied ML and Data",
       "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4455914816/",
-      "date_posted": "2026-12-31",
+      "url": "https://www.linkedin.com/jobs/view/4492526122/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Quantifind",
-      "title": "Associate Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500658061/",
-      "date_posted": "2026-12-31",
+      "company": "Pathos",
+      "title": "Member of Technical Staff, AI",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491768175/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
       ]
     },
     {
-      "company": "Quantifind",
+      "company": "Luma",
+      "title": "Research Scientist / Engineer \u2013 Reinforcement Learning Infrastructure",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4476976126/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "PayPal",
+      "title": "Data Scientist - Payments Risk Management & Data analytics",
+      "location": "San Jose, CA",
+      "url": "https://www.linkedin.com/jobs/view/4467957285/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Superhuman",
+      "title": "Data Scientist, Growth",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491683591/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Barnes & Noble, Inc.",
+      "title": "Data Scientist, Demand Forecasting",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4497043588/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Tempus AI",
+      "title": "Data Scientist II, Outcomes Research",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491879969/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Meta",
+      "title": "Data Scientist, Meta Superintelligence Labs (Safety)",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4491391886/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "salary": "$210,000.00/yr - $281,000.00/yr",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Peloton Interactive",
       "title": "Data Scientist",
-      "location": "Palo Alto, CA",
-      "url": "https://www.linkedin.com/jobs/view/4500656141/",
-      "date_posted": "2026-12-31",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4498795661/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Legora",
+      "title": "Data Scientist - Growth",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4482509569/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ekimetrics",
+      "title": "Junior Business Scientist, Data Science and Marketing Effectiveness",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4434487040/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Ekimetrics",
+      "title": "Business Scientist, Data Science and Marketing Effectiveness",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4434469840/",
+      "date_posted": "2027-01-01",
+      "ats": "LinkedIn",
+      "feeds": [
+        "general"
+      ]
+    },
+    {
+      "company": "Abridge",
+      "title": "Member of Technical Staff, Research Science",
+      "location": "New York, NY",
+      "url": "https://www.linkedin.com/jobs/view/4439770400/",
+      "date_posted": "2027-01-01",
       "ats": "LinkedIn",
       "feeds": [
         "general"
@@ -168,7 +370,7 @@
     "location": 0,
     "stale": 0
   },
-  "last_attempt_at": "2026-12-31T20:57:07.714056+00:00",
+  "last_attempt_at": "2027-01-01T21:14:19.484485+00:00",
   "last_success_at": "2026-11-21T20:18:21.441234+00:00",
   "status": "partial"
 }
