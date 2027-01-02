@@ -1,7 +1,7 @@
 {
-  "scraped_at": "2027-01-01 11:09 UTC",
-  "total": 20,
-  "new_count": 2,
+  "scraped_at": "2027-01-02 10:27 UTC",
+  "total": 19,
+  "new_count": 1,
   "jobs": [
     {
       "company": "Vertex Pharmaceuticals",
@@ -9,6 +9,17 @@
       "location": "Boston, MA",
       "url": "https://vrtx.wd501.myworkdayjobs.com/Vertex_Careers/job/Boston-MA/DMPK-Research-Scientist_REQ-30600",
       "date_posted": "",
+      "ats": "Workday",
+      "feeds": [
+        "biotech"
+      ]
+    },
+    {
+      "company": "Amgen",
+      "title": "Associate Data Scientist",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1",
+      "date_posted": "2026-12-21",
       "ats": "Workday",
       "feeds": [
         "biotech"
@@ -200,49 +211,16 @@
       "feeds": [
         "biotech"
       ]
-    },
-    {
-      "company": "Tempus AI",
-      "title": "AI Scientist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483801985/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Output Labs",
-      "title": "Member of Technical Staff, Generative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4420781721/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
     }
   ],
   "new_jobs": [
     {
-      "company": "Tempus AI",
-      "title": "AI Scientist",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4483801985/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
-      "feeds": [
-        "biotech"
-      ]
-    },
-    {
-      "company": "Output Labs",
-      "title": "Member of Technical Staff, Generative",
-      "location": "New York, NY",
-      "url": "https://www.linkedin.com/jobs/view/4420781721/",
-      "date_posted": "2026-12-31",
-      "ats": "LinkedIn",
+      "company": "Amgen",
+      "title": "Associate Data Scientist",
+      "location": "United States - Remote",
+      "url": "https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1",
+      "date_posted": "2026-12-21",
+      "ats": "Workday",
       "feeds": [
         "biotech"
       ]
@@ -254,6 +232,6 @@
     "security": 0,
     "role": 0,
     "location": 0,
-    "stale": 78
+    "stale": 77
   }
 }

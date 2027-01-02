@@ -1,12 +1,8 @@
 # 🧬 Biotech LinkedIn — MLE / DS Roles
-*Last updated: 2027-01-01 11:09 UTC*
+*Last updated: 2027-01-02 10:27 UTC*
 
-**2 new role(s)** since last run · 20 total in last 24h
+**1 new role(s)** since last run · 19 total in last 24h
 
-### [AI Scientist](https://www.linkedin.com/jobs/view/4483801985/) — Tempus AI
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-31
-
-### [Member of Technical Staff, Generative](https://www.linkedin.com/jobs/view/4420781721/) — Output Labs
-- 📍 **Location:** New York, NY
-- 🕒 **Posted:** 2026-12-31
+### [Associate Data Scientist](https://amgen.wd1.myworkdayjobs.com/careers/job/United-States---Remote/Associate-Data-Scientist_R-264937-1) — Amgen
+- 📍 **Location:** United States - Remote
+- 🕒 **Posted:** 2026-12-21
